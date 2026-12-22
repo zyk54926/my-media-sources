@@ -1,0 +1,5901 @@
+{
+ "accepted": [
+  "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/dist/ecosystems/fongmi/video-recommended.json",
+  "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/dist/ecosystems/fongmi/video-1080p.json",
+  "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/dist/ecosystems/fongmi/video-720p.json"
+ ],
+ "active": [
+  "http://107.150.60.122/live/cctv2hd.m3u8",
+  "http://112.25.48.68/live/program/live/btws/1300000/mnf.m3u8",
+  "http://112.25.48.68/live/program/live/qhws/1300000/mnf.m3u8",
+  "http://112.25.48.68/live/program/live/tjwshd/4000000/mnf.m3u8",
+  "http://112.25.48.68/live/program/live/xmws/1300000/mnf.m3u8",
+  "http://117.169.120.140:8080/live/hdshandongstv/.m3u8",
+  "http://117.169.120.140:8080/live/ningxiastv/.m3u8",
+  "http://117.169.120.140:8080/live/xizangstv/.m3u8",
+  "http://117.70.93.210:1935/live/xinwen/playlist.m3u8",
+  "http://120.76.248.139/live/bfgd/4200000067.m3u8",
+  "http://120.76.248.139/live/bfgd/4200000070.m3u8",
+  "http://120.76.248.139/live/bfgd/4200000073.m3u8",
+  "http://120.76.248.139/live/bfgd/4200000108.m3u8",
+  "http://120.76.248.139/live/bfgd/4200000110.m3u8",
+  "http://120.76.248.139/live/bfgd/4200000113.m3u8",
+  "http://120.76.248.139/live/bfgd/4200000117.m3u8",
+  "http://120.76.248.139/live/bfgd/4200000118.m3u8",
+  "http://120.76.248.139/live/bfgd/4200000122.m3u8",
+  "http://120.76.248.139/live/bfgd/4200000246.m3u8",
+  "http://120.76.248.139/live/bfgd/4200000473.m3u8",
+  "http://120.76.248.139/live/bfgd/4200000480.m3u8",
+  "http://120.76.248.139/live/bfgd/4200000481.m3u8",
+  "http://139.203.180.9:90/live/zhxw.m3u8",
+  "http://14.152.88.77/liveplay-kk.rtxapp.com/live/program/live/bjwshd/4000000/mnf.m3u8",
+  "http://173.208.212.130:8181/1080p/cctv4.m3u8",
+  "http://173.208.212.130:8181/720p/cctv8.m3u8",
+  "http://182.150.115.21:8030/pcgacg/pcgacg_0.m3u8",
+  "http://183.207.248.11/PLTV/4/224/3221225842/index.m3u8",
+  "http://183.207.248.71/cntv/live1/xinjiangstv/xinjiangstv",
+  "http://183.207.248.71/gitv/live1/G_XINJIANG/G_XINJIANG",
+  "http://183.207.248.71/gitv/live1/SCWS/SCWS",
+  "http://183.207.249.16/PLTV/3/224/3221225523/index.m3u8",
+  "http://192.151.150.154/live/cctv2hd.m3u8",
+  "http://192.151.150.154/live/cctv8k.m3u8",
+  "http://192.151.150.154/live/cctv9hd.m3u8",
+  "http://198.204.240.250:82/live/cctv4k.m3u8",
+  "http://198.204.240.250:82/live/cctv6.m3u8",
+  "http://204.12.221.218:8181/3m1080p/ahws.m3u8",
+  "http://204.12.221.218:8181/3m1080p/cctv10.m3u8",
+  "http://204.12.221.218:8181/3m1080p/cctv14.m3u8",
+  "http://204.12.221.218:8181/3m1080p/cctv15.m3u8",
+  "http://204.12.221.218:8181/3m1080p/cctv2.m3u8",
+  "http://204.12.221.218:8181/3m1080p/gzws.m3u8",
+  "http://204.12.221.218:8181/3m1080p/jsws.m3u8",
+  "http://204.12.221.218:8181/3m1080p/lnws.m3u8",
+  "http://218.13.170.98:9901/tsfile/live/0141_1.m3u8",
+  "http://222.179.42.129:8181/hls1.m3u8",
+  "http://223.110.245.139/PLTV/4/224/3221227002/index.m3u8",
+  "http://223.110.245.139/PLTV/4/224/3221227022/index.m3u8",
+  "http://223.110.245.159/ott.js.chinamobile.com/PLTV/3/224/3221226996/index.m3u8",
+  "http://223.110.245.161/ott.js.chinamobile.com/PLTV/3/224/3221227002/index.m3u8",
+  "http://39.134.115.163:8080/PLTV/88888910/224/3221225664/index.m3u8",
+  "http://39.134.115.163:8080/PLTV/88888910/224/3221225697/index.m3u8",
+  "http://39.134.115.163:8080/PLTV/88888910/224/3221225698/index.m3u8",
+  "http://39.134.115.163:8080/PLTV/88888910/224/3221225705/index.m3u8",
+  "http://39.134.115.163:8080/PLTV/88888910/224/3221225723/index.m3u8",
+  "http://39.134.115.163:8080/PLTV/88888910/224/3221225725/index.m3u8",
+  "http://39.134.115.163:8080/PLTV/88888910/224/3221225727/index.m3u8",
+  "http://39.134.115.163:8080/PLTV/88888910/224/3221225728/index.m3u8",
+  "http://39.134.115.163:8080/PLTV/88888910/224/3221225733/index.m3u8",
+  "http://39.134.115.163:8080/PLTV/88888910/224/3221225735/index.m3u8",
+  "http://39.134.115.163:8080/PLTV/88888910/224/3221225738/index.m3u8",
+  "http://39.134.115.163:8080/PLTV/88888910/224/3221225739/index.m3u8",
+  "http://39.134.115.163:8080/PLTV/88888910/224/3221225746/index.m3u8",
+  "http://39.134.24.166/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226200/index.m3u8",
+  "http://39.134.39.37/PLTV/88888888/224/3221226209/index.m3u8",
+  "http://39.134.39.39/PLTV/88888888/224/3221226199/index.m3u8",
+  "http://60.222.246.220:19433/hls1.m3u8",
+  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ahwshd",
+  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv14hd",
+  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv15hd",
+  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv17hd",
+  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv7hd",
+  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cqwshd",
+  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dnwshd",
+  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gdwshd",
+  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gswshd",
+  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gxwshd",
+  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gzwshd",
+  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hawshd",
+  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hbwshd",
+  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hljwshd",
+  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hnwshd",
+  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jlwshd",
+  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jswshd",
+  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jxwshd",
+  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nmgws",
+  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=qhws",
+  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=scwshd",
+  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=snwshd",
+  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sxwshd",
+  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ynwshd",
+  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=zjwshd",
+  "http://69.30.245.50/live/cctv1.m3u8",
+  "http://69.30.245.50/live/cctv10.m3u8",
+  "http://69.30.245.50/live/cctv3.m3u8",
+  "http://69.30.245.50/live/cctv6.m3u8",
+  "http://69.30.245.50/live/cctv7.m3u8",
+  "http://69.30.245.50/live/cctv8.m3u8",
+  "http://74.91.26.218:82/live/cctv11hd.m3u8",
+  "http://74.91.26.218:82/live/cctv12hd.m3u8",
+  "http://74.91.26.218:82/live/cctv14hd.m3u8",
+  "http://74.91.26.218:82/live/cctv15hd.m3u8",
+  "http://74.91.26.218:82/live/cctv16hd.m3u8",
+  "http://74.91.26.218:82/live/cctv17hd.m3u8",
+  "http://74.91.26.218:82/live/cctv1hd.m3u8",
+  "http://74.91.26.218:82/live/cctv3hd.m3u8",
+  "http://74.91.26.218:82/live/cctv7hd.m3u8",
+  "http://74.91.26.218:82/live/cctv8hd.m3u8",
+  "http://74.91.26.218:82/live/cctv9hd.m3u8",
+  "http://74.91.26.218:82/live/hnwshd.m3u8",
+  "http://8.138.7.223/tv/hxws.m3u8",
+  "http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8",
+  "http://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8",
+  "http://ali-m-l.cztv.com/channels/lantian/channel009/1080p.m3u8",
+  "http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8",
+  "http://ali-m-l.cztv.com/channels/lantian/channel02/1080p.m3u8",
+  "http://ali-m-l.cztv.com/channels/lantian/channel03/1080p.m3u8",
+  "http://ali-m-l.cztv.com/channels/lantian/channel07/1080p.m3u8",
+  "http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8",
+  "http://cm-wshls.homecdn.com/live/2aa50.m3u8",
+  "http://dstpush1.retalltech.com/app/stream1.m3u8",
+  "http://dstpush1.retalltech.com/app/stream2.m3u8",
+  "http://gmxw.7766.org:808/hls/45/index.m3u8",
+  "http://gmxw.7766.org:808/hls/91/index.m3u8",
+  "http://go.bkpcp.top/mg/bjws",
+  "http://go.bkpcp.top/mg/cctv13",
+  "http://ivi.bupt.edu.cn/hls/btv1.m3u8",
+  "http://jwplay.hebyun.com.cn/live/LPTV001/1500k/tzwj_video.m3u8",
+  "http://l.cztvcloud.com/channels/lantian/SXdongtou1/720p.m3u8",
+  "http://l.cztvcloud.com/channels/lantian/SXdongyang1/720p.m3u8",
+  "http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8",
+  "http://l.cztvcloud.com/channels/lantian/SXlanxi1/720p.m3u8",
+  "http://l.cztvcloud.com/channels/lantian/SXlongquan1/720p.m3u8",
+  "http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8",
+  "http://l.cztvcloud.com/channels/lantian/SXshengsi1/720p.m3u8",
+  "http://l.cztvcloud.com/channels/lantian/SXsongyang1/720p.m3u8",
+  "http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8",
+  "http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8",
+  "http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8",
+  "http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8",
+  "http://l.cztvcloud.com/channels/lantian/SXyongjia1/720p.m3u8",
+  "http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8",
+  "http://live.qthnews.org.cn:1935/live/live1/800k/tzwj_video.m3u8",
+  "http://live.shaoxing.com.cn/video/s10001-sxtv1/index.m3u8",
+  "http://live.spccmc.com:90/live/spxwzh.m3u8",
+  "http://live.wjyanghu.com/live/CH2.m3u8",
+  "http://live.zohi.tv/video/s10001-fztv-3/index.m3u8",
+  "http://live.zohi.tv/video/s10001-fztv-4/index.m3u8",
+  "http://live.zohi.tv:80/video/s10001-fztv-3/index.m3u8",
+  "http://livealone302.iqilu.com/iqilu/ggpd.m3u8",
+  "http://livealone302.iqilu.com/iqilu/sepd.m3u8",
+  "http://livealone302.iqilu.com/iqilu/shpd.m3u8",
+  "http://m3u8.channellive.dzxw.net/cms/videos/nmip-media/channellive/channel35/playlist.m3u8",
+  "http://m3u8.channellive.dzxw.net/cms/videos/nmip-media/channellive/channel36/playlist.m3u8",
+  "http://nklive.nbs.cn/hls/75b3c462-b831-4de7-a34b-5d3221db2069/index.m3u8",
+  "http://nklive.nbs.cn/hls/d511bc9d-a694-4453-b3a2-4fc842cc97a1/index.m3u8",
+  "http://ott.mobaibox.com/PLTV/3/224/3221226996/index.m3u8",
+  "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225603/index.m3u8",
+  "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225624/index.m3u8",
+  "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225633/index.m3u8",
+  "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225765/index.m3u8",
+  "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226019/index.m3u8",
+  "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226100/index.m3u8",
+  "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226248/index.m3u8",
+  "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226307/index.m3u8",
+  "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226327/index.m3u8",
+  "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226341/index.m3u8",
+  "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226345/index.m3u8",
+  "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226391/index.m3u8",
+  "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226397/index.m3u8",
+  "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226406/index.m3u8",
+  "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226409/index.m3u8",
+  "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226439/index.m3u8",
+  "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226465/index.m3u8",
+  "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226477/index.m3u8",
+  "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226480/index.m3u8",
+  "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226549/index.m3u8",
+  "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226565/index.m3u8",
+  "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226568/index.m3u8",
+  "http://play.kankanlive.com/live/1720408089419110.m3u8",
+  "http://play.kankanlive.com/live/1720583434627241.m3u8",
+  "http://play1-qk.nmtv.cn/live/1769652018126032.m3u8",
+  "http://qcfile.qcrmt.com/nmip-media/channellive/channel100933/playlist.m3u8",
+  "http://scgctvshow.sctv.com/hdlive/sctv4/index.m3u8",
+  "http://stream.jmtv.com.cn/xwzh/sd/live.m3u8",
+  "http://stream.snrtv.com/sxbc-star-beloG6.m3u8",
+  "http://stream10.jlntv.cn/jiutaitv/sd/live.m3u8",
+  "http://stream11.jlntv.cn/dehuitv/sd/live.m3u8",
+  "http://stream5.jlntv.cn/hn/sd/live.m3u8",
+  "http://stream5.jlntv.cn/wq/sd/live.m3u8",
+  "http://traffic.jbh.tjbh.com/live/bhtv10/playlist.m3u8",
+  "http://tvfile.jyrmt.cn/nmip-media/channellive/channel104452/playlist.m3u8",
+  "http://tvfile.jyrmt.cn:80/nmip-media/channellive/channel104452/playlist.m3u8",
+  "http://www.guzhenm.com:7001/hls/hd-live.m3u8",
+  "http://zb.gxlbamc.com:1935/live/lbzh.stream/playlist.m3u8",
+  "http://zjtv-wshls.homecdn.com/live/2aa16.m3u8",
+  "https://0472.org/hls/cgtn.m3u8",
+  "https://0472.org/hls/cgtnd.m3u8",
+  "https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8",
+  "https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8?",
+  "https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8",
+  "https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8?",
+  "https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8",
+  "https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8",
+  "https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8?",
+  "https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8",
+  "https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8?",
+  "https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8",
+  "https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8",
+  "https://cdn-6.nxplay.com.br/CGTN/index.m3u8",
+  "https://cdn4.skygo.mn/live/disk1/CCTV-10/HLSv3-FTA/CCTV-10.m3u8",
+  "https://cdnbarinas.tvzamora.com/cctv/index.m3u8",
+  "https://ct-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8",
+  "https://english-livetx.cgtn.com/hls/yypdjlctzb_hd.m3u8",
+  "https://hls.gstv.com.cn/49048r/3t5xyc.m3u8",
+  "https://hlscdn.liangtv.cn/live/0234c48e0bc24fe1b41b9999a253e581/1075ee38e04f490690f6a36a16e09c79.m3u8",
+  "https://hwapi.yunshicloud.com/8xughf/e0bx15.m3u8",
+  "https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8",
+  "https://jwcdnqx.hebyun.com.cn/live/hdgg/1500k/tzwj_video.m3u8",
+  "https://jwcdnqx.hebyun.com.cn/live/hdxwzh/1500k/tzwj_video.m3u8",
+  "https://jwcdnqx.hebyun.com.cn/live/pqzh/1500k/tzwj_video.m3u8",
+  "https://jwcdnqx.hebyun.com.cn/live/qinghe1/1500k/tzwj_video.m3u8",
+  "https://jwcdnqx.hebyun.com.cn/live/rqtv1/1500k/tzwj_video.m3u8",
+  "https://jwcdnqx.hebyun.com.cn/live/xlzh/1500k/tzwj_video.m3u8",
+  "https://jwcdnqx.hebyun.com.cn/live/xtcsshpd/1500k/tzwj_video.m3u8",
+  "https://jwplay.hebyun.com.cn:443/live/xtsrmtzs/1500k/tzwj_video.m3u8",
+  "https://l.cztvcloud.com/channels/lantian/SXcangnan1/720p.m3u8",
+  "https://l.cztvcloud.com/channels/lantian/SXlongyou1/720p.m3u8",
+  "https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8",
+  "https://l.cztvcloud.com/channels/lantian/SXxinchang1/720p.m3u8",
+  "https://l2fpdktp.live.sxmty.com/live/hls/e4c3b363cc4549788e2d983f403e07db/d99ce1eb686e41b9afc888110bd95aa7.m3u8?zshanxd",
+  "https://live-auth.51kandianshi.com/szgd/csztv1.m3u8",
+  "https://live-auth.51kandianshi.com/szgd/csztv2.m3u8",
+  "https://live-auth.51kandianshi.com/szgd/csztv3.m3u8",
+  "https://live-auth.51kandianshi.com/szgd/csztv5.m3u8",
+  "https://live.eac-news.com/CCTV/streams/cctv6.m3u8",
+  "https://live.gdtv.ah.cn/live/newsTV.m3u8",
+  "https://live.lyg1.com/ggpd/sd/live.m3u8",
+  "https://live.lyg1.com/zhpd/sd/live.m3u8",
+  "https://live.wjyanghu.com/live/CH1.m3u8",
+  "https://live.zzyxxw.com:2443/live/xwzh.m3u8",
+  "https://liveplay-srs.voc.com.cn/hls/tv/134_180adf.m3u8",
+  "https://livepull-tcms.sztv.com.cn/live/sz4Kpgm.m3u8",
+  "https://m3u8channel-bx.yunxya.com/nmip-media/channellive/channel104666/playlist.m3u8",
+  "https://m3u8channel-yj.yunxya.com/nmip-media/channellive/channel101140/playlist.m3u8",
+  "https://myip.pdtvhd.com/Sports/streams/CCTV5pul.m3u8",
+  "https://p2.vzan.com/slowlive/596867413819827251/live.m3u8?zbid=1725814272&amp;amp;tpid=1516989100&amp;amp;type=0",
+  "https://p2hs.vzan.com/slowlive/317913155078575177/live.m3u8",
+  "https://play.kankanlive.com/live/1656487214793905.m3u8",
+  "https://play.kankanlive.com/live/1683944827526991.m3u8",
+  "https://play.kankanlive.com/live/1720583434627241.m3u8",
+  "https://play.yunxya.com/channellive/xinwen.m3u8",
+  "https://qiniup-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8",
+  "https://qmmqvzoz.live.sxmty.com/live/hls/f24f8a390c084386a564074c9260100c/be3fdf07606145739ab2c4b80fe0136a.m3u8?zshanxd",
+  "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8",
+  "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/dist/ecosystems/fongmi/video-1080p.json",
+  "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/dist/ecosystems/fongmi/video-720p.json",
+  "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/dist/ecosystems/fongmi/video-recommended.json",
+  "https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8",
+  "https://stream2.jlntv.cn/jilin1/sd/live.m3u8",
+  "https://www.sgmsw.cn/videos/tv/201805/1308/9P424TC5M000AFO13CXK6GN6BOA889D2/hls/live.m3u8",
+  "https://www.sgmsw.cn/videos/tv/201805/1308/SB05RIYZOU8JR418AUQOF62CAJQ08D0E/hls/live.m3u8",
+  "https://www.wxhcgbds.com:8081/channelTv/WXTV_1.m3u8?zshanxd",
+  "https://xykt-fix.github.io/Y77.m3u8"
+ ],
+ "cache": {},
+ "checked": "2026-12-22T09:12:00+00:00",
+ "digests": {
+  "全国频道": "9a5629c74d8eee6f0f710ecfecca1817c18f9af13867525524d1b175a1387686",
+  "公共目录": "41b68de4156cf6345fd643edf499c9c89f35030cfa4a213bf1bcffba6e29a6ef",
+  "华语精选": "c108ae43b522938e937a8f1a18c5a46645f147854b7ffa4bad8849300dbc3317",
+  "运营商备选": "6a888a9258bdaab6ad49bc2ebdf21804d7493f927aaec9d2306f2f540cddb14d"
+ },
+ "feeds": {
+  "全国频道": [
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "cctv",
+    "name": "CCTV-3",
+    "origin": "全国频道",
+    "region": "全国",
+    "result": "hls",
+    "url": "http://gmxw.7766.org:808/hls/91/index.m3u8"
+   },
+   {
+    "kind": "cctv",
+    "name": "CCTV-13",
+    "origin": "全国频道",
+    "region": "全国",
+    "url": "http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8"
+   },
+   {
+    "kind": "cctv",
+    "name": "CGTN",
+    "origin": "全国频道",
+    "region": "全国",
+    "url": "https://0472.org/hls/cgtn.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "cctv",
+    "name": "CGTN纪录",
+    "origin": "全国频道",
+    "region": "全国",
+    "result": "未确认",
+    "url": "https://0472.org/hls/cgtnd.m3u8"
+   },
+   {
+    "kind": "cctv",
+    "name": "CGTN",
+    "origin": "全国频道",
+    "region": "全国",
+    "url": "https://0472.org/hls/cgtn.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "h264,1280,720",
+    "kind": "cctv",
+    "name": "CGTN纪录",
+    "origin": "全国频道",
+    "region": "全国",
+    "result": "hls",
+    "url": "https://english-livetx.cgtn.com/hls/yypdjlctzb_hd.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "东南卫视",
+    "origin": "全国频道",
+    "region": "福建",
+    "url": "http://live.zohi.tv/video/s10001-fztv-3/index.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "mpeg2video,720,576",
+    "kind": "satellite",
+    "name": "内蒙古卫视",
+    "origin": "全国频道",
+    "region": "内蒙古",
+    "result": "hls",
+    "url": "http://120.76.248.139/live/bfgd/4200000110.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "mpeg2video,720,576",
+    "kind": "satellite",
+    "name": "农林卫视",
+    "origin": "全国频道",
+    "region": "陕西",
+    "result": "hls",
+    "url": "http://120.76.248.139/live/bfgd/4200000122.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "mpeg2video,720,576",
+    "kind": "satellite",
+    "name": "宁夏卫视",
+    "origin": "全国频道",
+    "region": "宁夏",
+    "result": "hls",
+    "url": "http://120.76.248.139/live/bfgd/4200000118.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "h264,720,576",
+    "kind": "satellite",
+    "name": "延边卫视",
+    "origin": "全国频道",
+    "region": "吉林",
+    "result": "hls",
+    "url": "http://120.76.248.139/live/bfgd/4200000117.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "河北卫视",
+    "origin": "全国频道",
+    "region": "河北",
+    "result": "hls",
+    "url": "http://120.76.248.139/live/bfgd/4200000108.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "浙江卫视",
+    "origin": "全国频道",
+    "region": "浙江",
+    "url": "http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "海南卫视",
+    "origin": "全国频道",
+    "region": "海南",
+    "url": "http://120.76.248.139/live/bfgd/4200000473.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "海峡卫视",
+    "origin": "全国频道",
+    "region": "福建",
+    "result": "未确认",
+    "url": "http://8.138.7.223/tv/hxws.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "深圳卫视",
+    "origin": "全国频道",
+    "region": "广东",
+    "result": "未确认",
+    "url": "http://gmxw.7766.org:808/hls/45/index.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "甘肃卫视",
+    "origin": "全国频道",
+    "region": "甘肃",
+    "result": "未确认",
+    "url": "http://218.13.170.98:9901/tsfile/live/0141_1.m3u8"
+   },
+   {
+    "at": "2026-12-22T09:12:00+00:00",
+    "codec": "h264,720,404",
+    "kind": "satellite",
+    "name": "陕西卫视",
+    "origin": "全国频道",
+    "region": "陕西",
+    "result": "hls",
+    "url": "http://stream.snrtv.com/sxbc-star-beloG6.m3u8"
+   },
+   {
+    "kind": "local",
+    "name": "纪实科教",
+    "origin": "全国频道",
+    "region": "上海",
+    "url": "http://120.76.248.139/live/bfgd/4200000113.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "h264,1920,1080",
+    "kind": "local",
+    "name": "BRTV纪实科教",
+    "origin": "全国频道",
+    "region": "北京",
+    "result": "hls",
+    "url": "http://120.76.248.139/live/bfgd/4200000113.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "九台综合",
+    "origin": "全国频道",
+    "region": "吉林",
+    "result": "hls",
+    "url": "http://stream10.jlntv.cn/jiutaitv/sd/live.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "h264,720,576",
+    "kind": "local",
+    "name": "德惠综合",
+    "origin": "全国频道",
+    "region": "吉林",
+    "result": "hls",
+    "url": "http://stream11.jlntv.cn/dehuitv/sd/live.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "h264,320,240",
+    "kind": "local",
+    "name": "汪清综合",
+    "origin": "全国频道",
+    "region": "吉林",
+    "result": "hls",
+    "url": "http://stream5.jlntv.cn/wq/sd/live.m3u8"
+   },
+   {
+    "at": "2026-12-22T09:12:00+00:00",
+    "codec": "h264,720,576",
+    "kind": "local",
+    "name": "辉南新闻综合",
+    "origin": "全国频道",
+    "region": "吉林",
+    "result": "hls",
+    "url": "http://stream5.jlntv.cn/hn/sd/live.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "井研综合",
+    "origin": "全国频道",
+    "region": "四川",
+    "result": "未确认",
+    "url": "http://tvfile.jyrmt.cn/nmip-media/channellive/channel104452/playlist.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "h264,1920,1080",
+    "kind": "local",
+    "name": "名山综合",
+    "origin": "全国频道",
+    "region": "四川",
+    "result": "hls",
+    "url": "https://m3u8channel-bx.yunxya.com/nmip-media/channellive/channel104666/playlist.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "h264,1920,1080",
+    "kind": "local",
+    "name": "四川科教",
+    "origin": "全国频道",
+    "region": "四川",
+    "result": "hls",
+    "url": "http://182.150.115.21:8030/pcgacg/pcgacg_0.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "松潘新闻综合",
+    "origin": "全国频道",
+    "region": "四川",
+    "result": "hls",
+    "url": "http://live.spccmc.com:90/live/spxwzh.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "荥经综合",
+    "origin": "全国频道",
+    "region": "四川",
+    "result": "未确认",
+    "url": "https://m3u8channel-yj.yunxya.com/nmip-media/channellive/channel101140/playlist.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "h264,1920,1080",
+    "kind": "local",
+    "name": "金川新闻综合",
+    "origin": "全国频道",
+    "region": "四川",
+    "result": "hls",
+    "url": "http://139.203.180.9:90/live/zhxw.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "雅安新闻综合",
+    "origin": "全国频道",
+    "region": "四川",
+    "result": "未确认",
+    "url": "https://play.yunxya.com/channellive/xinwen.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "h264,1920,1080",
+    "kind": "local",
+    "name": "青川综合",
+    "origin": "全国频道",
+    "region": "四川",
+    "result": "hls",
+    "url": "http://qcfile.qcrmt.com/nmip-media/channellive/channel100933/playlist.m3u8"
+   },
+   {
+    "at": "2026-12-22T09:12:00+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "滨海新闻综合",
+    "origin": "全国频道",
+    "region": "天津",
+    "result": "hls",
+    "url": "http://traffic.jbh.tjbh.com/live/bhtv10/playlist.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "固镇新闻",
+    "origin": "全国频道",
+    "region": "安徽",
+    "result": "hls",
+    "url": "http://www.guzhenm.com:7001/hls/hd-live.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "h264,1920,1080",
+    "kind": "local",
+    "name": "广德生活",
+    "origin": "全国频道",
+    "region": "安徽",
+    "result": "hls",
+    "url": "https://live.gdtv.ah.cn/live/newsTV.m3u8"
+   },
+   {
+    "at": "2026-12-22T09:12:00+00:00",
+    "codec": "h264,1920,1080",
+    "kind": "local",
+    "name": "广西国际",
+    "origin": "全国频道",
+    "region": "广西",
+    "result": "hls",
+    "url": "https://hlscdn.liangtv.cn/live/0234c48e0bc24fe1b41b9999a253e581/1075ee38e04f490690f6a36a16e09c79.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "h264,1920,1080",
+    "kind": "local",
+    "name": "浙江国际",
+    "origin": "全国频道",
+    "region": "浙江",
+    "result": "hls",
+    "url": "https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "h264,1920,1080",
+    "kind": "local",
+    "name": "浙江经济生活",
+    "origin": "全国频道",
+    "region": "浙江",
+    "result": "hls",
+    "url": "http://ali-m-l.cztv.com/channels/lantian/channel03/1080p.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "h264,1280,720",
+    "kind": "local",
+    "name": "万荣综合",
+    "origin": "全国频道",
+    "region": "山西",
+    "result": "hls",
+    "url": "http://60.222.246.220:19433/hls1.m3u8"
+   },
+   {
+    "at": "2026-12-22T09:12:00+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "古县综合",
+    "origin": "全国频道",
+    "region": "山西",
+    "result": "hls",
+    "url": "https://l2fpdktp.live.sxmty.com/live/hls/e4c3b363cc4549788e2d983f403e07db/d99ce1eb686e41b9afc888110bd95aa7.m3u8?zshanxd"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "太谷新闻综合",
+    "origin": "全国频道",
+    "region": "山西",
+    "result": "未确认",
+    "url": "https://p2.vzan.com/slowlive/596867413819827251/live.m3u8?zbid=1725814272&amp;amp;tpid=1516989100&amp;amp;type=0"
+   },
+   {
+    "at": "2026-12-22T09:12:00+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "汾西综合",
+    "origin": "全国频道",
+    "region": "山西",
+    "result": "hls",
+    "url": "https://qmmqvzoz.live.sxmty.com/live/hls/f24f8a390c084386a564074c9260100c/be3fdf07606145739ab2c4b80fe0136a.m3u8?zshanxd"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "长子综合",
+    "origin": "全国频道",
+    "region": "山西",
+    "result": "hls",
+    "url": "https://www.wxhcgbds.com:8081/channelTv/WXTV_1.m3u8?zshanxd"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "h264,1280,720",
+    "kind": "local",
+    "name": "东莞新闻综合",
+    "origin": "全国频道",
+    "region": "广东",
+    "result": "hls",
+    "url": "https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "来宾综合",
+    "origin": "全国频道",
+    "region": "广西",
+    "result": "未确认",
+    "url": "http://zb.gxlbamc.com:1935/live/lbzh.stream/playlist.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "南京教科",
+    "origin": "全国频道",
+    "region": "江苏",
+    "result": "未确认",
+    "url": "http://nklive.nbs.cn/hls/75b3c462-b831-4de7-a34b-5d3221db2069/index.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "南京新闻综合",
+    "origin": "全国频道",
+    "region": "江苏",
+    "result": "未确认",
+    "url": "http://nklive.nbs.cn/hls/d511bc9d-a694-4453-b3a2-4fc842cc97a1/index.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "h264,720,576",
+    "kind": "local",
+    "name": "武进新闻",
+    "origin": "全国频道",
+    "region": "江苏",
+    "result": "hls",
+    "url": "https://live.wjyanghu.com/live/CH1.m3u8"
+   },
+   {
+    "at": "2026-12-22T09:12:00+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "武进生活",
+    "origin": "全国频道",
+    "region": "江苏",
+    "result": "hls",
+    "url": "http://live.wjyanghu.com/live/CH2.m3u8"
+   },
+   {
+    "kind": "local",
+    "name": "浙江钱江都市",
+    "origin": "全国频道",
+    "region": "浙江",
+    "url": "https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "h264,1280,720",
+    "kind": "local",
+    "name": "苏州文化生活",
+    "origin": "全国频道",
+    "region": "江苏",
+    "result": "hls",
+    "url": "https://live-auth.51kandianshi.com/szgd/csztv3.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "h264,1920,1080",
+    "kind": "local",
+    "name": "苏州新闻综合",
+    "origin": "全国频道",
+    "region": "江苏",
+    "result": "hls",
+    "url": "https://live-auth.51kandianshi.com/szgd/csztv1.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "h264,1280,720",
+    "kind": "local",
+    "name": "苏州生活资讯",
+    "origin": "全国频道",
+    "region": "江苏",
+    "result": "hls",
+    "url": "https://live-auth.51kandianshi.com/szgd/csztv5.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "h264,1920,1080",
+    "kind": "local",
+    "name": "苏州社会经济",
+    "origin": "全国频道",
+    "region": "江苏",
+    "result": "hls",
+    "url": "https://live-auth.51kandianshi.com/szgd/csztv2.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "h264,1920,1080",
+    "kind": "local",
+    "name": "镇江二套社会民生",
+    "origin": "全国频道",
+    "region": "江苏",
+    "result": "hls",
+    "url": "http://zjtv-wshls.homecdn.com/live/2aa16.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "镇江新闻综合",
+    "origin": "全国频道",
+    "region": "江苏",
+    "result": "未确认",
+    "url": "http://cm-wshls.homecdn.com/live/2aa50.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "h264,1920,1080",
+    "kind": "local",
+    "name": "任丘综合",
+    "origin": "全国频道",
+    "region": "河北",
+    "result": "hls",
+    "url": "https://jwcdnqx.hebyun.com.cn/live/rqtv1/1500k/tzwj_video.m3u8"
+   },
+   {
+    "at": "2026-12-22T09:12:00+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "兴隆综合",
+    "origin": "全国频道",
+    "region": "河北",
+    "result": "hls",
+    "url": "https://jwcdnqx.hebyun.com.cn/live/xlzh/1500k/tzwj_video.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "平泉综合",
+    "origin": "全国频道",
+    "region": "河北",
+    "result": "hls",
+    "url": "https://jwcdnqx.hebyun.com.cn/live/pqzh/1500k/tzwj_video.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "昌黎综合",
+    "origin": "全国频道",
+    "region": "河北",
+    "result": "hls",
+    "url": "https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "清河经济综艺",
+    "origin": "全国频道",
+    "region": "河北",
+    "result": "未确认",
+    "url": "https://jwcdnqx.hebyun.com.cn/live/qinghe1/1500k/tzwj_video.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "hevc,1920,1080",
+    "kind": "local",
+    "name": "滦平新闻",
+    "origin": "全国频道",
+    "region": "河北",
+    "result": "hls",
+    "url": "http://jwplay.hebyun.com.cn/live/LPTV001/1500k/tzwj_video.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "邢台生活",
+    "origin": "全国频道",
+    "region": "河北",
+    "result": "未确认",
+    "url": "https://jwcdnqx.hebyun.com.cn/live/xtcsshpd/1500k/tzwj_video.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "h264,1280,720",
+    "kind": "local",
+    "name": "邢台综合",
+    "origin": "全国频道",
+    "region": "河北",
+    "result": "hls",
+    "url": "https://jwplay.hebyun.com.cn:443/live/xtsrmtzs/1500k/tzwj_video.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "h264,1920,1080",
+    "kind": "local",
+    "name": "邯郸公共频道",
+    "origin": "全国频道",
+    "region": "河北",
+    "result": "hls",
+    "url": "https://jwcdnqx.hebyun.com.cn/live/hdgg/1500k/tzwj_video.m3u8"
+   },
+   {
+    "at": "2026-12-22T09:12:00+00:00",
+    "codec": "h264,1920,1080",
+    "kind": "local",
+    "name": "邯郸新闻",
+    "origin": "全国频道",
+    "region": "河北",
+    "result": "hls",
+    "url": "https://jwcdnqx.hebyun.com.cn/live/hdxwzh/1500k/tzwj_video.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "东阳影视生活",
+    "origin": "全国频道",
+    "region": "浙江",
+    "result": "未确认",
+    "url": "http://l.cztvcloud.com/channels/lantian/SXdongyang1/720p.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "中国蓝新闻",
+    "origin": "全国频道",
+    "region": "浙江",
+    "result": "未确认",
+    "url": "http://ali-m-l.cztv.com/channels/lantian/channel009/1080p.m3u8"
+   },
+   {
+    "at": "2026-12-22T09:12:00+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "余杭综合",
+    "origin": "全国频道",
+    "region": "浙江",
+    "result": "hls",
+    "url": "http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "兰溪新闻综合",
+    "origin": "全国频道",
+    "region": "浙江",
+    "result": "未确认",
+    "url": "http://l.cztvcloud.com/channels/lantian/SXlanxi1/720p.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "嘉兴新闻综合",
+    "origin": "全国频道",
+    "region": "浙江",
+    "result": "未确认",
+    "url": "http://tvfile.jyrmt.cn:80/nmip-media/channellive/channel104452/playlist.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "嵊泗综合",
+    "origin": "全国频道",
+    "region": "浙江",
+    "result": "未确认",
+    "url": "http://l.cztvcloud.com/channels/lantian/SXshengsi1/720p.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "庆元综合",
+    "origin": "全国频道",
+    "region": "浙江",
+    "result": "未确认",
+    "url": "http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "文成新闻综合",
+    "origin": "全国频道",
+    "region": "浙江",
+    "result": "未确认",
+    "url": "http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8"
+   },
+   {
+    "at": "2026-12-22T09:12:00+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "新昌新闻综合",
+    "origin": "全国频道",
+    "region": "浙江",
+    "result": "hls",
+    "url": "https://l.cztvcloud.com/channels/lantian/SXxinchang1/720p.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "新昌生活",
+    "origin": "全国频道",
+    "region": "浙江",
+    "result": "未确认",
+    "url": "http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "松阳综合",
+    "origin": "全国频道",
+    "region": "浙江",
+    "result": "未确认",
+    "url": "http://l.cztvcloud.com/channels/lantian/SXsongyang1/720p.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "永嘉新闻综合",
+    "origin": "全国频道",
+    "region": "浙江",
+    "result": "未确认",
+    "url": "http://l.cztvcloud.com/channels/lantian/SXyongjia1/720p.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "洞头综合",
+    "origin": "全国频道",
+    "region": "浙江",
+    "result": "未确认",
+    "url": "http://l.cztvcloud.com/channels/lantian/SXdongtou1/720p.m3u8"
+   },
+   {
+    "at": "2026-12-22T09:12:00+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "浙江少儿",
+    "origin": "全国频道",
+    "region": "浙江",
+    "result": "hls",
+    "url": "https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8?"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "h264,1920,1080",
+    "kind": "local",
+    "name": "浙江教科",
+    "origin": "全国频道",
+    "region": "浙江",
+    "result": "hls",
+    "url": "http://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8"
+   },
+   {
+    "kind": "local",
+    "name": "浙江教科影视",
+    "origin": "全国频道",
+    "region": "浙江",
+    "url": "https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8"
+   },
+   {
+    "kind": "local",
+    "name": "浙江教科影院",
+    "origin": "全国频道",
+    "region": "浙江",
+    "url": "http://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "浙江新闻",
+    "origin": "全国频道",
+    "region": "浙江",
+    "result": "未确认",
+    "url": "https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "浙江民生",
+    "origin": "全国频道",
+    "region": "浙江",
+    "result": "未确认",
+    "url": "https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8?"
+   },
+   {
+    "kind": "local",
+    "name": "浙江民生休闲",
+    "origin": "全国频道",
+    "region": "浙江",
+    "url": "https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "浙江经济",
+    "origin": "全国频道",
+    "region": "浙江",
+    "result": "未确认",
+    "url": "https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8?"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "浙江钱江",
+    "origin": "全国频道",
+    "region": "浙江",
+    "result": "未确认",
+    "url": "https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8?"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "h264,1920,1080",
+    "kind": "local",
+    "name": "浙江钱江频道",
+    "origin": "全国频道",
+    "region": "浙江",
+    "result": "hls",
+    "url": "http://ali-m-l.cztv.com/channels/lantian/channel02/1080p.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "海宁新闻综合",
+    "origin": "全国频道",
+    "region": "浙江",
+    "result": "未确认",
+    "url": "https://p2hs.vzan.com/slowlive/317913155078575177/live.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "缙云新闻综合",
+    "origin": "全国频道",
+    "region": "浙江",
+    "result": "未确认",
+    "url": "http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "苍南新闻综合",
+    "origin": "全国频道",
+    "region": "浙江",
+    "result": "未确认",
+    "url": "https://l.cztvcloud.com/channels/lantian/SXcangnan1/720p.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "萧山新闻综合",
+    "origin": "全国频道",
+    "region": "浙江",
+    "result": "未确认",
+    "url": "https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "萧山综合",
+    "origin": "全国频道",
+    "region": "浙江",
+    "result": "未确认",
+    "url": "http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "象山新闻综合",
+    "origin": "全国频道",
+    "region": "浙江",
+    "result": "未确认",
+    "url": "http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "龙泉新闻综合",
+    "origin": "全国频道",
+    "region": "浙江",
+    "result": "未确认",
+    "url": "http://l.cztvcloud.com/channels/lantian/SXlongquan1/720p.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "龙游新闻综合",
+    "origin": "全国频道",
+    "region": "浙江",
+    "result": "未确认",
+    "url": "https://l.cztvcloud.com/channels/lantian/SXlongyou1/720p.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "h264,1920,1080",
+    "kind": "local",
+    "name": "浙江公共新闻",
+    "origin": "全国频道",
+    "region": "浙江",
+    "result": "hls",
+    "url": "http://ali-m-l.cztv.com/channels/lantian/channel07/1080p.m3u8"
+   },
+   {
+    "at": "2026-12-22T09:12:00+00:00",
+    "codec": "h264,1920,1080",
+    "kind": "local",
+    "name": "荆门新闻综合",
+    "origin": "全国频道",
+    "region": "湖北",
+    "result": "hls",
+    "url": "http://stream.jmtv.com.cn/xwzh/sd/live.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "h264,1920,1080",
+    "kind": "local",
+    "name": "嘉峪关综合",
+    "origin": "全国频道",
+    "region": "甘肃",
+    "result": "hls",
+    "url": "http://play.kankanlive.com/live/1720583434627241.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "h264,1920,1080",
+    "kind": "local",
+    "name": "天祝综合",
+    "origin": "全国频道",
+    "region": "甘肃",
+    "result": "hls",
+    "url": "https://play.kankanlive.com/live/1656487214793905.m3u8"
+   },
+   {
+    "at": "2026-12-22T09:12:00+00:00",
+    "codec": "h264,1920,1080",
+    "kind": "local",
+    "name": "张掖新闻综合",
+    "origin": "全国频道",
+    "region": "甘肃",
+    "result": "hls",
+    "url": "https://play.kankanlive.com/live/1720583434627241.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "白银综合",
+    "origin": "全国频道",
+    "region": "甘肃",
+    "result": "hls",
+    "url": "http://play.kankanlive.com/live/1720408089419110.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "h264,1280,720",
+    "kind": "local",
+    "name": "西峰综合",
+    "origin": "全国频道",
+    "region": "甘肃",
+    "result": "hls",
+    "url": "https://play.kankanlive.com/live/1683944827526991.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "h264,1920,1080",
+    "kind": "local",
+    "name": "云霄综合",
+    "origin": "全国频道",
+    "region": "福建",
+    "result": "hls",
+    "url": "https://live.zzyxxw.com:2443/live/xwzh.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "福州少儿",
+    "origin": "全国频道",
+    "region": "福建",
+    "result": "hls",
+    "url": "http://live.zohi.tv/video/s10001-fztv-4/index.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "福州生活",
+    "origin": "全国频道",
+    "region": "福建",
+    "result": "未确认",
+    "url": "http://live.zohi.tv:80/video/s10001-fztv-3/index.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "辽宁公共",
+    "origin": "全国频道",
+    "region": "辽宁",
+    "result": "hls",
+    "url": "http://120.76.248.139/live/bfgd/4200000481.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "h264,1920,1080",
+    "kind": "local",
+    "name": "辽宁影视剧",
+    "origin": "全国频道",
+    "region": "辽宁",
+    "result": "hls",
+    "url": "http://120.76.248.139/live/bfgd/4200000070.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "辽宁生活",
+    "origin": "全国频道",
+    "region": "辽宁",
+    "result": "hls",
+    "url": "http://120.76.248.139/live/bfgd/4200000073.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "辽宁经济",
+    "origin": "全国频道",
+    "region": "辽宁",
+    "result": "hls",
+    "url": "http://120.76.248.139/live/bfgd/4200000480.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "璧山综合",
+    "origin": "全国频道",
+    "region": "重庆",
+    "result": "hls",
+    "url": "http://222.179.42.129:8181/hls1.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "七台河新闻综合",
+    "origin": "全国频道",
+    "region": "黑龙江",
+    "result": "未确认",
+    "url": "http://live.qthnews.org.cn:1935/live/live1/800k/tzwj_video.m3u8"
+   }
+  ],
+  "公共目录": [
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "北京卫视",
+    "origin": "公共目录",
+    "region": "北京",
+    "result": "未确认",
+    "url": "http://go.bkpcp.top/mg/bjws"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "北京卫视",
+    "origin": "公共目录",
+    "region": "北京",
+    "result": "未确认",
+    "url": "http://ivi.bupt.edu.cn/hls/btv1.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "cctv",
+    "name": "CCTV-1",
+    "origin": "公共目录",
+    "region": "全国",
+    "result": "未确认",
+    "url": "http://69.30.245.50/live/cctv1.m3u8"
+   },
+   {
+    "kind": "cctv",
+    "name": "CCTV-1",
+    "origin": "公共目录",
+    "region": "全国",
+    "url": "http://198.204.240.250:82/live/cctv1.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "cctv",
+    "name": "CCTV-1",
+    "origin": "公共目录",
+    "region": "全国",
+    "result": "hls",
+    "url": "http://74.91.26.218:82/live/cctv1hd.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "cctv",
+    "name": "CCTV-1",
+    "origin": "公共目录",
+    "region": "全国",
+    "result": "hls",
+    "url": "https://liveplay-srs.voc.com.cn/hls/tv/134_180adf.m3u8"
+   },
+   {
+    "kind": "cctv",
+    "name": "CCTV-2",
+    "origin": "公共目录",
+    "region": "全国",
+    "url": "http://74.91.26.218:82/live/cctv2hd.m3u8"
+   },
+   {
+    "kind": "cctv",
+    "name": "CCTV-3",
+    "origin": "公共目录",
+    "region": "全国",
+    "url": "http://74.91.26.218:82/live/cctv3hd.m3u8"
+   },
+   {
+    "kind": "cctv",
+    "name": "CCTV-4",
+    "origin": "公共目录",
+    "region": "全国",
+    "url": "http://74.91.26.218:82/live/cctv4hd.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "cctv",
+    "name": "CCTV-4",
+    "origin": "公共目录",
+    "region": "全国",
+    "result": "hls",
+    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "cctv",
+    "name": "CCTV-4K",
+    "origin": "公共目录",
+    "region": "全国",
+    "result": "未确认",
+    "url": "http://198.204.240.250:82/live/cctv4k.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "cctv",
+    "name": "CCTV-5+",
+    "origin": "公共目录",
+    "region": "全国",
+    "result": "未确认",
+    "url": "https://myip.pdtvhd.com/Sports/streams/CCTV5pul.m3u8"
+   },
+   {
+    "kind": "cctv",
+    "name": "CCTV-6",
+    "origin": "公共目录",
+    "region": "全国",
+    "url": "http://69.30.245.50/live/cctv6.m3u8"
+   },
+   {
+    "kind": "cctv",
+    "name": "CCTV-6",
+    "origin": "公共目录",
+    "region": "全国",
+    "url": "http://198.204.240.250:82/live/cctv6.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "cctv",
+    "name": "CCTV-6",
+    "origin": "公共目录",
+    "region": "全国",
+    "result": "未确认",
+    "url": "https://live.eac-news.com/CCTV/streams/cctv6.m3u8"
+   },
+   {
+    "kind": "cctv",
+    "name": "CCTV-7",
+    "origin": "公共目录",
+    "region": "全国",
+    "url": "http://74.91.26.218:82/live/cctv7hd.m3u8"
+   },
+   {
+    "kind": "cctv",
+    "name": "CCTV-8",
+    "origin": "公共目录",
+    "region": "全国",
+    "url": "http://74.91.26.218:82/live/cctv8hd.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "cctv",
+    "name": "CCTV-8K",
+    "origin": "公共目录",
+    "region": "全国",
+    "result": "未确认",
+    "url": "http://192.151.150.154/live/cctv8k.m3u8"
+   },
+   {
+    "at": "2026-12-22T09:12:00+00:00",
+    "codec": "",
+    "kind": "cctv",
+    "name": "CCTV-9",
+    "origin": "公共目录",
+    "region": "全国",
+    "result": "hls",
+    "url": "https://xykt-fix.github.io/Y77.m3u8"
+   },
+   {
+    "kind": "cctv",
+    "name": "CCTV-10",
+    "origin": "公共目录",
+    "region": "全国",
+    "url": "http://74.91.26.218:82/live/cctv10hd.m3u8"
+   },
+   {
+    "at": "2026-12-22T09:12:00+00:00",
+    "codec": "",
+    "kind": "cctv",
+    "name": "CCTV-10",
+    "origin": "公共目录",
+    "region": "全国",
+    "result": "hls",
+    "url": "https://cdn4.skygo.mn/live/disk1/CCTV-10/HLSv3-FTA/CCTV-10.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "cctv",
+    "name": "CCTV-11",
+    "origin": "公共目录",
+    "region": "全国",
+    "result": "未确认",
+    "url": "http://74.91.26.218:82/live/cctv11hd.m3u8"
+   },
+   {
+    "kind": "cctv",
+    "name": "CCTV-12",
+    "origin": "公共目录",
+    "region": "全国",
+    "url": "http://74.91.26.218:82/live/cctv12hd.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "cctv",
+    "name": "CCTV-13",
+    "origin": "公共目录",
+    "region": "全国",
+    "result": "未确认",
+    "url": "http://go.bkpcp.top/mg/cctv13"
+   },
+   {
+    "kind": "cctv",
+    "name": "CCTV-13",
+    "origin": "公共目录",
+    "region": "全国",
+    "url": "http://74.91.26.218:82/live/cctv13hd.m3u8"
+   },
+   {
+    "kind": "cctv",
+    "name": "CCTV-14",
+    "origin": "公共目录",
+    "region": "全国",
+    "url": "http://74.91.26.218:82/live/cctv14hd.m3u8"
+   },
+   {
+    "kind": "cctv",
+    "name": "CCTV-15",
+    "origin": "公共目录",
+    "region": "全国",
+    "url": "http://74.91.26.218:82/live/cctv15hd.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "cctv",
+    "name": "CCTV-16",
+    "origin": "公共目录",
+    "region": "全国",
+    "result": "未确认",
+    "url": "http://74.91.26.218:82/live/cctv16hd.m3u8"
+   },
+   {
+    "kind": "cctv",
+    "name": "CCTV-17",
+    "origin": "公共目录",
+    "region": "全国",
+    "url": "http://74.91.26.218:82/live/cctv17hd.m3u8"
+   },
+   {
+    "kind": "cctv",
+    "name": "CGTN",
+    "origin": "公共目录",
+    "region": "全国",
+    "url": "https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8"
+   },
+   {
+    "kind": "cctv",
+    "name": "CGTN",
+    "origin": "公共目录",
+    "region": "全国",
+    "url": "https://hlspackager.akamaized.net/live/DB/CGTN_ENGLISH/HLS/CGTN_ENGLISH.m3u8"
+   },
+   {
+    "kind": "cctv",
+    "name": "CGTN",
+    "origin": "公共目录",
+    "region": "全国",
+    "url": "https://0472.org/hls/cgtn.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "深圳卫视",
+    "origin": "公共目录",
+    "region": "广东",
+    "result": "未确认",
+    "url": "https://livepull-tcms.sztv.com.cn/live/sz4Kpgm.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "云南卫视",
+    "origin": "公共目录",
+    "region": "云南",
+    "result": "未确认",
+    "url": "https://hwapi.yunshicloud.com/8xughf/e0bx15.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "云南卫视",
+    "origin": "公共目录",
+    "region": "云南",
+    "result": "未确认",
+    "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225664/index.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "云南卫视",
+    "origin": "公共目录",
+    "region": "云南",
+    "url": "http://183.207.248.71/gitv/live1/G_YUNNAN/G_YUNNAN"
+   },
+   {
+    "kind": "satellite",
+    "name": "云南卫视",
+    "origin": "公共目录",
+    "region": "云南",
+    "url": "http://223.110.245.157/ott.js.chinamobile.com/PLTV/3/224/3221225591/index.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "云南卫视",
+    "origin": "公共目录",
+    "region": "云南",
+    "url": "http://223.110.245.159/ott.js.chinamobile.com/PLTV/3/224/3221225838/index.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "云南卫视",
+    "origin": "公共目录",
+    "region": "云南",
+    "url": "http://223.110.245.173/PLTV/4/224/3221225838/index.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "云南卫视",
+    "origin": "公共目录",
+    "region": "云南",
+    "url": "http://183.207.248.71/cntv/live1/yunnanstv/yunnanstv"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "兵团卫视",
+    "origin": "公共目录",
+    "region": "新疆",
+    "result": "未确认",
+    "url": "http://112.25.48.68/live/program/live/btws/1300000/mnf.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "内蒙古卫视",
+    "origin": "公共目录",
+    "region": "内蒙古",
+    "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225667/index.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "内蒙古卫视",
+    "origin": "公共目录",
+    "region": "内蒙古",
+    "url": "http://117.169.120.140:8080/live/neimenggustv/.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "内蒙古卫视",
+    "origin": "公共目录",
+    "region": "内蒙古",
+    "url": "http://183.207.248.71/gitv/live1/G_NEIMENGGU/G_NEIMENGGU"
+   },
+   {
+    "kind": "satellite",
+    "name": "内蒙古卫视",
+    "origin": "公共目录",
+    "region": "内蒙古",
+    "url": "http://223.110.245.173/PLTV/4/224/3221225836/index.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "北京卫视",
+    "origin": "公共目录",
+    "region": "北京",
+    "result": "未确认",
+    "url": "http://14.152.88.77/liveplay-kk.rtxapp.com/live/program/live/bjwshd/4000000/mnf.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "厦门卫视",
+    "origin": "公共目录",
+    "region": "福建",
+    "result": "未确认",
+    "url": "http://223.110.245.159/ott.js.chinamobile.com/PLTV/3/224/3221226996/index.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "厦门卫视",
+    "origin": "公共目录",
+    "region": "福建",
+    "result": "未确认",
+    "url": "http://112.25.48.68/live/program/live/xmws/1300000/mnf.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "h264,720,576",
+    "kind": "local",
+    "name": "吉林市新闻综合",
+    "origin": "公共目录",
+    "region": "吉林",
+    "result": "hls",
+    "url": "https://stream2.jlntv.cn/jilin1/sd/live.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "四川·四川新闻台",
+    "origin": "公共目录",
+    "region": "四川",
+    "result": "未确认",
+    "url": "http://scgctvshow.sctv.com/hdlive/sctv4/index.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "四川·达州公共台",
+    "origin": "公共目录",
+    "region": "四川",
+    "result": "未确认",
+    "url": "http://m3u8.channellive.dzxw.net/cms/videos/nmip-media/channellive/channel36/playlist.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "四川·达州综合台",
+    "origin": "公共目录",
+    "region": "四川",
+    "result": "未确认",
+    "url": "http://m3u8.channellive.dzxw.net/cms/videos/nmip-media/channellive/channel35/playlist.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "四川卫视",
+    "origin": "公共目录",
+    "region": "四川",
+    "result": "未确认",
+    "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225733/index.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "四川卫视",
+    "origin": "公共目录",
+    "region": "四川",
+    "result": "未确认",
+    "url": "http://183.207.248.71/gitv/live1/SCWS/SCWS"
+   },
+   {
+    "kind": "satellite",
+    "name": "四川卫视",
+    "origin": "公共目录",
+    "region": "四川",
+    "url": "http://223.110.245.145/ott.js.chinamobile.com/PLTV/3/224/3221225814/index.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "四川卫视",
+    "origin": "公共目录",
+    "region": "四川",
+    "url": "http://112.25.48.68/live/program/live/scws/1300000/mnf.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "四川卫视",
+    "origin": "公共目录",
+    "region": "四川",
+    "url": "http://125.210.152.18:9090/live/SCWSHD_H265.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "天津卫视",
+    "origin": "公共目录",
+    "region": "天津",
+    "result": "未确认",
+    "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225698/index.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "天津卫视",
+    "origin": "公共目录",
+    "region": "天津",
+    "result": "未确认",
+    "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225739/index.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "天津卫视",
+    "origin": "公共目录",
+    "region": "天津",
+    "result": "未确认",
+    "url": "http://112.25.48.68/live/program/live/tjwshd/4000000/mnf.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "天津卫视",
+    "origin": "公共目录",
+    "region": "天津",
+    "url": "http://117.169.120.140:8080/live/hdtianjinstv/.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "天津卫视",
+    "origin": "公共目录",
+    "region": "天津",
+    "url": "http://183.207.248.71/cntv/live1/HD-2500k-1080P-tianjinstv/HD-2500k-1080P-tianjinstv"
+   },
+   {
+    "kind": "satellite",
+    "name": "天津卫视",
+    "origin": "公共目录",
+    "region": "天津",
+    "url": "http://223.110.243.170/PLTV/3/224/3221227212/index.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "天津卫视",
+    "origin": "公共目录",
+    "region": "天津",
+    "url": "http://223.110.245.155/ott.js.chinamobile.com/PLTV/3/224/3221227382/index.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "天津卫视",
+    "origin": "公共目录",
+    "region": "天津",
+    "url": "http://223.110.245.165/ott.js.chinamobile.com/PLTV/3/224/3221227407/index.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "天津卫视",
+    "origin": "公共目录",
+    "region": "天津",
+    "url": "http://223.110.245.170/PLTV/3/224/3221227212/index.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "天津卫视",
+    "origin": "公共目录",
+    "region": "天津",
+    "url": "http://183.207.249.12/PLTV/4/224/3221225808/index.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "天津卫视",
+    "origin": "公共目录",
+    "region": "天津",
+    "url": "http://223.110.245.151/ott.js.chinamobile.com/PLTV/3/224/3221225808/index.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "宁夏卫视",
+    "origin": "公共目录",
+    "region": "宁夏",
+    "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225726/index.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "宁夏卫视",
+    "origin": "公共目录",
+    "region": "宁夏",
+    "result": "未确认",
+    "url": "http://117.169.120.140:8080/live/ningxiastv/.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "宁夏卫视",
+    "origin": "公共目录",
+    "region": "宁夏",
+    "result": "未确认",
+    "url": "http://183.207.248.11/PLTV/4/224/3221225842/index.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "宁夏卫视",
+    "origin": "公共目录",
+    "region": "宁夏",
+    "url": "http://223.110.245.151/ott.js.chinamobile.com/PLTV/3/224/3221225842/index.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "宁夏卫视",
+    "origin": "公共目录",
+    "region": "宁夏",
+    "url": "http://112.25.48.68/live/program/live/nxws/1300000/mnf.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "宁夏卫视",
+    "origin": "公共目录",
+    "region": "宁夏",
+    "url": "http://183.207.248.71/gitv/live1/G_NINGXIA/G_NINGXIA"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "安徽·郎溪综合台",
+    "origin": "公共目录",
+    "region": "安徽",
+    "result": "未确认",
+    "url": "http://117.70.93.210:1935/live/xinwen/playlist.m3u8"
+   },
+   {
+    "at": "2026-12-22T09:12:00+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "安徽·铜陵公共",
+    "origin": "公共目录",
+    "region": "安徽",
+    "result": "内容或地址异常",
+    "url": "http://dstpush1.retalltech.com/app/stream2.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "安徽·铜陵综合",
+    "origin": "公共目录",
+    "region": "安徽",
+    "result": "未确认",
+    "url": "http://dstpush1.retalltech.com/app/stream1.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "山东卫视",
+    "origin": "公共目录",
+    "region": "山东",
+    "result": "未确认",
+    "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225697/index.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "山东卫视",
+    "origin": "公共目录",
+    "region": "山东",
+    "result": "未确认",
+    "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225738/index.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "山东卫视",
+    "origin": "公共目录",
+    "region": "山东",
+    "result": "未确认",
+    "url": "http://117.169.120.140:8080/live/hdshandongstv/.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "山东卫视",
+    "origin": "公共目录",
+    "region": "山东",
+    "url": "http://183.207.248.71/cntv/live1/HD-2500k-1080P-shandongstv/HD-2500k-1080P-shandongstv"
+   },
+   {
+    "kind": "satellite",
+    "name": "山东卫视",
+    "origin": "公共目录",
+    "region": "山东",
+    "url": "http://223.110.243.171/PLTV/3/224/3221227258/index.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "山东卫视",
+    "origin": "公共目录",
+    "region": "山东",
+    "url": "http://223.110.245.139/PLTV/4/224/3221227448/index.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "山东卫视",
+    "origin": "公共目录",
+    "region": "山东",
+    "url": "http://223.110.254.207:6610/cntv/live1/HD-2500k-1080P-shandongstv/HD-2500k-1080P-shandongstv/1.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "山东卫视",
+    "origin": "公共目录",
+    "region": "山东",
+    "url": "http://125.210.152.18:9090/live/SDWSHD_H265.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "山东卫视",
+    "origin": "公共目录",
+    "region": "山东",
+    "url": "http://183.207.248.71/gitv/live1/SDWS/SDWS"
+   },
+   {
+    "kind": "satellite",
+    "name": "山东卫视",
+    "origin": "公共目录",
+    "region": "山东",
+    "url": "http://223.110.245.149/ott.js.chinamobile.com/PLTV/3/224/3221225804/index.m3u8"
+   },
+   {
+    "at": "2026-12-22T09:12:00+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "山东少儿",
+    "origin": "公共目录",
+    "region": "山东",
+    "result": "HTTP 403",
+    "url": "http://livealone302.iqilu.com/iqilu/sepd.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "山东新闻",
+    "origin": "公共目录",
+    "region": "山东",
+    "result": "未确认",
+    "url": "http://livealone302.iqilu.com/iqilu/ggpd.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "山东生活",
+    "origin": "公共目录",
+    "region": "山东",
+    "result": "未确认",
+    "url": "http://livealone302.iqilu.com/iqilu/shpd.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "广东·韶关公共台",
+    "origin": "公共目录",
+    "region": "广东",
+    "result": "未确认",
+    "url": "https://www.sgmsw.cn/videos/tv/201805/1308/9P424TC5M000AFO13CXK6GN6BOA889D2/hls/live.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "广东·韶关综合台",
+    "origin": "公共目录",
+    "region": "广东",
+    "result": "未确认",
+    "url": "https://www.sgmsw.cn/videos/tv/201805/1308/SB05RIYZOU8JR418AUQOF62CAJQ08D0E/hls/live.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "延边卫视",
+    "origin": "公共目录",
+    "region": "吉林",
+    "result": "未确认",
+    "url": "http://223.110.245.139/PLTV/4/224/3221227002/index.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "延边卫视",
+    "origin": "公共目录",
+    "region": "吉林",
+    "result": "未确认",
+    "url": "http://223.110.245.161/ott.js.chinamobile.com/PLTV/3/224/3221227002/index.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "新疆卫视",
+    "origin": "公共目录",
+    "region": "新疆",
+    "result": "未确认",
+    "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225725/index.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "新疆卫视",
+    "origin": "公共目录",
+    "region": "新疆",
+    "result": "未确认",
+    "url": "http://183.207.248.71/cntv/live1/xinjiangstv/xinjiangstv"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "新疆卫视",
+    "origin": "公共目录",
+    "region": "新疆",
+    "result": "未确认",
+    "url": "http://183.207.248.71/gitv/live1/G_XINJIANG/G_XINJIANG"
+   },
+   {
+    "kind": "satellite",
+    "name": "新疆卫视",
+    "origin": "公共目录",
+    "region": "新疆",
+    "url": "http://183.207.249.15/PLTV/3/224/3221225523/index.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "新疆卫视",
+    "origin": "公共目录",
+    "region": "新疆",
+    "url": "http://223.110.243.136/PLTV/3/224/3221225523/index.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "新疆卫视",
+    "origin": "公共目录",
+    "region": "新疆",
+    "url": "http://112.25.48.68/live/program/live/xjws/1300000/mnf.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "江苏·连云港公共",
+    "origin": "公共目录",
+    "region": "江苏",
+    "result": "未确认",
+    "url": "https://live.lyg1.com/ggpd/sd/live.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "江苏·连云港综合",
+    "origin": "公共目录",
+    "region": "江苏",
+    "result": "未确认",
+    "url": "https://live.lyg1.com/zhpd/sd/live.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "江苏卫视",
+    "origin": "公共目录",
+    "region": "江苏",
+    "result": "未确认",
+    "url": "http://39.134.24.166/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226200/index.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "江苏卫视",
+    "origin": "公共目录",
+    "region": "江苏",
+    "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225702/index.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "江苏卫视",
+    "origin": "公共目录",
+    "region": "江苏",
+    "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225743/index.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "江苏卫视",
+    "origin": "公共目录",
+    "region": "江苏",
+    "url": "http://112.25.48.68/live/program/live/jswshd/4000000/mnf.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "江苏卫视",
+    "origin": "公共目录",
+    "region": "江苏",
+    "url": "http://117.169.120.140:8080/live/hdjiangsustv/.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "江苏卫视",
+    "origin": "公共目录",
+    "region": "江苏",
+    "url": "http://183.207.248.71/cntv/live1/jiangsustv/jiangsustv"
+   },
+   {
+    "kind": "satellite",
+    "name": "江苏卫视",
+    "origin": "公共目录",
+    "region": "江苏",
+    "url": "http://183.207.249.34/PLTV/4/224/3221227402/index.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "江苏卫视",
+    "origin": "公共目录",
+    "region": "江苏",
+    "url": "http://223.110.245.157/ott.js.chinamobile.com/PLTV/3/224/3221227439/index.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "江苏卫视",
+    "origin": "公共目录",
+    "region": "江苏",
+    "url": "http://223.110.245.170/PLTV/3/224/3221227255/index.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "江苏卫视",
+    "origin": "公共目录",
+    "region": "江苏",
+    "url": "http://183.207.248.71/gitv/live1/JSWS-HD/JSWS-HD"
+   },
+   {
+    "kind": "satellite",
+    "name": "江苏卫视",
+    "origin": "公共目录",
+    "region": "江苏",
+    "url": "http://183.207.248.71/cntv/live1/HD-2500k-1080P-jiangsustv/HD-2500k-1080P-jiangsustv"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "江西卫视",
+    "origin": "公共目录",
+    "region": "江西",
+    "result": "未确认",
+    "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225705/index.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "江西卫视",
+    "origin": "公共目录",
+    "region": "江西",
+    "result": "未确认",
+    "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225746/index.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "江西卫视",
+    "origin": "公共目录",
+    "region": "江西",
+    "url": "http://112.25.48.68/live/program/live/jxwshd/4000000/mnf.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "江西卫视",
+    "origin": "公共目录",
+    "region": "江西",
+    "url": "http://183.207.248.71/cntv/live1/jiangxistv/jiangxistv"
+   },
+   {
+    "kind": "satellite",
+    "name": "江西卫视",
+    "origin": "公共目录",
+    "region": "江西",
+    "url": "http://183.207.249.11/PLTV/3/224/3221225536/index.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "江西卫视",
+    "origin": "公共目录",
+    "region": "江西",
+    "url": "http://223.110.245.170/PLTV/3/224/3221225536/index.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "江西卫视",
+    "origin": "公共目录",
+    "region": "江西",
+    "url": "http://223.110.254.199:6610/cntv/live1/jiangxistv/jiangxistv/1.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "江西卫视",
+    "origin": "公共目录",
+    "region": "江西",
+    "url": "http://117.169.120.140:8080/live/jiangxistv/.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "江西卫视",
+    "origin": "公共目录",
+    "region": "江西",
+    "url": "http://183.207.248.71/gitv/live1/JXWS/JXWS"
+   },
+   {
+    "kind": "satellite",
+    "name": "江西卫视",
+    "origin": "公共目录",
+    "region": "江西",
+    "url": "http://183.207.249.15/PLTV/4/224/3221225798/index.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "江西卫视",
+    "origin": "公共目录",
+    "region": "江西",
+    "url": "http://125.210.152.18:9090/live/JXWSHD_H265.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "浙江·绍兴综合",
+    "origin": "公共目录",
+    "region": "浙江",
+    "result": "未确认",
+    "url": "http://live.shaoxing.com.cn/video/s10001-sxtv1/index.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "浙江公共",
+    "origin": "公共目录",
+    "region": "浙江",
+    "result": "未确认",
+    "url": "https://ct-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "浙江公共",
+    "origin": "公共目录",
+    "region": "浙江",
+    "result": "未确认",
+    "url": "https://qiniup-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "浙江卫视",
+    "origin": "公共目录",
+    "region": "浙江",
+    "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225703/index.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "浙江卫视",
+    "origin": "公共目录",
+    "region": "浙江",
+    "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225744/index.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "浙江卫视",
+    "origin": "公共目录",
+    "region": "浙江",
+    "url": "http://112.25.48.68/live/program/live/zjwshd/4000000/mnf.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "浙江卫视",
+    "origin": "公共目录",
+    "region": "浙江",
+    "url": "http://183.207.248.71/cntv/live1/HD-2500k-1080P-zhejiangstv/HD-2500k-1080P-zhejiangstv"
+   },
+   {
+    "kind": "satellite",
+    "name": "浙江卫视",
+    "origin": "公共目录",
+    "region": "浙江",
+    "url": "http://183.207.248.71/cntv/live1/zhejiangstv/zhejiangstv"
+   },
+   {
+    "kind": "satellite",
+    "name": "浙江卫视",
+    "origin": "公共目录",
+    "region": "浙江",
+    "url": "http://183.207.249.34/PLTV/4/224/3221227393/index.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "浙江卫视",
+    "origin": "公共目录",
+    "region": "浙江",
+    "url": "http://223.110.243.173/PLTV/3/224/3221227215/index.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "浙江卫视",
+    "origin": "公共目录",
+    "region": "浙江",
+    "url": "http://223.110.245.143/ott.js.chinamobile.com/PLTV/3/224/3221227483/index.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "浙江卫视",
+    "origin": "公共目录",
+    "region": "浙江",
+    "url": "http://223.110.245.159/ott.js.chinamobile.com/PLTV/3/224/3221227393/index.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "浙江卫视",
+    "origin": "公共目录",
+    "region": "浙江",
+    "url": "http://223.110.254.210:6610/cntv/live1/zhejiangstv/zhejiangstv/1.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "浙江卫视",
+    "origin": "公共目录",
+    "region": "浙江",
+    "url": "http://183.207.248.71/gitv/live1/G_ZHEJIANG/G_ZHEJIANG"
+   },
+   {
+    "kind": "local",
+    "name": "浙江国际",
+    "origin": "公共目录",
+    "region": "浙江",
+    "url": "https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "浙江教科",
+    "origin": "公共目录",
+    "region": "浙江",
+    "result": "未确认",
+    "url": "https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8"
+   },
+   {
+    "kind": "local",
+    "name": "浙江新闻",
+    "origin": "公共目录",
+    "region": "浙江",
+    "url": "https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "浙江民生",
+    "origin": "公共目录",
+    "region": "浙江",
+    "result": "未确认",
+    "url": "https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "h264,1920,1080",
+    "kind": "local",
+    "name": "浙江经济",
+    "origin": "公共目录",
+    "region": "浙江",
+    "result": "hls",
+    "url": "https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "h264,1920,1080",
+    "kind": "local",
+    "name": "浙江钱江",
+    "origin": "公共目录",
+    "region": "浙江",
+    "result": "hls",
+    "url": "https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "深圳卫视",
+    "origin": "公共目录",
+    "region": "广东",
+    "url": "http://39.134.24.166/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226205/index.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "深圳卫视",
+    "origin": "公共目录",
+    "region": "广东",
+    "result": "未确认",
+    "url": "http://39.134.39.39/PLTV/88888888/224/3221226199/index.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "深圳卫视",
+    "origin": "公共目录",
+    "region": "广东",
+    "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225700/index.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "深圳卫视",
+    "origin": "公共目录",
+    "region": "广东",
+    "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225741/index.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "深圳卫视",
+    "origin": "公共目录",
+    "region": "广东",
+    "url": "http://39.135.138.59:18890/PLTV/88888910/224/3221225741/index.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "深圳卫视",
+    "origin": "公共目录",
+    "region": "广东",
+    "url": "http://112.25.48.68/live/program/live/szwshd/4000000/mnf.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "深圳卫视",
+    "origin": "公共目录",
+    "region": "广东",
+    "url": "http://117.169.120.140:8080/live/hdshenzhenstv/.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "深圳卫视",
+    "origin": "公共目录",
+    "region": "广东",
+    "url": "http://183.207.249.37/PLTV/4/224/3221227307/index.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "深圳卫视",
+    "origin": "公共目录",
+    "region": "广东",
+    "url": "http://223.110.243.171/PLTV/3/224/3221227217/index.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "深圳卫视",
+    "origin": "公共目录",
+    "region": "广东",
+    "url": "http://223.110.245.139/PLTV/4/224/3221227307/index.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "深圳卫视",
+    "origin": "公共目录",
+    "region": "广东",
+    "url": "http://183.207.248.71/cntv/live1/HD-2500k-1080P-shenzhenstv/HD-2500k-1080P-shenzhenstv"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "local",
+    "name": "甘肃公共",
+    "origin": "公共目录",
+    "region": "甘肃",
+    "result": "未确认",
+    "url": "https://hls.gstv.com.cn/49048r/3t5xyc.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "西藏卫视",
+    "origin": "公共目录",
+    "region": "西藏",
+    "result": "未确认",
+    "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225723/index.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "西藏卫视",
+    "origin": "公共目录",
+    "region": "西藏",
+    "result": "未确认",
+    "url": "http://117.169.120.140:8080/live/xizangstv/.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "西藏卫视",
+    "origin": "公共目录",
+    "region": "西藏",
+    "result": "未确认",
+    "url": "http://183.207.249.16/PLTV/3/224/3221225523/index.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "贵州卫视",
+    "origin": "公共目录",
+    "region": "贵州",
+    "result": "未确认",
+    "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225728/index.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "贵州卫视",
+    "origin": "公共目录",
+    "region": "贵州",
+    "url": "http://183.207.248.71/gitv/live1/G_GUIZHOU/G_GUIZHOU"
+   },
+   {
+    "kind": "satellite",
+    "name": "贵州卫视",
+    "origin": "公共目录",
+    "region": "贵州",
+    "url": "http://223.110.245.149/ott.js.chinamobile.com/PLTV/3/224/3221225787/index.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "贵州卫视",
+    "origin": "公共目录",
+    "region": "贵州",
+    "url": "http://125.210.152.18:9090/live/GZWSHD_H265.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "辽宁卫视",
+    "origin": "公共目录",
+    "region": "辽宁",
+    "result": "未确认",
+    "url": "http://39.134.39.37/PLTV/88888888/224/3221226209/index.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "辽宁卫视",
+    "origin": "公共目录",
+    "region": "辽宁",
+    "result": "未确认",
+    "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225735/index.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "辽宁卫视",
+    "origin": "公共目录",
+    "region": "辽宁",
+    "url": "http://39.135.138.59:18890/PLTV/88888910/224/3221225696/index.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "辽宁卫视",
+    "origin": "公共目录",
+    "region": "辽宁",
+    "url": "http://112.25.48.68/live/program/live/lnwshd/4000000/mnf.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "辽宁卫视",
+    "origin": "公共目录",
+    "region": "辽宁",
+    "url": "http://223.110.245.145/ott.js.chinamobile.com/PLTV/3/224/3221227410/index.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "辽宁卫视",
+    "origin": "公共目录",
+    "region": "辽宁",
+    "url": "http://125.210.152.18:9090/live/LNWSHD_H265.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "辽宁卫视",
+    "origin": "公共目录",
+    "region": "辽宁",
+    "url": "http://183.207.248.71/cntv/live1/liaoningstv/liaoningstv"
+   },
+   {
+    "kind": "satellite",
+    "name": "辽宁卫视",
+    "origin": "公共目录",
+    "region": "辽宁",
+    "url": "http://183.207.249.12/PLTV/4/224/3221225802/index.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "辽宁卫视",
+    "origin": "公共目录",
+    "region": "辽宁",
+    "url": "http://183.207.249.71/PLTV/3/224/3221225566/index.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "陕西卫视",
+    "origin": "公共目录",
+    "region": "陕西",
+    "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225729/index.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "陕西卫视",
+    "origin": "公共目录",
+    "region": "陕西",
+    "result": "未确认",
+    "url": "http://223.110.245.139/PLTV/4/224/3221227022/index.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "陕西卫视",
+    "origin": "公共目录",
+    "region": "陕西",
+    "url": "http://112.25.48.68/live/program/live/sxws/1300000/mnf.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "青海卫视",
+    "origin": "公共目录",
+    "region": "青海",
+    "result": "未确认",
+    "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225727/index.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "青海卫视",
+    "origin": "公共目录",
+    "region": "青海",
+    "result": "未确认",
+    "url": "http://112.25.48.68/live/program/live/qhws/1300000/mnf.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "cctv",
+    "name": "CCTV-4",
+    "origin": "公共目录",
+    "region": "全国",
+    "result": "未确认",
+    "url": "https://cdnbarinas.tvzamora.com/cctv/index.m3u8"
+   },
+   {
+    "kind": "cctv",
+    "name": "CGTN",
+    "origin": "公共目录",
+    "region": "全国",
+    "url": "https://cdn-6.nxplay.com.br/CGTN/index.m3u8"
+   }
+  ],
+  "华语精选": [
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "cctv",
+    "name": "CCTV-2",
+    "origin": "华语精选",
+    "region": "全国",
+    "result": "未确认",
+    "url": "http://107.150.60.122/live/cctv2hd.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "cctv",
+    "name": "CCTV-2",
+    "origin": "华语精选",
+    "region": "全国",
+    "result": "未确认",
+    "url": "http://192.151.150.154/live/cctv2hd.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "cctv",
+    "name": "CCTV-2",
+    "origin": "华语精选",
+    "region": "全国",
+    "result": "未确认",
+    "url": "http://204.12.221.218:8181/3m1080p/cctv2.m3u8"
+   },
+   {
+    "kind": "cctv",
+    "name": "CCTV-2",
+    "origin": "华语精选",
+    "region": "全国",
+    "url": "http://74.91.26.218:82/live/cctv2hd.m3u8"
+   },
+   {
+    "kind": "cctv",
+    "name": "CCTV-3",
+    "origin": "华语精选",
+    "region": "全国",
+    "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv3hd"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "cctv",
+    "name": "CCTV-3",
+    "origin": "华语精选",
+    "region": "全国",
+    "result": "hls",
+    "url": "http://69.30.245.50/live/cctv3.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "cctv",
+    "name": "CCTV-3",
+    "origin": "华语精选",
+    "region": "全国",
+    "result": "未确认",
+    "url": "http://74.91.26.218:82/live/cctv3hd.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "cctv",
+    "name": "CCTV-4",
+    "origin": "华语精选",
+    "region": "全国",
+    "result": "hls",
+    "url": "http://173.208.212.130:8181/1080p/cctv4.m3u8"
+   },
+   {
+    "kind": "cctv",
+    "name": "CCTV-4",
+    "origin": "华语精选",
+    "region": "全国",
+    "url": "http://74.91.26.218:82/live/cctv4hd.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "cctv",
+    "name": "CCTV-5+",
+    "origin": "华语精选",
+    "region": "全国",
+    "result": "hls",
+    "url": "http://120.76.248.139/live/bfgd/4200000246.m3u8"
+   },
+   {
+    "at": "2026-12-22T09:12:00+00:00",
+    "codec": "",
+    "kind": "cctv",
+    "name": "CCTV-6",
+    "origin": "华语精选",
+    "region": "全国",
+    "result": "hls",
+    "url": "http://198.204.240.250:82/live/cctv6.m3u8"
+   },
+   {
+    "kind": "cctv",
+    "name": "CCTV-6",
+    "origin": "华语精选",
+    "region": "全国",
+    "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv6hd"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "cctv",
+    "name": "CCTV-6",
+    "origin": "华语精选",
+    "region": "全国",
+    "result": "hls",
+    "url": "http://69.30.245.50/live/cctv6.m3u8"
+   },
+   {
+    "kind": "cctv",
+    "name": "CCTV-6",
+    "origin": "华语精选",
+    "region": "全国",
+    "url": "http://74.91.26.218:82/live/cctv6hd.m3u8"
+   },
+   {
+    "at": "2026-12-22T09:12:00+00:00",
+    "codec": "",
+    "kind": "cctv",
+    "name": "CCTV-7",
+    "origin": "华语精选",
+    "region": "全国",
+    "result": "hls",
+    "url": "http://69.30.245.50/live/cctv7.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "cctv",
+    "name": "CCTV-7",
+    "origin": "华语精选",
+    "region": "全国",
+    "result": "未确认",
+    "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv7hd"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "cctv",
+    "name": "CCTV-7",
+    "origin": "华语精选",
+    "region": "全国",
+    "result": "hls",
+    "url": "http://74.91.26.218:82/live/cctv7hd.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "cctv",
+    "name": "CCTV-8",
+    "origin": "华语精选",
+    "region": "全国",
+    "result": "hls",
+    "url": "http://173.208.212.130:8181/720p/cctv8.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "cctv",
+    "name": "CCTV-8",
+    "origin": "华语精选",
+    "region": "全国",
+    "result": "未确认",
+    "url": "http://69.30.245.50/live/cctv8.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "cctv",
+    "name": "CCTV-8",
+    "origin": "华语精选",
+    "region": "全国",
+    "result": "hls",
+    "url": "http://74.91.26.218:82/live/cctv8hd.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "cctv",
+    "name": "CCTV-9",
+    "origin": "华语精选",
+    "region": "全国",
+    "result": "hls",
+    "url": "http://192.151.150.154/live/cctv9hd.m3u8"
+   },
+   {
+    "kind": "cctv",
+    "name": "CCTV-9",
+    "origin": "华语精选",
+    "region": "全国",
+    "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv9hd"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "h264,1280,720",
+    "kind": "cctv",
+    "name": "CCTV-9",
+    "origin": "华语精选",
+    "region": "全国",
+    "result": "hls",
+    "url": "http://74.91.26.218:82/live/cctv9hd.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "cctv",
+    "name": "CCTV-10",
+    "origin": "华语精选",
+    "region": "全国",
+    "result": "hls",
+    "url": "http://69.30.245.50/live/cctv10.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "cctv",
+    "name": "CCTV-10",
+    "origin": "华语精选",
+    "region": "全国",
+    "result": "未确认",
+    "url": "http://204.12.221.218:8181/3m1080p/cctv10.m3u8"
+   },
+   {
+    "at": "2026-12-22T09:12:00+00:00",
+    "codec": "",
+    "kind": "cctv",
+    "name": "CCTV-12",
+    "origin": "华语精选",
+    "region": "全国",
+    "result": "内容或地址异常",
+    "url": "http://74.91.26.218:82/live/cctv12hd.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "cctv",
+    "name": "CCTV-13",
+    "origin": "华语精选",
+    "region": "全国",
+    "result": "hls",
+    "url": "http://120.76.248.139/live/bfgd/4200000067.m3u8"
+   },
+   {
+    "kind": "cctv",
+    "name": "CCTV-13",
+    "origin": "华语精选",
+    "region": "全国",
+    "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv13hd"
+   },
+   {
+    "kind": "cctv",
+    "name": "CCTV-13",
+    "origin": "华语精选",
+    "region": "全国",
+    "url": "http://74.91.26.218:82/live/cctv13hd.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "h264,1920,1080",
+    "kind": "cctv",
+    "name": "CCTV-13",
+    "origin": "华语精选",
+    "region": "全国",
+    "result": "hls",
+    "url": "http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "cctv",
+    "name": "CCTV-14",
+    "origin": "华语精选",
+    "region": "全国",
+    "result": "hls",
+    "url": "http://204.12.221.218:8181/3m1080p/cctv14.m3u8"
+   },
+   {
+    "at": "2026-12-22T09:12:00+00:00",
+    "codec": "",
+    "kind": "cctv",
+    "name": "CCTV-14",
+    "origin": "华语精选",
+    "region": "全国",
+    "result": "端口不在检测范围",
+    "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv14hd"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "cctv",
+    "name": "CCTV-14",
+    "origin": "华语精选",
+    "region": "全国",
+    "result": "未确认",
+    "url": "http://74.91.26.218:82/live/cctv14hd.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "cctv",
+    "name": "CCTV-15",
+    "origin": "华语精选",
+    "region": "全国",
+    "result": "未确认",
+    "url": "http://204.12.221.218:8181/3m1080p/cctv15.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "cctv",
+    "name": "CCTV-15",
+    "origin": "华语精选",
+    "region": "全国",
+    "result": "未确认",
+    "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv15hd"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "cctv",
+    "name": "CCTV-15",
+    "origin": "华语精选",
+    "region": "全国",
+    "result": "未确认",
+    "url": "http://74.91.26.218:82/live/cctv15hd.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "cctv",
+    "name": "CCTV-17",
+    "origin": "华语精选",
+    "region": "全国",
+    "result": "未确认",
+    "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv17hd"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "cctv",
+    "name": "CCTV-17",
+    "origin": "华语精选",
+    "region": "全国",
+    "result": "hls",
+    "url": "http://74.91.26.218:82/live/cctv17hd.m3u8"
+   },
+   {
+    "at": "2026-12-22T09:12:00+00:00",
+    "codec": "",
+    "kind": "cctv",
+    "name": "CGTN",
+    "origin": "华语精选",
+    "region": "全国",
+    "result": "hls",
+    "url": "https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "cctv",
+    "name": "CGTN",
+    "origin": "华语精选",
+    "region": "全国",
+    "result": "未确认",
+    "url": "https://cdn-6.nxplay.com.br/CGTN/index.m3u8"
+   },
+   {
+    "kind": "cctv",
+    "name": "CGTN",
+    "origin": "华语精选",
+    "region": "全国",
+    "url": "https://hlspackager.akamaized.net/live/DB/CGTN_ENGLISH/HLS/CGTN_ENGLISH.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "h264,1280,720",
+    "kind": "cctv",
+    "name": "CGTN",
+    "origin": "华语精选",
+    "region": "全国",
+    "result": "hls",
+    "url": "https://0472.org/hls/cgtn.m3u8"
+   },
+   {
+    "kind": "cctv",
+    "name": "CGTN",
+    "origin": "华语精选",
+    "region": "全国",
+    "url": "https://english-livebkali.cgtn.com/live/encgtn_0.m3u8"
+   },
+   {
+    "kind": "cctv",
+    "name": "CGTN",
+    "origin": "华语精选",
+    "region": "全国",
+    "url": "http://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8"
+   },
+   {
+    "kind": "cctv",
+    "name": "CGTN",
+    "origin": "华语精选",
+    "region": "全国",
+    "url": "https://english-liveali.cgtn.com/hls/yypdyyctzb/yypdyyctzbcd/playlist.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "东南卫视",
+    "origin": "华语精选",
+    "region": "福建",
+    "result": "未确认",
+    "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dnwshd"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "东南卫视",
+    "origin": "华语精选",
+    "region": "福建",
+    "result": "hls",
+    "url": "http://live.zohi.tv/video/s10001-fztv-3/index.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "云南卫视",
+    "origin": "华语精选",
+    "region": "云南",
+    "result": "未确认",
+    "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ynwshd"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "内蒙古卫视",
+    "origin": "华语精选",
+    "region": "内蒙古",
+    "result": "未确认",
+    "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nmgws"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "内蒙古卫视",
+    "origin": "华语精选",
+    "region": "内蒙古",
+    "result": "未确认",
+    "url": "http://play1-qk.nmtv.cn/live/1769652018126032.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "北京卫视",
+    "origin": "华语精选",
+    "region": "北京",
+    "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=bjwshd"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "吉林卫视",
+    "origin": "华语精选",
+    "region": "吉林",
+    "result": "未确认",
+    "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jlwshd"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "四川卫视",
+    "origin": "华语精选",
+    "region": "四川",
+    "result": "未确认",
+    "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=scwshd"
+   },
+   {
+    "at": "2026-12-22T09:12:00+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "安徽卫视",
+    "origin": "华语精选",
+    "region": "安徽",
+    "result": "hls",
+    "url": "http://204.12.221.218:8181/3m1080p/ahws.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "安徽卫视",
+    "origin": "华语精选",
+    "region": "安徽",
+    "result": "未确认",
+    "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ahwshd"
+   },
+   {
+    "kind": "satellite",
+    "name": "山东卫视",
+    "origin": "华语精选",
+    "region": "山东",
+    "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sdwshd"
+   },
+   {
+    "at": "2026-12-22T09:12:00+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "山西卫视",
+    "origin": "华语精选",
+    "region": "山西",
+    "result": "端口不在检测范围",
+    "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sxwshd"
+   },
+   {
+    "at": "2026-12-22T09:12:00+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "广东卫视",
+    "origin": "华语精选",
+    "region": "广东",
+    "result": "hls",
+    "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gdwshd"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "广西卫视",
+    "origin": "华语精选",
+    "region": "广西",
+    "result": "未确认",
+    "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gxwshd"
+   },
+   {
+    "kind": "satellite",
+    "name": "新疆卫视",
+    "origin": "华语精选",
+    "region": "新疆",
+    "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xjws"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "江苏卫视",
+    "origin": "华语精选",
+    "region": "江苏",
+    "result": "未确认",
+    "url": "http://204.12.221.218:8181/3m1080p/jsws.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "江苏卫视",
+    "origin": "华语精选",
+    "region": "江苏",
+    "result": "未确认",
+    "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jswshd"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "江西卫视",
+    "origin": "华语精选",
+    "region": "江西",
+    "result": "未确认",
+    "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jxwshd"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "河南卫视",
+    "origin": "华语精选",
+    "region": "河南",
+    "result": "未确认",
+    "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hawshd"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "h264,1920,1080",
+    "kind": "satellite",
+    "name": "浙江卫视",
+    "origin": "华语精选",
+    "region": "浙江",
+    "result": "hls",
+    "url": "http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "浙江卫视",
+    "origin": "华语精选",
+    "region": "浙江",
+    "result": "未确认",
+    "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=zjwshd"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "h264,1920,1080",
+    "kind": "satellite",
+    "name": "浙江卫视",
+    "origin": "华语精选",
+    "region": "浙江",
+    "result": "hls",
+    "url": "http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "海南卫视",
+    "origin": "华语精选",
+    "region": "海南",
+    "result": "未确认",
+    "url": "http://120.76.248.139/live/bfgd/4200000473.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "湖北卫视",
+    "origin": "华语精选",
+    "region": "湖北",
+    "result": "未确认",
+    "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hbwshd"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "湖南卫视",
+    "origin": "华语精选",
+    "region": "湖南",
+    "result": "未确认",
+    "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hnwshd"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "湖南卫视",
+    "origin": "华语精选",
+    "region": "湖南",
+    "result": "hls",
+    "url": "http://74.91.26.218:82/live/hnwshd.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "甘肃卫视",
+    "origin": "华语精选",
+    "region": "甘肃",
+    "result": "未确认",
+    "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gswshd"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "贵州卫视",
+    "origin": "华语精选",
+    "region": "贵州",
+    "result": "未确认",
+    "url": "http://204.12.221.218:8181/3m1080p/gzws.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "贵州卫视",
+    "origin": "华语精选",
+    "region": "贵州",
+    "result": "未确认",
+    "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gzwshd"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "辽宁卫视",
+    "origin": "华语精选",
+    "region": "辽宁",
+    "result": "hls",
+    "url": "http://204.12.221.218:8181/3m1080p/lnws.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "辽宁卫视",
+    "origin": "华语精选",
+    "region": "辽宁",
+    "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=lnwshd"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "重庆卫视",
+    "origin": "华语精选",
+    "region": "重庆",
+    "result": "未确认",
+    "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cqwshd"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "陕西卫视",
+    "origin": "华语精选",
+    "region": "陕西",
+    "result": "未确认",
+    "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=snwshd"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "青海卫视",
+    "origin": "华语精选",
+    "region": "青海",
+    "result": "未确认",
+    "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=qhws"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "黑龙江卫视",
+    "origin": "华语精选",
+    "region": "黑龙江",
+    "result": "未确认",
+    "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hljwshd"
+   }
+  ],
+  "运营商备选": [
+   {
+    "kind": "cctv",
+    "name": "CCTV-1",
+    "origin": "运营商备选",
+    "region": "全国",
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226559/index.m3u8"
+   },
+   {
+    "kind": "cctv",
+    "name": "CCTV-2",
+    "origin": "运营商备选",
+    "region": "全国",
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225588/index.m3u8"
+   },
+   {
+    "kind": "cctv",
+    "name": "CCTV-3",
+    "origin": "运营商备选",
+    "region": "全国",
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226021/index.m3u8"
+   },
+   {
+    "kind": "cctv",
+    "name": "CCTV-4",
+    "origin": "运营商备选",
+    "region": "全国",
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226428/index.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "cctv",
+    "name": "CCTV-5",
+    "origin": "运营商备选",
+    "region": "全国",
+    "result": "未确认",
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226019/index.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "cctv",
+    "name": "CCTV-5+",
+    "origin": "运营商备选",
+    "region": "全国",
+    "result": "未确认",
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225603/index.m3u8"
+   },
+   {
+    "kind": "cctv",
+    "name": "CCTV-6",
+    "origin": "运营商备选",
+    "region": "全国",
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226010/index.m3u8"
+   },
+   {
+    "kind": "cctv",
+    "name": "CCTV-7",
+    "origin": "运营商备选",
+    "region": "全国",
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225733/index.m3u8"
+   },
+   {
+    "kind": "cctv",
+    "name": "CCTV-8",
+    "origin": "运营商备选",
+    "region": "全国",
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226008/index.m3u8"
+   },
+   {
+    "kind": "cctv",
+    "name": "CCTV-9",
+    "origin": "运营商备选",
+    "region": "全国",
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225734/index.m3u8"
+   },
+   {
+    "kind": "cctv",
+    "name": "CCTV-10",
+    "origin": "运营商备选",
+    "region": "全国",
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226473/index.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "cctv",
+    "name": "CCTV-11",
+    "origin": "运营商备选",
+    "region": "全国",
+    "result": "未确认",
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226565/index.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "cctv",
+    "name": "CCTV-12",
+    "origin": "运营商备选",
+    "region": "全国",
+    "result": "未确认",
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226568/index.m3u8"
+   },
+   {
+    "kind": "cctv",
+    "name": "CCTV-13",
+    "origin": "运营商备选",
+    "region": "全国",
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226571/index.m3u8"
+   },
+   {
+    "kind": "cctv",
+    "name": "CCTV-14",
+    "origin": "运营商备选",
+    "region": "全国",
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226591/index.m3u8"
+   },
+   {
+    "kind": "cctv",
+    "name": "CCTV-15",
+    "origin": "运营商备选",
+    "region": "全国",
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226476/index.m3u8"
+   },
+   {
+    "at": "2026-12-22T09:12:00+00:00",
+    "codec": "",
+    "kind": "cctv",
+    "name": "CCTV-16",
+    "origin": "运营商备选",
+    "region": "全国",
+    "result": "TimeoutError",
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226100/index.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "cctv",
+    "name": "CCTV-17",
+    "origin": "运营商备选",
+    "region": "全国",
+    "result": "未确认",
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225765/index.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "安徽卫视",
+    "origin": "运营商备选",
+    "region": "安徽",
+    "result": "未确认",
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226391/index.m3u8"
+   },
+   {
+    "at": "2026-12-22T09:12:00+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "兵团卫视",
+    "origin": "运营商备选",
+    "region": "新疆",
+    "result": "TimeoutError",
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226439/index.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "北京卫视",
+    "origin": "运营商备选",
+    "region": "北京",
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226450/index.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "重庆卫视",
+    "origin": "运营商备选",
+    "region": "重庆",
+    "result": "未确认",
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226409/index.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "东方卫视",
+    "origin": "运营商备选",
+    "region": "上海",
+    "result": "未确认",
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226345/index.m3u8"
+   },
+   {
+    "at": "2026-12-22T09:12:00+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "东南卫视",
+    "origin": "运营商备选",
+    "region": "福建",
+    "result": "TimeoutError",
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226341/index.m3u8"
+   },
+   {
+    "at": "2026-12-22T09:12:00+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "甘肃卫视",
+    "origin": "运营商备选",
+    "region": "甘肃",
+    "result": "TimeoutError",
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225633/index.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "广东卫视",
+    "origin": "运营商备选",
+    "region": "广东",
+    "result": "未确认",
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226248/index.m3u8"
+   },
+   {
+    "at": "2026-12-22T09:12:00+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "广西卫视",
+    "origin": "运营商备选",
+    "region": "广西",
+    "result": "TimeoutError",
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226549/index.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "贵州卫视",
+    "origin": "运营商备选",
+    "region": "贵州",
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226474/index.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "河北卫视",
+    "origin": "运营商备选",
+    "region": "河北",
+    "result": "未确认",
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226406/index.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "黑龙江卫视",
+    "origin": "运营商备选",
+    "region": "黑龙江",
+    "result": "未确认",
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226327/index.m3u8"
+   },
+   {
+    "at": "2026-12-22T09:12:00+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "河南卫视",
+    "origin": "运营商备选",
+    "region": "河南",
+    "result": "TimeoutError",
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226480/index.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "湖北卫视",
+    "origin": "运营商备选",
+    "region": "湖北",
+    "result": "未确认",
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226477/index.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "湖南卫视",
+    "origin": "运营商备选",
+    "region": "湖南",
+    "result": "未确认",
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226307/index.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "江苏卫视",
+    "origin": "运营商备选",
+    "region": "江苏",
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226310/index.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "江西卫视",
+    "origin": "运营商备选",
+    "region": "江西",
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226344/index.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "吉林卫视",
+    "origin": "运营商备选",
+    "region": "吉林",
+    "result": "未确认",
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226397/index.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "辽宁卫视",
+    "origin": "运营商备选",
+    "region": "辽宁",
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226546/index.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "内蒙古卫视",
+    "origin": "运营商备选",
+    "region": "内蒙古",
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225634/index.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "宁夏卫视",
+    "origin": "运营商备选",
+    "region": "宁夏",
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225632/index.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "青海卫视",
+    "origin": "运营商备选",
+    "region": "青海",
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225628/index.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "山东卫视",
+    "origin": "运营商备选",
+    "region": "山东",
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226456/index.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "山西卫视",
+    "origin": "运营商备选",
+    "region": "山西",
+    "result": "未确认",
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225624/index.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "陕西卫视",
+    "origin": "运营商备选",
+    "region": "陕西",
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225625/index.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "深圳卫视",
+    "origin": "运营商备选",
+    "region": "广东",
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226313/index.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "四川卫视",
+    "origin": "运营商备选",
+    "region": "四川",
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226338/index.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "天津卫视",
+    "origin": "运营商备选",
+    "region": "天津",
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226459/index.m3u8"
+   },
+   {
+    "at": "2026-12-22T08:45:41+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "海南卫视",
+    "origin": "运营商备选",
+    "region": "海南",
+    "result": "未确认",
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226465/index.m3u8"
+   },
+   {
+    "at": "2026-12-22T09:12:00+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "厦门卫视",
+    "origin": "运营商备选",
+    "region": "福建",
+    "result": "TimeoutError",
+    "url": "http://ott.mobaibox.com/PLTV/3/224/3221226996/index.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "新疆卫视",
+    "origin": "运营商备选",
+    "region": "新疆",
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225635/index.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "西藏卫视",
+    "origin": "运营商备选",
+    "region": "西藏",
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225638/index.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "延边卫视",
+    "origin": "运营商备选",
+    "region": "吉林",
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226516/index.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "云南卫视",
+    "origin": "运营商备选",
+    "region": "云南",
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226444/index.m3u8"
+   },
+   {
+    "kind": "satellite",
+    "name": "浙江卫视",
+    "origin": "运营商备选",
+    "region": "浙江",
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226339/index.m3u8"
+   }
+  ]
+ },
+ "health": {
+  "00154188a07844e777c4d9454a56fff7593b334558d07a4a444a3fe6008de940": {
+   "at": "2026-12-22T09:12:00+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "端口不在检测范围"
+  },
+  "00da7159ecd93ea1fee4941968072a2033f6fd037ade8ea296bdde431276813c": {
+   "at": "2026-12-22T09:12:00+00:00",
+   "fail": 0,
+   "ms": 1835,
+   "ok": 1,
+   "result": "hls"
+  },
+  "00dccc5da0f6ec54261afc8d16b8c502ad4c2737ff14749f5267c73e0a05497f": {
+   "at": "2026-12-22T09:12:00+00:00",
+   "codec": "h264,1920,1080",
+   "fail": 0,
+   "ms": 1157,
+   "ok": 1,
+   "result": "hls"
+  },
+  "02d12d278408966419fbaa040b480ea951e84c995aaec5ab17aa0627150361b6": {
+   "at": "2026-12-22T09:12:00+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "内容或地址异常"
+  },
+  "03998edf801a34d9db30978b3aa42f057ed5ecdc7a80a3743bd25b36666e1c41": {
+   "at": "2026-12-22T09:12:00+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "内容或地址异常"
+  },
+  "03d24d738bffea25036df6ff5450d6b38822a3d4edbf088e43a3c17d22d17fb3": {
+   "at": "2026-12-22T09:12:00+00:00",
+   "codec": "h264,720,404",
+   "fail": 0,
+   "ms": 884,
+   "ok": 1,
+   "result": "hls"
+  },
+  "04136e17e250ce3f9d9a8c5a4e0ef47b1c814ad03bf10fed591aa0a3d86844e8": {
+   "at": "2026-12-22T09:12:00+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "TimeoutError"
+  },
+  "04421ab13d65acf5f800af9289f2f2e7b0d2a194f906d11c3a3f6a8c963e97c0": {
+   "at": "2026-12-22T09:12:00+00:00",
+   "codec": "h264,1920,1080",
+   "fail": 0,
+   "ms": 1490,
+   "ok": 1,
+   "result": "hls"
+  },
+  "0495fdbfeb15ea4aeb7e3a0722028ddd9c20968e381dc843cb9ec251e72ac461": {
+   "at": "2026-12-22T09:12:00+00:00",
+   "fail": 0,
+   "ms": 1383,
+   "ok": 1,
+   "result": "hls"
+  },
+  "05045d0ca0421b6f4f7a00dba25975625a8505473a3085d8329dcbcbcf3a96fc": {
+   "at": "2026-12-22T09:12:00+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "TimeoutError"
+  },
+  "07967d4d5c6ea62b03c2abc9592e39181ca99f14595858e08a13a4fd8d61f9a6": {
+   "at": "2026-12-22T09:12:00+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "端口不在检测范围"
+  },
+  "0796a646dc1a04631f82a83655abe174d15c456883ce8328129d231ea3363a29": {
+   "at": "2026-12-22T09:12:00+00:00",
+   "fail": 0,
+   "ms": 57,
+   "ok": 1,
+   "result": "hls"
+  },
+  "08a4f2e6e7beb3963e0d42968eb4eb524ebb736db7962f8068c520a286f0aed8": {
+   "at": "2026-12-22T09:12:00+00:00",
+   "fail": 0,
+   "ms": 135,
+   "ok": 1,
+   "result": "config"
+  },
+  "08ffab0d4268240208961ab417b1cf70b1cdc5d69763c5bc4c2ae91a9fd9c2e6": {
+   "at": "2026-12-22T09:12:00+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "内容或地址异常"
+  },
+  "0a68ea38f95552e441a90be1e331de22dde9d09fd3f2062aed44b2eeb008ed21": {
+   "at": "2026-12-22T09:12:00+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "TimeoutError"
+  },
+  "0aac8ddc6d31aba3344b5e57a24017a9f171eea83c96330bee6491e959a23a66": {
+   "at": "2026-12-22T09:12:00+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "TimeoutError"
+  },
+  "0c4a791ba793aebe22784272a70d2e59cc9965ad7ea56fcc7bb849aa1279a786": {
+   "at": "2026-12-22T09:12:00+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "端口不在检测范围"
+  },
+  "0c72b109e7ced934f5a7eddea0e86ab0e0786d55572ab750f547e8c96343f7ee": {
+   "at": "2026-12-22T09:12:00+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "内容或地址异常"
+  },
+  "0ccd1d8a76d3ec549717a02231d8690c6cf0086381933f38c998ab325ac30476": {
+   "at": "2026-12-22T09:12:00+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "TimeoutError"
+  },
+  "0d39e1ba99e2dd324e9a8e9d0110619af52ee78e393b4ab16fa7c5deeb8e2807": {
+   "at": "2026-12-22T09:12:00+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "TimeoutError"
+  },
+  "0d6170ad335dd731054989f6cf0dfedfcd6ccf610643ce8c41da5b9845447d1e": {
+   "at": "2026-12-22T09:12:00+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "TimeoutError"
+  },
+  "0d6f041244d500841b041ec9975271b8b1755614185d0f2f85fd21c8ee679043": {
+   "at": "2026-12-22T09:12:00+00:00",
+   "fail": 0,
+   "ms": 2424,
+   "ok": 1,
+   "result": "hls"
+  },
+  "0d7c241e2560c396ddff73b172426068c995843abbb5ad9ff82791f43b9e4992": {
+   "at": "2026-12-22T09:12:00+00:00",
+   "fail": 0,
+   "ms": 226,
+   "ok": 1,
+   "result": "hls"
+  },
+  "0f086c102c612d98cc3af407a90839eb2b9a4b399ff18309acb3748cd1c92792": {
+   "at": "2026-12-22T09:12:00+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "端口不在检测范围"
+  },
+  "10cade987d9da0126ff0fe4433b5aab7c4bddd475eac0d681f42af2c786a0e26": {
+   "at": "2026-12-22T09:12:00+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "TimeoutError"
+  },
+  "130e0c59fdddae41eda52fc016fb9d4c243ae86c00d4334f767f2e4673ce32c2": {
+   "at": "2026-12-22T09:12:00+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "内容或地址异常"
+  },
+  "13f57d031ec99d33a9bbf316e09d0c1386741ea6cd2a18cd9efbf831058efa97": {
+   "at": "2026-12-22T09:12:00+00:00",
+   "fail": 0,
+   "ms": 200,
+   "ok": 1,
+   "result": "hls"
+  },
+  "15395575386082f290bf50e43cea78b5ddd42530c742e705fa8783c641150149": {
+   "at": "2026-12-22T09:12:00+00:00",
+   "codec": "h264,720,576",
+   "fail": 0,
+   "ms": 1119,
+   "ok": 1,
+   "result": "hls"
+  },
+  "15e95cb3506643bd45dcd67f565cd9b249f04b850019b790071bfe2a73f7cd3e": {
+   "at": "2026-12-22T09:12:00+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "TimeoutError"
+  },
+  "16b6f5314d1f07aec0c4523c357b01a3a53aca576e19dd6e59899912b17717ab": {
+   "at": "2026-12-22T09:12:00+00:00",
+   "fail": 0,
+   "ms": 1224,
+   "ok": 1,
+   "result": "hls"
+  },
+  "1747387d93051bf85a76546db4c8f27323a13eaaf9e37fc0fda2246d2e2483e2": {
+   "at": "2026-12-22T09:12:00+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "TimeoutError"
+  },
+  "1754a756a0d4dc5e5005ed39c4dd88669a49d9cd7c90e1ed53e36d9c44b6057e": {
+   "at": "2026-12-22T09:12:00+00:00",
+   "fail": 0,
+   "ms": 1967,
+   "ok": 1,
+   "result": "hls"
+  },
+  "181d1b7e57f8e2de0e2da114be633b9709eea5cbc8322765ba5383c6ea104787": {
+   "at": "2026-12-22T09:12:00+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "TimeoutError"
+  },
+  "1844304d9f65ceed66e1218c8cb1bc25ec19e07205f4411e07f110dcb14dc1a8": {
+   "at": "2026-12-22T09:12:00+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "端口不在检测范围"
+  },
+  "18662b118894f206ada6bc0d38321634364420f24ec8827ca629632fbd7bc38e": {
+   "at": "2026-12-22T09:12:00+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "TimeoutError"
+  },
+  "192ce362c9ade7cc3e8b374dfcaa09594e6f1977427d3670c045f82a768e23ed": {
+   "at": "2026-12-22T09:12:00+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "TimeoutError"
+  },
+  "1949d08ce72b30d43e6f5efeb580566e831438f30c7d3321e965c7f89273e87a": {
+   "at": "2026-12-22T09:12:00+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "HTTP 403"
+  },
+  "1a7ece860d44c47062bb0e55c29422008af6eb3e9a582e5785cd1650af584b26": {
+   "at": "2026-12-22T09:12:00+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "TimeoutError"
+  },
+  "1aab539aea2f4296f0c74ab5a46312bae0c451489f9cc27bfbfd66642f2e41d8": {
+   "at": "2026-12-22T09:12:00+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "TimeoutError"
+  },
+  "1adc97eba9416109d33ef15ccd018d4aab2efd4859bee8128ecacc4e68bb828d": {
+   "at": "2026-12-22T09:12:00+00:00",
+   "fail": 0,
+   "ms": 155,
+   "ok": 1,
+   "result": "hls"
+  },
+  "1addd4e2aca1c1667d59a4ccab6c4a0c023cf5e8b44b7fd8008f18b58373ea90": {
+   "at": "2026-12-22T09:12:00+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "TimeoutError"
+  },
+  "1af3162e3ad7bb7a17c1c8ca500a9f98391ca34663caae7a3836811f89f0f436": {
+   "at": "2026-12-22T09:12:00+00:00",
+   "fail": 0,
+   "ms": 1564,
+   "ok": 1,
+   "result": "hls"
+  },
+  "1b4b741d7c6bc443267e3c6154e23d20107120f3bdc968e7bb91bc08da673d29": {
+   "at": "2026-12-22T09:12:00+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "TimeoutError"
+  },
+  "1bc0ad82ec99e2b28da57698931bf88a4351305776e6904473f59e016be40e35": {
+   "at": "2026-12-22T09:12:00+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "端口不在检测范围"
+  },
+  "1c77448b4263c050c4016d23480a7165d8c695d67dd21a0117ea280b6398c968": {
+   "at": "2026-12-22T09:12:00+00:00",
+   "codec": "h264,1920,1080",
+   "fail": 0,
+   "ms": 695,
+   "ok": 1,
+   "result": "hls"
+  },
+  "1da9e0e68adc1000250275a5495ac4062d332c6c0341a4641e606f274345be88": {
+   "at": "2026-12-22T09:12:00+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "TimeoutError"
+  },
+  "1dbdf9e159218d19efffbda712a92a5ede80f4454e931a543548cc0c42b46b7f": {
+   "at": "2026-12-22T09:12:00+00:00",
+   "fail": 0,
+   "ms": 4439,
+   "ok": 1,
+   "result": "hls"
+  },
+  "1de94d528c6f49f3e71abd6af459c38771fbf64c69dda81e9cf32db0064d35ed": {
+   "at": "2026-12-22T09:12:00+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "TimeoutError"
+  },
+  "1f27cea211288bbb10b42d30527a523526f94b662b50d599f01fc153e03887a6": {
+   "at": "2026-12-22T09:12:00+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "端口不在检测范围"
+  },
+  "20d8760ce56fdfab1b90a4665528f6e08f816c08c4d3797bc71e353cee2f14cd": {
+   "at": "2026-12-22T09:12:00+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "TimeoutError"
+  },
+  "2110104d262864630c3b9f15f01e546cbd07d639b6cf12622630cb66e22f452b": {
+   "at": "2026-12-22T09:12:00+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "TimeoutError"
+  },
+  "2165ef52fa67e19f109e92e94cc1b7a1c61d324a0cdf8ece85e01130cd6ea949": {
+   "at": "2026-12-22T09:12:00+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "TimeoutError"
+  },
+  "22ca3da8a44c93ba84509bd0f7f7f757035be594722add669ce8449818f2d1db": {
+   "at": "2026-12-22T09:12:00+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "TimeoutError"
+  },
+  "2308a2fd51e73e466d7575db0f7995e1b4c28bce2a7e148b57ff92b9d1c92bd1": {
+   "at": "2026-12-22T09:12:00+00:00",
+   "fail": 0,
+   "ms": 1120,
+   "ok": 1,
+   "result": "hls"
+  },
+  "230dfedc659468926e5d22d71aa5966626c00def51e5a7d5a462a6fbf1ccc977": {
+   "at": "2026-12-22T09:12:00+00:00",
+   "codec": "h264,1920,1080",
+   "fail": 0,
+   "ms": 2101,
+   "ok": 1,
+   "result": "hls"
+  },
+  "23262c056ad97c0c16433d6621a0d15042cf9159ccf1d25911512a51f80dae92": {
+   "at": "2026-12-22T09:12:00+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "端口不在检测范围"
+  },
+  "23b260ade6d187fdc07439d08a91969f3a3b767c00e5b3caabc8d2e587542431": {
+   "at": "2026-12-22T09:12:00+00:00",
+   "fail": 0,
+   "ms": 155,
+   "ok": 1,
+   "result": "hls"
+  },
+  "24084f75214c42854919f44eeca71717aae87fe0cbbccaf0cb2e23eef9320da1": {
+   "at": "2026-12-22T09:12:00+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "TimeoutError"
+  },
+  "250c2059ba6d115a08ce395b7ed3cadc37eb732dfdd36f75496a2aa380bc3912": {
+   "at": "2026-12-22T09:12:00+00:00",
+   "fail": 0,
+   "ms": 230,
+   "ok": 1,
+   "result": "hls"
+  },
+  "254af4692d86e1d6095d2ea1a29590dc17299a95e82251b43811ec1539516428": {
+   "at": "2026-12-22T09:12:00+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "TimeoutError"
+  },
+  "26cfaee652288c9baa1e0b4fed62016b4f07932a25ec31dd1f76bde9904a0ee9": {
+   "at": "2026-12-22T09:12:00+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "TimeoutError"
+  },
+  "2750081e5d398c9f50720afed2dc205aea7077d7aa19cbbed2ca4abcb792c262": {
+   "at": "2026-12-22T09:12:00+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "TimeoutError"
+  },
+  "28bc515c44fdbf5dcfdd4a0f7c95cbeae83b48e7727b2cf529de92090515eca5": {
+   "at": "2026-12-22T09:12:00+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "TimeoutError"
+  },
+  "293c7db03b62e8119decbcd9e3ff7222c14ab8084471749b5983c1c8a04c1d52": {
+   "at": "2026-12-22T09:12:00+00:00",
+   "fail": 0,
+   "ms": 1679,
+   "ok": 1,
+   "result": "hls"
+  },
+  "29b47908397abda97de04a4b89cfd0c6c17992e1188203f32ed68d6edca2059d": {
+   "at": "2026-12-22T09:12:00+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "端口不在检测范围"
+  },
+  "2a0404237825f4abd5645667d43ca3cba05c6c3b5c7db3c43bfaa548ea45cf83": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "2a062c84f590c3cf21b46196881155b44b09a1dc8f6e1d49c21139ca3fa28396": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "2b41eb359275bc322b947db8770a96230bc1cb234c2e315226441c669f02bad2": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "2bb5db635ec50870e56e5d4b49c24de81e62fa57427fda0e7b245ff1d524387d": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "2d1e3fd9e412f3add01102d05adcc50bc4d76d5eb3fd2aa78663acb921d826b4": {
+   "at": "2026-12-22T09:12:00+00:00",
+   "fail": 0,
+   "ms": 149,
+   "ok": 1,
+   "result": "config"
+  },
+  "2d4e15e51997f88d51bd77f4208d5922bf41411e3638d53be01901dd1c545326": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "2de835c430127904d695f2f586699af5058b00458b65b13af25189b2e426236c": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "2e63ee3d298a7b1700f18300778b3562f332827001efa7ebf654c81b92ab59f4": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "2e95640dea1456450579ae9b42dfc899cbe2afd28aa60605e00f500847c1f4f3": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "codec": "h264,1920,1080",
+   "result": "hls"
+  },
+  "2ec5c6a5b7ae3a40c6c028f359051acf88cc3701270190fc2f9a99395907b044": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "2f3d4c55d9b61899193764bda0bb6b4d1ba4f96f330d7864173acf7c774f53c5": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "2fc123dbe7a43d9f78f5d8df9edbd5091f0677d219a7583d50995c05b67d525c": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "3060df0b988a529ec0b058a60b520893c264dd011ebb367ad590c323f1787100": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "307cbafd9e1914425720ae4004ac344155fadb2ed141b697f2e5417c225adab1": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "30ef6edd29135513cb4c060afbc5923643a96217e7e77e55c4e664e4e1ecc784": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "hls"
+  },
+  "30fd96c26803ff7ad1780b3952fa1390c919033f7f5d9ef643e97041d31f4a8a": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "3196005165a49f97752c973b61aac085c357e24fec2c3ae78f2dd6cc94581c4c": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "32e85fddeff18d8ab0d58d6e59668dd0d01bb6ee43b0c23b2dcdf4a729609678": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "32eeccd79bf73eab70c25e5ce733a69391cebce790d46479af0af5cf164ef475": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "33366ed29b0dca2b38f40776650aab3d4ef278dddcd230a053f44f06b9d1e0b6": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "336dd1dd506b75e77f0b5867341c6c2fd3fd95561eaf51c36ea53c2865d43176": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "34a90b36c2cc185c83af5a24fe8f2ca3bf8580be96c013b912a7a16314de5701": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "3509ba87f4b79e7fce0e0f20df39e9e468671b79d314b9bac7155e34d69db770": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "35d4da97f3a6dc8133ddf80602728585b48dd85b7e61a53d7ee1d8fbc4a128ca": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "codec": "h264,720,576",
+   "result": "hls"
+  },
+  "35f34d009122636dfd031df0059b7c4e032e22a8c74d55b21ca5ddb582af4a43": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "363b7d6b752a8ecfcab67614b394f0bb822921d4ec657174a23291483962dbc6": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "36d5f29ea55aa1cbbf41fe62a3a6a3a6d1728b00f5c65babc71c2453beccb1a2": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "36dd3aa8308e795cc5d2a0fc9745887e274beb855ee25bfc494a0bec9dca332e": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "38d7cba8aa65a9bec7cbb53a526cdec627b27a63221145391079e97ee87f3e2c": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "3922ff55902187d92242fc53cc87b1f23ecf4f07e1abc57d0be0ace849bda20e": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "codec": "h264,1920,1080",
+   "result": "hls"
+  },
+  "393178ed9bd0fc39afc293ae6d2e032f4066ad1803d6d65b3b3395b1d292ab0e": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "397b74e081e90c6a342110e5b2c25baf7651c57d6fbc03370de57d3287871e8b": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "3a4443a91a6ee098209a9fef3c4ff88dcd8d026683225983e07f486793d790a6": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "3ab40688d9016b92b3574d4177b797a1378043a1d61ccaa66fde165aa3a14f0e": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "codec": "h264,1920,1080",
+   "result": "hls"
+  },
+  "3b9bf5ad9a8f9b8dd9ee1f370c2d7801f1ca10300ed85ed7a9dd7df31003b81f": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "3be59e506c953cc77acd332ff8a728fdfed97a3bb4cacd347b72fb08814cf23b": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "3cf71b10ab4610288f130e3f8fe0151033c1ebcbf24f7c64f47ea1972bf38c5e": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "3e287578ce6aae7a3cb18b82a7424f208ca55d96ccda9d9171264a941d1363c6": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "hls"
+  },
+  "3e463d91a421b18770dc8c0872eed9099a8d3891088c12a1ee343962a3a77301": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "3f8ca9d8c8e8f801f80156ed6037e242445a64b977d5da19f4f7cc65b98a5403": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "4173ddc9f027e3271286a14f82f8ff1f6d2036a401cc9859778936fc8e8e33bc": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "422f1dea554277bc1e1838800808e721b16681a433671317f738071c80299a02": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "4282304463881035ea012b96bbc6ddc8f840ac8e39046012cb920999d609169f": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "430fad5ac5cf8af778e907c3120adcd26c374e2e692d8a3075846b8478da015c": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "45b0a10efc7ac364de0f56eda8778cf4146bc07d667dfb1ff7704ece657c3f13": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "4650e53c2e2cc675f22d439629633a6e207d19d4d65c53261a61424b1f191dcc": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "46664e5b4945d5a0ef818b11107cab47deabcfaeff6a04d2645ea276f5e76408": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "477bea462fd52329fc3c0078e1fc2f91e0d2ba3f2c68b69f9d944f124f6c1eb9": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "47aaff0ca74e7b2d3d0ab63dd085645c859947c6be52dd26bac382cee788bd75": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "48c1abb685a3199356c14caf46f0708156115d332c6b1a1203915dd07e092ec8": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "4937de7bcfb55d5c0942fe3be94ce392b940295085bd423733dd3533ecfc4a37": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "codec": "h264,1920,1080",
+   "result": "hls"
+  },
+  "4a30470289d49caa0ec7afbe4b33ef4c6b6ae871cb6ab7ccf4d4f2149a9beefa": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "hls"
+  },
+  "4b60b42947402afdf4f89c3dd750c4c9ff7c42044e042f51d6884c196c2430f4": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "hls"
+  },
+  "4b8817f6772990d9b27c4fe3b0cd4f340c76b759a63b717c6c77c4f58d6b281e": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "4c9337e5254740ab14b4df37a14c21e8e6451c21fb3351f694a297ef316f9c50": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "codec": "h264,1920,1080",
+   "result": "hls"
+  },
+  "4cd2a560d29e09da228fceca313d47f3764bbe3e2dde402bad2b689d6b3d8587": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "codec": "h264,1280,720",
+   "result": "hls"
+  },
+  "4ef6ad3c22e8c65fe6c749eb285e676b8ea974e307832fa8d4d400a7acff7512": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "hls"
+  },
+  "4f050c1da84a56de49c1169fcae498cd8b13eed7b50b5e73f71845edc183807d": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "codec": "h264,1920,1080",
+   "result": "hls"
+  },
+  "4f6b20b1b08778c35d2265b020edf3bd64fc91a8abd9b743addcc0d58c342306": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "codec": "h264,1920,1080",
+   "result": "hls"
+  },
+  "4f7b7cf1b5dc3fd1d2f18f1671634710b70076f9175fc998e29a06048df247f5": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "504769801472589e99a3ebfcabad9a5502b89af6461e23fa71af2578355e31a4": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "507a603c5f3039c13f8496d91129e19590dca27ebd0dd297a92a62d4a85879cd": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "50da228a9e54711899d27b67685d385309fe34fadb58cf8a9d86d5263fa37411": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "codec": "mpeg2video,720,576",
+   "result": "hls"
+  },
+  "524c65e23707e0df73264015a34caadb698df329c150913b7070e7ffa4fd5967": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "535c31968bd66edd3ea8f551017ce6f73f58b248bbad9ece25b454cfe0153a81": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "54ca6e783e080149e6814233956683c124d599682e674b6409b01817d960db95": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "codec": "h264,1920,1080",
+   "result": "hls"
+  },
+  "5571e971c7ab5b05103a2c5701dcddff99f12baf11d7eb72bd49d1c84268d03e": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "56b8adf37132a33159225ae5d11768726d3ee9d003534b9a9445c7db61589b1e": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "codec": "h264,1920,1080",
+   "result": "hls"
+  },
+  "5779ecfc8247f4e973c61fc90d6bbbaa792ec9ea37e202b6c64807eee19e2ed8": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "57aa609f8905b9be8727d664d0a5668d96baad4d284f940add4071c5125c7804": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "58d6481e41a17309ec4d1bece44eff7b57f51137a80edfb46ac5437f82a1b06b": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "590eafdfe020343579f5cfc961b35f6d46904af5c4be000510b75b2b5af7b41a": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "59aefc78eeb1bbe64465ea0a9265a81cdb73e1c3e98f29663d85dd8c2531f1ca": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "59b7c0f803ba2a276b2ef53a833d58111c52b5a377b338dbdc77748f09009c24": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "59ca361716490517bc6922b697a513220553ac04437b21f75aee212a0915666b": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "5add75089ab594219eac94c093b3bad957eba9eacf43e462a9b343cd64fd072c": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "hls"
+  },
+  "5c21c7f0ff42d400726f9c8e1c74f0a1b1ea53d9a63718a93247ac0237d90dd3": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "5ca6d643c7d419619ca51095c2aaf924f0a17a22e15649995cb9b6af444422a1": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "codec": "h264,1920,1080",
+   "result": "hls"
+  },
+  "5cde707f11761e225c8a08e71e9c76f3a6c65ed4bcb6682445910a8ef587a140": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "codec": "h264,1920,1080",
+   "result": "hls"
+  },
+  "5d8c487596a73d33199aa8e8b6c4588eadd9299ae5769d37b5748ec18d50c584": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "5e08a38abc89fbe72e8afc6e0df026994d54d5892c5ff904344857c12cbf6193": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "codec": "h264,1280,720",
+   "result": "hls"
+  },
+  "5e2709433778b5a5369e547d6ab75ba76ec77a6841aadb01fecfd985ed88b346": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "5eb06b206f928fba675a90bca828094b24abfdb196ae2271e82a745a39d24667": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "5f08c93ca779baa7d99d5d458233527707ceeb7c375dc59d3fc480bb1919c7d2": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "hls"
+  },
+  "5f40bfa8467ff3af1a9696ec53b0738e892e6910c2bd762d9117aebfcf613d79": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "5fccaca794e51266e1da85737ad563053939af7dad0dd57d776e0850c0e49ec6": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "5fea61bb5ca3797e0729227a5926d6f97543867336e65ff0781ec30743f2cae5": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "hls"
+  },
+  "605cea5b77b5f83629110c3dd033eb1bf7584c804763c03dc4d4536042ce4aa0": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "608d5b661ecac066530ce06e823543e24fdd86bdd753c6a8d38a7b64a382e201": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "60bde408c0ea4b661259b06ce9924430a986c5c66338cd49d969664c4fa83dbd": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "60f8a2e8425cf100052c0b7acc793fcc565783d0ae99bdbb21bcfd9af57763a6": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "624697dcdf246726f740ec416f308dd11eb7967421060ebbfb7570b56134b38c": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "62754f46897e8e4bd077c6fd481017edef46642cbfdd04c6361c0bd908923b0a": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "641777f880b9084e73235874ebe70cc4b814720005a2e07793f4f3f38e9eda67": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "65884107725ce613155cd63d6c129bdc9ae5064d61cdc5e8ce362a66f3d73f8a": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "666f72e58958816f68187fb5160490d589004c2c9bfaab37d5fa4afde3f570e7": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "6672e6004f18abf19ba5cc814b922b1ea607e49997c6e6724fd1c8c497c488e5": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "6751ed1ea5f5f4a8997ac53d36d81d63caf35980f837a8c412ff6207d785ec23": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "67984fce23d119f9822722138f3a5c6be55ce74652a1cf4d640b24f0cfa6d6a4": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "67c947503536a49462b2bde913af88d8d79efd53aae12924db401fffad26ab20": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "680cea4107cad04148220e82340340792ebd52759da810431e134d69f0370e46": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "691b8c8ac99ee31574dd89590dd9b03cc915fbafddb3e0b8d3d642be6f0e4deb": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "696e9653ea3a37a01f9154cb1184bd467366d87151279a47f9e9dfbc9a46ec05": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "69c0a265eb5857fce74404ad7c4ff9c378c2be3d063b8637cd01498c929c8069": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "69f3230e81f265650724ad553e9dacb95f6e5043e7493c9e2808676b61b04453": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "6b08e20cd545cff9651fa9a4cf4f5d492b2e493a9d04386801303c7838f08c2e": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "6cf1905ad0fb6cb5725e3035098e5a3cf94c2926e64a392455cdfeef54afc1b9": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "codec": "h264,1920,1080",
+   "result": "hls"
+  },
+  "6d80b5a94a04707e5eeb9f8f5efbabf5ba46f4d816ce6ff9b800dd89f97c3e59": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "6d94dc409a85baa723f01da3180c8a6f77ba88abea5c3984201923e5548aa631": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "6e2f9aab29f7a563fd8c9a8a89bb13de945ada4f906f0845bfa0e105a5592256": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "codec": "mpeg2video,720,576",
+   "result": "hls"
+  },
+  "6e31e5e1e4463d0638c9273ae6e15d38cc41f1cfaf2ed1191318300822451249": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "codec": "h264,1920,1080",
+   "result": "hls"
+  },
+  "6e8f14c8eb00178a0b7ce730015b7aeeca3a05fe37242c6e431000e114a978c8": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "6eb6b9d71f35340102f3df1e7193fad1bc71ef91c7947a0e1951d3886d28c13a": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "codec": "h264,1280,720",
+   "result": "hls"
+  },
+  "6fd5f7a814978efc4cfaa9422ca2aecc508120aeef85de59e58af895b273b72e": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "70a0aa8582d020ce99dbff73b79d043873290b1e8d5a2cb2b424c18da2ccf581": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "70fc7d8d1837023866f7426399ab0a23c6560eb6632aebe966295121c1ab0cd9": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "hls"
+  },
+  "723962c3eb174da9e5631d98cdb113b40091a863d801d6439617007b89f0fb2f": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "734a01e5be914b657d9808498557ae286aca019953882c56b57a9d2b59c672a3": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "73849dfb7f0a35305f0f60f01ecb76ea562fc7e936b90745a344386b5677e689": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "73af42de6fc7703d35f043ccf7bea6218fa5743b31d7982b8e3cba5f91738ef5": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "73da4220582ed0bacd97a16961c6e490c03cfdbcb4b96f687fd75bc02f63d6dd": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "73f3f1e9bce374f247a7ba39b8021c2ddddf603ed4e8743ab4da9780219b10a1": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "codec": "h264,1920,1080",
+   "result": "hls"
+  },
+  "74513bd77c36878f922940c03054932e5f4c48d384d9f98b96da0365d676256b": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "74f137fa2dd935353173bf9bd6ecbaee14c32fe0b90c280f3f55ea9db178e960": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "75f32a2a9f2322f488784e719abe2e8d6d6644a3e9d349ba85f0679e728888bb": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "76008db3927c1df24273076897a04e4e4ccbc511b13966d3ddd5c151450946fc": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "codec": "mpeg2video,720,576",
+   "result": "hls"
+  },
+  "7691d4f709b0865919bd8d477c78d23913bb1c92d78da3760679a80aff28d1fe": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "76d9ba2c7c534d7e54c15c6af5264bdf48baefedc42fbc0d3af2d2348c3659ae": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "797718e6946de19e87bf368bffdb6ba3ff4e190811176dd72ac95799e7a00eaf": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "7a5cbca0044001e9f6942477f7653ed7c9fd6bc9e9c337733702effda88f0120": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "7a63818c479e3ea513b212f5a96487f848178d2fdd6f76abc958e57a60da859f": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "7be616aa23c5e9abacc600fad800dbd1184a142208bd1bd3bb1179e1bccdcedc": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "7d6ea4e0c2a2949901225e6a7bbeea07654dfa5a2b45d49ddba7eb2f55942209": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "codec": "h264,1280,720",
+   "result": "hls"
+  },
+  "7ed61953d3810fd8e7a83451b7c98530fd2ba1c683e14ee0a090a9841a48a8ae": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "7ef7d7b1b5ce1a28c6fb44462a58d23cbc38abcf41150db2a5b0802e9b721329": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "hls"
+  },
+  "7f875f0df092ddd4ca015425796d6b4153fc1e8a4acbb957dc8a029733e67a27": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "7fab01fa5bd1916880a1cca49f58fe438d038a3440baeba4e820a5eac3930fea": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "7fecc19c5a6f5d8fd1759b8e4f714d1caf9cfe5c44c46b303a87e5c392df945c": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "hls"
+  },
+  "8032122d07f6284550d249c99c6bb2f4b5505e4bdd63177e7dc00d5c219e2ace": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "hls"
+  },
+  "804463d1c26ca78bc4d97efbc6d5fade4897ed29a051ac444afeb4200118075b": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "807f0628ef5514efefbf241acf8705e233c24608995b15cc8bb1fc6032819c53": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "codec": "h264,1920,1080",
+   "result": "hls"
+  },
+  "80d00a837de8423e602cc1deb60190f173adfd1076deb42e7d3d076144c9f178": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "81d4b85bfc37932637fb5d686ae184299ef07efe5b7e4ace4a454d87ac34707b": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "82161c419ab6b173742a9d4cc24da61dfccad58b3c40e3da6bb4f191e682df5b": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "8339866eb4fca5a74f54d1e335aff3ef8af472b75a269b4c869e0807a620be2a": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "841bde82fce65f9864aa480f992dda5bb78fc5704bb0ad962841d90c5283f0a3": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "85c6f9965bd0382191f1b77bb4b4db5406899552581b47a0149526436f0ce25f": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "86040f50d50f8212943a34d612003b41a44399bbdcd1a7b17e2964c39b159095": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "89ca79b97bde58e2d4f33df363bea60cab3f5fb51938f229a70404555eb1bc15": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "8acf52dbcead5fb6534f2037ce57c69edda59f39167312c9b9ff597407c4b689": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "8b9841d334e63daa3cd09eb79b154598daa39fd6a40ff2ef1930d00b84af0aec": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "hls"
+  },
+  "8bf20b936d3dd85c4f3fd170200de34958cfe412e926bf4f2840df2e86b37c6a": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "8d84a308bd465b7f95e368fb9275873229423684cf3617f3629eeffa43a749cc": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "codec": "h264,1280,720",
+   "result": "hls"
+  },
+  "8e3ab53d5adee6d6e83d9f9f8c408cd84e37c9e414e84860a4c9f3abfd262461": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "8fb5cf2a32ed75d2bd1bec87540e068508dcd04e91d752fb6185d11787de66dd": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "9091171c61841032b8d59c7ecff6c9b40865a84846b144bbf58766aff24e6dbf": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "90968e5094a8e5df0ec7d7e3b5312c3cf703094ead902e2cf5e07272384f2842": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "9097017aa3bd2b799795436b2aeaeae0c8570d71dde057bca647f3243587ab7e": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "90a7ab3597fdf0fbcf08db8d405d6161f55528af0bb26f029f0c89d68af25124": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "9190481949a6f0b3dcdd1a46b11a203a2d8951ca1a581a346aaaf72708ace478": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "codec": "h264,1920,1080",
+   "result": "hls"
+  },
+  "92b37bcf33df0cd081a59c4e85650962f9aaf4ebff52e078815e822f79daaf7a": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "codec": "h264,1920,1080",
+   "result": "hls"
+  },
+  "92d8cf1dfce0b529ae2477459073268c48b2ca309c524d5d929410b278310278": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "codec": "h264,1920,1080",
+   "result": "hls"
+  },
+  "92f585bb06430a401b070e2d6d169e8f810975571dd54d85c931704444b02bd0": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "9383e945487ebb2102d29f84ebc440e1176ddf015702fff5e29eeb7b5537aaac": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "94a5ea61cf65cdc2870d3ab7cf9da3119aada97bc1d7fff5bf6520d5a2b9c11f": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "94e7e60289a4da092978a5fa532320843be0b019c74454334b05e1d8095d65da": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "959f1adc9560837d5006c361878c4172dad94332593e2d2d3d26f54e708970dd": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "95fe30c11eb3b4804f6944ed50c6d3161bfcbb5856b09db965e43471cc13189c": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "codec": "h264,1920,1080",
+   "result": "hls"
+  },
+  "962d6c0142910bc9419cd3d6210d1d412aff6ba510becac078bc8fb8f278d7e1": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "hls"
+  },
+  "966e482692413cd8de0929b1734d9b8b151eff2769d7e90fbe62cb03f404214b": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "hls"
+  },
+  "96a4d707288c29ba9eaa2326d66345a46b086ea4e3b669be572cbe4d7aeddc52": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "972a7699f1e4952e71e734a1ffdc262e24ea52d43fd39950397b54f73f64f937": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "97315b38f872cb89604e45f49b1ca8cac31217037f6d6076c68dd6caeb1f66bc": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "98d30a8481465a0e276a6213ff14c3a330414b811488c88e36335635f7d4cb0a": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "99702eab602d0de8d128e3ca52d52e528386a2188561560f8951bff293326ab2": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "9aa801da8db96522d2380114908443bafaf811127a03ea9b591664fe2797ca73": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "9af0be16b17bf1edcd91187dd7fb90dc61d2da3f9ca3243e0b80414f2d0929c7": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "9ccc60d79d127f148de158e36d02b3124acdb67def4eb06b0d7a0fc2fb6662ea": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "9e8611aa0ca8f9bb5775f745971e30850d9edbd916864d9f103e6369bc6413f2": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "9fbf00d5b56a3b011ba7458594698a1b3bbc92ebb30ab95a54bab1f357296370": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "9fd44f7114f8c1231fe8d7fa684082cb0c629e26c59a356061310b1c54de4156": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "a061299d42db901518ebdd6584251e02e849edbc409cdb46f74b9cb7eefa0a99": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "a0af6ad795222d27f73ab1408cd33f89c51b28a2d91584aa7dbf084db3f9838d": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "a0e6e8f543e177f74f9cd0a438a93d59c6c790bfb65b318c6f49f56396b7bbce": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "a1466d3e2def601d840d10a92f0125040ae398f33c1e66e1d58d82e518e92b7d": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "a180d9e90ace03e94a919340660c58d929a0406c5a4f4cbe8dec3bd54c3ab661": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "hls"
+  },
+  "a22e6891769091db123956f93fa90aac11586c6e1bfbb5e214e02fe58d415833": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "a2eaa782bbd7e9231f929dc0634e4945a3c7539889df3a9627b92568c1db2b41": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "a3b334ba53ac85c148bed0d944c2662f97f1e59832f1e9a6a7cdb2178a8dd9c1": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "hls"
+  },
+  "a3d405800c329a674eafc20b8a5537b8e66b01f98992df4bf787edb5cc109d80": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "a4d95aac3efec3fffc8d154290bcf2f2a9d15c91281c92a09582677bb240d02f": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "a4e9ccd94de119403c3b178fe80ff5570de0f09f01a178cf6abab621f6e0d038": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "a5abf7afdb82ffca0a35acf663527664f13d2f090a4d5fa4d6b91d773de25731": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "a5bb2a85a6d902fb49b20560ce2c2433f3ae39746cdfc6868c4b4fcd0a165722": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "a5f161c724413ef20c35179b9aa69c9b9d2ce2db59db9513c1b0c4f687fdd70c": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "hls"
+  },
+  "a6155b2b697f919fd57de713eae5ef73a51d0f8d53907d39636c6a024957e01d": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "a66da25422fb781c54ceed84277ab24f7a41efc1037ba73020155d0e96134556": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "hls"
+  },
+  "a7ba4f1b02c5ccbe20b58049a148111ff4fba85ed976bbbbfd79ca4249c30773": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "a80658cd8c2718b2d894d9a9aaf4409c334ef9112e94806b1321992795f940a4": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "a890e4a7f26c1b748cef7ee9762a5754e9408790cf9caf6ff12603f343d749f2": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "a8c1b284b78b7796bc4f6ab5fcd9c3fd683452fe048b382e0c502094a1b99430": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "a9186daac89e438ad6717e42e1d3d25e4f0bf0fddc0a72692ac0d7a65050ec6d": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "a9a6017c196f2521102abd54c4689385fb8167d348ef893ad597891dde1e1d22": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "aaac726de5947f6a670a3119c73ea4e370e791b322d356a82dbb117808bfe11d": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "ab496cdba6aa0475db378f06ee2ad1b35e0de3b8ffed4706e6d9b8649f41c953": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "ab52673b9dd2e3964534322846e251511614d7d7a2f7860a1673cef62bde8e6e": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "codec": "h264,720,576",
+   "result": "hls"
+  },
+  "ac235745b1078310ceabf921cc9d235e1ff5eb402514866f2b8856e372778048": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "adccac904d6af5987ba290bb96585ca5a647258c931a1eba0c0164ef7347c01c": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "ae17d1392a141cabbd29bec720316e636df829dc1b7012736917a48294c162e4": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "ae9937d62084237deea027a88cbcc607a4fc5735902a19f9b98608c7a0adfbdb": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "b04d9def042a79eb4c5ecac1c6f95224c2c66b20f63152b7c9131ba3d58c4c75": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "b07296ace3994d1cbabf13cbe32a7e5e89820e418041f2c5e24a242739d67d45": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "hls"
+  },
+  "b15f2673fc0c22bae29550ccf5802fbe99f7b87104481562821f7d1b3b2ad9eb": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "b1880aac88b33776e42d623bde3f94a81e681777137810dfea0b0a9db47f2126": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "b1da82c251192def6e1abe442dfb7a5f88be235ed2689f10bdc97a7c018c5804": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "b2223de15cf4ff646bf442eee594c1b65d32e2a2e5f581c03cc8ad518be72046": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "b2781bcb50bfc623d9d6665228ce02f084a89ceed3546cd45655ba9e5051d375": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "codec": "h264,720,576",
+   "result": "hls"
+  },
+  "b4131b6461e7bc0be3ce96e1007c4552c7b94ecb3b7c6849856dad9929655345": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "b4e0d02631b8bd0116682b759df46f3db0fe679c2c44f2903911a997f7d79223": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "b4ffca452c8cfcbffcbab2b30805da7832437888cbcc8438f1782090f46fdf67": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "b53da6c5e16628fbcb8f2883d4f6b4efaa83fea8bd3ac71811446e93aac85fb9": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "b5bb8b8ab1d81c2378dae7abef8ffe159ac7a36a2129400eaeccc2d72a03d242": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "b69f84abbdcad8c89fa612e343b7bd64995c2de225a5b32b64cbff6a09f7fad8": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "b8175398e20443f8190b3db7a14a5b59f426cf448d12e5e1fa10e2f4ea87973d": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "b8c7e96959f1ec3eafdd8e900d1d73454af6a891cfea19f0972ca9ed1e0ba015": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "ba1ac43aa9ec121f62cf5eb6884ded1de87be388a6a7a4fb95e199766d1b42f4": {
+   "at": "2026-12-22T09:12:00+00:00",
+   "fail": 0,
+   "ms": 148,
+   "ok": 1,
+   "result": "config"
+  },
+  "ba387377878a715c68617ead01fdd5a35e7c246fdd255aebf727df40613cf25c": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "ba8a7c92bb741defba19f512b14b67a1391e118b561a8392ad0fad2bcda320a6": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "bc2703b06ba317c3d7bfa24805d0522a988f90f09be46521f4de59b375ada666": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "hls"
+  },
+  "bd3a13ff6b965480ee3b26e94b19a98b178bdd2ef90df1a5d659342983d4ca23": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "bd53f8e4138b51e37b021ee80c0a9896f3923f157b281580e55f899d1cedd2f4": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "be1f5923aa82f3d494f3736ad6591752fe672742082704ec33971f378ae3e11d": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "hls"
+  },
+  "be8d622ee95db54ad61208bb2f2502aadc5fb812634cbbc84a964a40990b0ce2": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "hls"
+  },
+  "be8df50ad8060cf3c5c541150b2de2461450e4c0c03257c7446b14d2a0fdf67e": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "hls"
+  },
+  "bf3125946290ae52fecb9c710a1926af4d81a8c57974d46dcfe8ff7b1380ffc8": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "c1536d5561cb6a808d38d738d6b5abb09075018496482f3fa7cb90592240e6c7": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "c1d1c0e6ff9f020b631f3ce227042a5e642df2c8a2b7f9077ba8391c59912b95": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "c270aded8ff76be8cb6f345170c84826cecbd24c87867c9963ac007d5d9b8b02": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "c2dccea74c0734f036c12ca165eb428c4e7e503469d1d88f42db76e9338ee449": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "c30727fb153d7efd9c1ec6bc53a62f57591f3bf595c47fb3371589186c57a0a9": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "c4056e7152281f6180604dedd6e74a47def6dbc4cc42654230e8ef8aa9af7190": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "c46361cf696424bbbddc685a54b6c451f2b50beae6ce34909a7ffdf1d9460297": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "c516ab8c95058e14acfe46c8b838c9b4c1514ba8c9a4ba4d0acb6bf717368c35": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "c6104dd33bc6dea22ae6e0648028867147c1dc2a8feb6fab92396e716a5c9209": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "c6f1bc365a3bdf71bef17f2f4453dc69dda7e650ad40f81f6f970a55595623bc": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "c7fc6d5f57111d5c80a97db4ee72911d00440e8c0ff775b3f993469d8ab2437a": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "c8143ad269fa8b8980abe0cc5e8de27bce42b734debc03f703df962547eee212": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "c85336715cf36385c339ad3ff51fe319e8cc4ea0516ea3ecf481b183ea5b5d65": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "c88f2f38177919959eb5f4bd806a53ba76a34321815de573ca4924d7a9c336f3": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "c90eb9cf0db19a10a0f87986e7fb6b2e363c1361a23bbc67c9d11ad8c50f683a": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "c966601c797a5e31cf8b6d77436c48b5c821820e35e2ccd6a0f59c4a0b7e32ec": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "ca1b792badb5cd2907acd3f53503705826ddc620fc542c93d6a530278cb6354d": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "ca70391c807d3db5038d64742b3a1fb031eb3e5795aee250da25f028215efb75": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "codec": "h264,320,240",
+   "result": "hls"
+  },
+  "cab4a44ffb3c4db696714de7cee48a1c6e648a91170d68c739e1abcbe1729de3": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "hls"
+  },
+  "cacb30dff98879dffdd9dbddf7b2cfd033b7674c07a8e0c65359e2c30dff7e4f": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "caf391cd85df0bb3912a19d07a69d41996615688c98ad184b9561b4cc19ec325": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "codec": "hevc,1920,1080",
+   "result": "hls"
+  },
+  "cccc5cd628f51b6011138125fc959045dbacffe8620a6c5a518ddfae7e15dbbc": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "codec": "h264,1280,720",
+   "result": "hls"
+  },
+  "cebb6d3bea680ee1c7e29966893696b0e4cdbad5821968514748d30b8ebdcfe8": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "cf1f6fee381bca1efe8c656073a7f5bec1c9b3ee4649236ba2ea225704073e2d": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "cf2be91889d5b8554e418a0b79a701d2a64c0d75fab34c349049e4a9d49a3292": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "d02175643a6e8b424425ad77f9f9f8e0432eb76e0f6b043bd76677a6615969be": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "d06980f6dd946fe5eccf66cb6f1b4b8b3bd9be8847f25e8c9a192b1735702767": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "d0f9e22dfca745e35c77114070909226a11111e3b4a6f9276663c9b27b8c45f1": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "d14a0561ca3feb7b298bc8a1ef7ca9951cbe57bce207aa78b46761b47f3420fa": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "d1c43be96a91a5be9e5b34ac8bb7e64045d3695934018b3ce94a492f84491fda": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "d2ebe4b9a7979843ba522ad966982088ce3c3b7358e49721572574040523e963": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "d3e99182342edc3cb93df05385dc941ff8351e746545fc68ef4e98fe8ae9f306": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "d4b59d9f6b152383408fa92c9f06c5a89ad9b2e556e9e058537b1e5184a41a04": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "d4ecca72368b1c5a70064e0cdc1061e33ac99de7d82a918930d0536cf3a065dc": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "d55b99cfe31cc65f5eb086740b5a14a93bd4947016bd0ed743fd73517e4b523c": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "d5a2abf23b8ecb5fdd9733f9cd432c1cd6a2fb03b5d3f769e02e62ef9739cec4": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "codec": "h264,1920,1080",
+   "result": "hls"
+  },
+  "d681f50da0ccd370ede58ee58c078b7e357516b18b232445e5a85e8563d3da7c": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "d6fb7745ebdd4c29ca46aeb9a66b0369907c305ba79fb911d6143902d084f109": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "d72e26c7bab87a84a04c8e72f9207b29c81ddfd144861de1959bfcf335156c3a": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "d77f0df6631dc5da412349fe70e87381926cb706b0db699300a63bc8c6f2301f": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "d7a340de874954a6cc21ae24b2fb52755446935e4ecb5526722234d2d5de48eb": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "d8ad2128e3900a90673dffa2e9f9432aefb3da50f1cd8718e0c5b92620581675": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "d963ed2e76bb2688dd69065ecb07a2ab084b825963da1c0c907d23d79290db90": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "d986cda073121c21a6b15aa8da07b3506d1c6d4f267f80eacfbff1cfff5b3165": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "codec": "h264,1920,1080",
+   "result": "hls"
+  },
+  "d9d5773a7bbff824b3501891d6cb1c6a398de055f78056f6c64a031fb30cecff": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "codec": "h264,1280,720",
+   "result": "hls"
+  },
+  "da072d26094b315129eb3383fc1f381a0734a84f6051c95c406165cbea761669": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "codec": "h264,1920,1080",
+   "result": "hls"
+  },
+  "da88c9f419e7045bf374d6cdf4a41c02186f2f203af755de3aa6acd664e4735a": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "daa77571eca2725965a3d12c0b663e9131a4c37e8e70538ce4ddd9245bdb83b6": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "db9d378006d1ec62963790d67d1b0d209518341fcee44a63a012216664fe9036": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "dc20a2b029f2ca0ec69d4fde80813e18de5c6a66453fb72038a576cabf0bddea": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "dc44cc8b047d05b3a6da6fefadbde088434815a21dc602f5635dc722d77d9037": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "dd307c2f318371354c0639220d557403899694f4ab8d09f1bffebd75a386f3e8": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "de2652d14aa23621f9ff62a4c33d68e82ac70b32457bba9c60cdd84eeb8c15dc": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "de3615fc9f8703ef1661127e2c959c12b3b9ba3105feaf6312126f227f577219": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "df6d3f29dca192fa083855cd93ff3689b17e243535793b03c8216d3f59a23826": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "e12e2f419004ffd63b97c6cd99a4877c0b9eb44b4744589eaac539ee1545471b": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "e445a35bb2eefe17a3faf336b5c1b14d19969208f175369f17f423ee7ed03ab3": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "hls"
+  },
+  "e4561245d637c450fd287ee33f95070a9fa19fb0242202b4aeb2862f870334a6": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "codec": "h264,1280,720",
+   "result": "hls"
+  },
+  "e742d7987cddce1a57f56044d2f5bfc03d322dfdbb622ebc254191b7f7a527df": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "e78ab0b887581da061f00e7d045903048ef848ab719c31b04714605c781d9cb0": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "hls"
+  },
+  "e82d580df6e99fa501602adbd821f79d98bdfbaad513e7fa244538f4a0e718ba": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "e87b96838b46004581f02d82ca0acebbc3282a76a224f6c148ab344e3585691e": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "e8cf74e2dc39fe3409806e7037a84032ee3a9c25ded13779d35f63c367920c5e": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "e911447d17eb0fabdb6aceb3eea2068d9b8fc71b7e869a56860f85a88537f1d9": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "e91b55b1cd948b2d6c20124723b2e0ac2c41bfeb36a6678b36c330f7a9d81d6f": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "e97d38e87b73fcfb66c26ea00b3b6204a789e0505be82f45fe797002a75c69ba": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "e9f21267e5fbde89a3938a3338e3f48198e936c4071d7c80a48547bf6bb8916f": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "codec": "h264,1920,1080",
+   "result": "hls"
+  },
+  "ea337f65cd88583e4499ae155d214185d080e0f2dc0df7550427efde90f3c6b0": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "ece14fc9fef2815949d147b6c5a0f11591df75dfd43403e21b66e118d74c6ecc": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "ed8eb06a00e70e716149b5fc79215139bb136e9fb8790d750f6dcf95d0aa76ac": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "ee63924865eb9edb6a39de258dd886cc1d2134a1162379a746938cd5e2e22747": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "codec": "h264,1920,1080",
+   "result": "hls"
+  },
+  "ef0cb121d486e988d27223af2e967bfd5f2589a33ea57f9856316833d558457c": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "hls"
+  },
+  "ef3cf830cae0805f6fca6c1cc35fcb3ddef8baa72051c146985a50b1c938cf36": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "hls"
+  },
+  "ef5b876638364a451129ffe26902a8f8c1dac5e9c7fb0a3b48b8a3b0066333a6": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "codec": "h264,1920,1080",
+   "result": "hls"
+  },
+  "f03b4db21d16f320fc9c71438a7c901a6b8c613c039867f96c37dd22b9897cb8": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "codec": "h264,720,576",
+   "result": "hls"
+  },
+  "f198c590fa3503e7e055dd61c536dcc424a4766c0ffa44e016505d572ec45a78": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "f341fb26e3870d8ce0c25300660c76c04f0aab6bd162ba94098be6dc41597cb2": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "f404c3914c70b08993c402468a115ad051157da9426697359fb05255982de330": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "f48b601bcc533eb4bbdc1bcfadf40190f364a7c06211e0d13915c301bc3e8154": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "f589aad62b578f27d7f3d3a0352cf6b9318b4171ea426af69d6035d0f4736bce": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "hls"
+  },
+  "f6b2d1751ad8068ea259b7e86e509552a45480b1a7ca17e7e547d9e3b48e3cc3": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "f702b92133ece7d0c7de6d2485b6afe5ca9ea5b30593cf47bc550eb0595c3bef": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "f7471851d65ef359f2f7c09dc35ea011354acde99ad2bc5c70bf06a8d4930a34": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "hls"
+  },
+  "f7544fccf78d123ae4063776153e363c8496b451f806180719713f914cfb23a6": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "f83c190f8bc52f947ee70d18538e7f19b9055c27c65a1a799a06d3e4faa676bd": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "f86100906cac5b54b09afd561f3318e7abe954b51e36f9c706fdbd467feb3f11": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "f8d75f496b9bc2ea8ad9ddb4d148343131046704f2e4834256b718608cb120cd": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "f930735f4c8f0f0f66172a1671891e13ef0faedcb7c10141330a65e6ff037852": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "hls"
+  },
+  "f9735e6210f825cf242c42e1a4a77beabc30397482457040091e6c6ab773478b": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "f9a3da70b56c6e611f0e62ae687952fff0651cf3714d65e3663f08230d5d3407": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "f9aa8ed26de7ee7bdd6bbe53a3c68ae9d114d68a049a6923f60313f26f5feddf": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "fa100a1d4208990f7a817501b259d1ac143682ed8f8b35bd92c5e6dcac10745c": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "fa102a4f0b51d2d53bc40cc7aff9ae683f18ee7b4b9e82dba73642145a24ae1c": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "fc960b6562477539828baa8214b0c5c6bdd27b75091ba77b888c4b3efedf4d3b": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "fd470a793c9c3b9df16dfbb371d392c38f017a3716fc68bd569c181d08bff13b": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "fd47b9a2ce545a4aae3a66ec877281ca774d0572ebc541040462802d2f32d848": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "fe3250bdb4bea4e1c0f744b01ce70599d91d863e4eb4fff927e3d58be25ab898": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "codec": "h264,1280,720",
+   "result": "hls"
+  },
+  "fe3b4c60419c30c02da71873adee82f745a92773dc13d7e5114faa1abcab99b4": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  },
+  "ff5b34e7ee864504b986a559d758936f2f53f78906d4c65cf43208ac8b434d0c": {
+   "at": "2026-12-22T08:45:41+00:00",
+   "result": "未确认"
+  }
+ }
+}

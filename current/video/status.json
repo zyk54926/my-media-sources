@@ -1,0 +1,35 @@
+[
+  {
+    "name": "综合精选",
+    "url": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/dist/ecosystems/fongmi/video-recommended.json",
+    "origin": "hebijunge / FongMi",
+    "result": "config",
+    "at": "2026-12-22T09:12:00+00:00",
+    "fail": 0,
+    "included": true,
+    "isolated": false,
+    "disabled": false
+  },
+  {
+    "name": "高清分组 A",
+    "url": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/dist/ecosystems/fongmi/video-1080p.json",
+    "origin": "hebijunge / FongMi",
+    "result": "config",
+    "at": "2026-12-22T09:12:00+00:00",
+    "fail": 0,
+    "included": true,
+    "isolated": false,
+    "disabled": false
+  },
+  {
+    "name": "高清分组 B",
+    "url": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/dist/ecosystems/fongmi/video-720p.json",
+    "origin": "hebijunge / FongMi",
+    "result": "config",
+    "at": "2026-12-22T09:12:00+00:00",
+    "fail": 0,
+    "included": true,
+    "isolated": false,
+    "disabled": false
+  }
+]
