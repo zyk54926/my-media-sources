@@ -1,0 +1,16 @@
+{
+  "urls": [
+    {
+      "name": "综合精选",
+      "url": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/dist/ecosystems/fongmi/video-recommended.json"
+    },
+    {
+      "name": "高清分组 A",
+      "url": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/dist/ecosystems/fongmi/video-1080p.json"
+    },
+    {
+      "name": "高清分组 B",
+      "url": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/dist/ecosystems/fongmi/video-720p.json"
+    }
+  ]
+}
