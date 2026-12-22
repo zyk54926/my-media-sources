@@ -1,0 +1,81 @@
+name: Source Hub
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '23 3,15 * * *'
+  workflow_dispatch:
+    inputs:
+      mode:
+        type: choice
+        description: 刷新、离线重建，或恢复上一次部署并暂停定时任务
+        default: refresh
+        options: [refresh, offline, rollback]
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: source-hub-pages
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v6
+      - name: 加载上次状态
+        id: restore
+        run: |
+          if git ls-remote --exit-code --heads origin hub-state; then
+            git fetch --depth=1 origin refs/heads/hub-state:refs/remotes/origin/hub-state
+            git worktree add --detach .state origin/hub-state
+          else
+            rc=$?
+            [ "$rc" = 2 ] || exit "$rc"
+            git worktree add --detach .state HEAD
+            git -C .state checkout --orphan hub-state
+            git -C .state rm -rfq .
+          fi
+          if [ -f .state/PAUSED ] && [ "$GITHUB_EVENT_NAME" = schedule ]; then
+            echo 'skip=true' >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/setup-python@v6
+        if: steps.restore.outputs.skip != 'true'
+        with:
+          python-version: '3.12'
+      - name: 测试并构建
+        if: steps.restore.outputs.skip != 'true'
+        env:
+          MODE: ${{ inputs.mode }}
+        run: |
+          python -m pip install -r requirements.txt
+          python -m unittest discover -s tests
+          BASE="https://${GITHUB_REPOSITORY_OWNER,,}.github.io/${GITHUB_REPOSITORY#*/}/"
+          if [ "${GITHUB_REPOSITORY#*/}" = "${GITHUB_REPOSITORY_OWNER,,}.github.io" ]; then BASE="https://${GITHUB_REPOSITORY_OWNER,,}.github.io/"; fi
+          case "$MODE" in
+            rollback) python scripts/build.py --rollback; touch .state/PAUSED ;;
+            offline) python scripts/build.py --base "$BASE"; rm -f .state/PAUSED ;;
+            *) python scripts/build.py --refresh --base "$BASE"; rm -f .state/PAUSED ;;
+          esac
+          python scripts/verify.py
+      - uses: actions/upload-pages-artifact@v4
+        if: steps.restore.outputs.skip != 'true'
+        with:
+          path: dist
+      - uses: actions/deploy-pages@v4
+        id: pages
+        if: steps.restore.outputs.skip != 'true'
+      - name: 记录成功部署和连续检测次数
+        if: steps.restore.outputs.skip != 'true'
+        run: |
+          python scripts/remember.py
+          git -C .state config user.name github-actions[bot]
+          git -C .state config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git -C .state add -A
+          git -C .state commit --allow-empty -m "Snapshot $GITHUB_RUN_ID"
+          git -C .state push origin HEAD:refs/heads/hub-state
