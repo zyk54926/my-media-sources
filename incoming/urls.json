@@ -1,9 +1,11 @@
-[
-  {
-  "category": "video",
-  "name": "小饭太硬备用",
-  "url": "http://www.饭太硬.net/tv",
-  "expand": true,
-  "enabled": true
+{
+  "urls": [
+    {
+      "category": "video",
+      "name": "小饭太硬备用",
+      "url": "http://www.饭太硬.net/tv",
+      "expand": true,
+      "enabled": true
+    }
+  ]
 }
-]
