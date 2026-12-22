@@ -1,0 +1,13 @@
+{
+  "base": "https://zyk54926.github.io/my-media-sources/",
+  "tvFeeds": {
+    "华语精选": "https://raw.githubusercontent.com/liao-zc/iptv-live/main/IPTV_ALL.m3u",
+    "全国频道": "https://raw.githubusercontent.com/zilong7728/Collect-IPTV/main/best_sorted.m3u8",
+    "公共目录": "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u",
+    "运营商备选": "https://raw.githubusercontent.com/BurningC4/Chinese-IPTV/master/TV-IPV4.m3u"
+  },
+  "syncFeeds": true, "limitPerChannel": 3,
+  "checkTV": true, "checksPerRun": 64, "timeoutSeconds": 8, "retry": 1,
+  "failureCycles": 3, "recoverCycles": 2, "maxFailureRate": 0.30,
+  "maxDrop": 0.30, "pinned": [], "disabled": []
+}

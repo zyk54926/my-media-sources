@@ -1,0 +1,43 @@
+{
+  "sites": [
+    {
+      "key": "iQIYI采集网",
+      "name": "720P①",
+      "type": 1,
+      "api": "https://www.iqiyizyapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "group": "综合-采集站"
+    },
+    {
+      "api": "https://hong.hgyx.vip/api.php/provide/vod",
+      "key": "fbfa5eed414e1f6137f2496a68005ef5",
+      "name": "720P②",
+      "type": 1,
+      "group": "综合-采集站",
+      "searchable": 1
+    },
+    {
+      "key": "agg_52",
+      "name": "720P③",
+      "type": 1,
+      "api": "https://api.apibdzy.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "group": "综合-采集站"
+    },
+    {
+      "key": "itv_01",
+      "name": "720P④",
+      "type": 1,
+      "api": "https://api.yyzy-tv.vip/inc/apijson.php",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "group": "综合-采集站"
+    }
+  ],
+  "lives": [],
+  "parses": []
+}

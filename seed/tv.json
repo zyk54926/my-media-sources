@@ -1,0 +1,2985 @@
+{
+  "华语精选": [
+    {
+      "name": "CCTV-2",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://107.150.60.122/live/cctv2hd.m3u8",
+      "origin": "华语精选"
+    },
+    {
+      "name": "CCTV-2",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://192.151.150.154/live/cctv2hd.m3u8",
+      "origin": "华语精选"
+    },
+    {
+      "name": "CCTV-2",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://204.12.221.218:8181/3m1080p/cctv2.m3u8",
+      "origin": "华语精选"
+    },
+    {
+      "name": "CCTV-2",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://74.91.26.218:82/live/cctv2hd.m3u8",
+      "origin": "华语精选"
+    },
+    {
+      "name": "CCTV-3",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv3hd",
+      "origin": "华语精选"
+    },
+    {
+      "name": "CCTV-3",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://69.30.245.50/live/cctv3.m3u8",
+      "origin": "华语精选"
+    },
+    {
+      "name": "CCTV-3",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://74.91.26.218:82/live/cctv3hd.m3u8",
+      "origin": "华语精选"
+    },
+    {
+      "name": "CCTV-4",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://173.208.212.130:8181/1080p/cctv4.m3u8",
+      "origin": "华语精选"
+    },
+    {
+      "name": "CCTV-4",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://74.91.26.218:82/live/cctv4hd.m3u8",
+      "origin": "华语精选"
+    },
+    {
+      "name": "CCTV-5+",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://120.76.248.139/live/bfgd/4200000246.m3u8",
+      "origin": "华语精选"
+    },
+    {
+      "name": "CCTV-6",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://198.204.240.250:82/live/cctv6.m3u8",
+      "origin": "华语精选"
+    },
+    {
+      "name": "CCTV-6",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv6hd",
+      "origin": "华语精选"
+    },
+    {
+      "name": "CCTV-6",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://69.30.245.50/live/cctv6.m3u8",
+      "origin": "华语精选"
+    },
+    {
+      "name": "CCTV-6",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://74.91.26.218:82/live/cctv6hd.m3u8",
+      "origin": "华语精选"
+    },
+    {
+      "name": "CCTV-7",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://69.30.245.50/live/cctv7.m3u8",
+      "origin": "华语精选"
+    },
+    {
+      "name": "CCTV-7",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv7hd",
+      "origin": "华语精选"
+    },
+    {
+      "name": "CCTV-7",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://74.91.26.218:82/live/cctv7hd.m3u8",
+      "origin": "华语精选"
+    },
+    {
+      "name": "CCTV-8",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://173.208.212.130:8181/720p/cctv8.m3u8",
+      "origin": "华语精选"
+    },
+    {
+      "name": "CCTV-8",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://69.30.245.50/live/cctv8.m3u8",
+      "origin": "华语精选"
+    },
+    {
+      "name": "CCTV-8",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://74.91.26.218:82/live/cctv8hd.m3u8",
+      "origin": "华语精选"
+    },
+    {
+      "name": "CCTV-9",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://192.151.150.154/live/cctv9hd.m3u8",
+      "origin": "华语精选"
+    },
+    {
+      "name": "CCTV-9",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv9hd",
+      "origin": "华语精选"
+    },
+    {
+      "name": "CCTV-9",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://74.91.26.218:82/live/cctv9hd.m3u8",
+      "origin": "华语精选"
+    },
+    {
+      "name": "CCTV-10",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://69.30.245.50/live/cctv10.m3u8",
+      "origin": "华语精选"
+    },
+    {
+      "name": "CCTV-10",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://204.12.221.218:8181/3m1080p/cctv10.m3u8",
+      "origin": "华语精选"
+    },
+    {
+      "name": "CCTV-12",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://74.91.26.218:82/live/cctv12hd.m3u8",
+      "origin": "华语精选"
+    },
+    {
+      "name": "CCTV-13",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://120.76.248.139/live/bfgd/4200000067.m3u8",
+      "origin": "华语精选"
+    },
+    {
+      "name": "CCTV-13",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv13hd",
+      "origin": "华语精选"
+    },
+    {
+      "name": "CCTV-13",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://74.91.26.218:82/live/cctv13hd.m3u8",
+      "origin": "华语精选"
+    },
+    {
+      "name": "CCTV-13",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8",
+      "origin": "华语精选"
+    },
+    {
+      "name": "CCTV-14",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://204.12.221.218:8181/3m1080p/cctv14.m3u8",
+      "origin": "华语精选"
+    },
+    {
+      "name": "CCTV-14",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv14hd",
+      "origin": "华语精选"
+    },
+    {
+      "name": "CCTV-14",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://74.91.26.218:82/live/cctv14hd.m3u8",
+      "origin": "华语精选"
+    },
+    {
+      "name": "CCTV-15",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://204.12.221.218:8181/3m1080p/cctv15.m3u8",
+      "origin": "华语精选"
+    },
+    {
+      "name": "CCTV-15",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv15hd",
+      "origin": "华语精选"
+    },
+    {
+      "name": "CCTV-15",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://74.91.26.218:82/live/cctv15hd.m3u8",
+      "origin": "华语精选"
+    },
+    {
+      "name": "CCTV-17",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv17hd",
+      "origin": "华语精选"
+    },
+    {
+      "name": "CCTV-17",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://74.91.26.218:82/live/cctv17hd.m3u8",
+      "origin": "华语精选"
+    },
+    {
+      "name": "CGTN",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8",
+      "origin": "华语精选"
+    },
+    {
+      "name": "CGTN",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "https://cdn-6.nxplay.com.br/CGTN/index.m3u8",
+      "origin": "华语精选"
+    },
+    {
+      "name": "CGTN",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "https://hlspackager.akamaized.net/live/DB/CGTN_ENGLISH/HLS/CGTN_ENGLISH.m3u8",
+      "origin": "华语精选"
+    },
+    {
+      "name": "CGTN",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "https://0472.org/hls/cgtn.m3u8",
+      "origin": "华语精选"
+    },
+    {
+      "name": "CGTN",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "https://english-livebkali.cgtn.com/live/encgtn_0.m3u8",
+      "origin": "华语精选"
+    },
+    {
+      "name": "CGTN",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8",
+      "origin": "华语精选"
+    },
+    {
+      "name": "CGTN",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "https://english-liveali.cgtn.com/hls/yypdyyctzb/yypdyyctzbcd/playlist.m3u8",
+      "origin": "华语精选"
+    },
+    {
+      "name": "东南卫视",
+      "kind": "satellite",
+      "region": "福建",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dnwshd",
+      "origin": "华语精选"
+    },
+    {
+      "name": "东南卫视",
+      "kind": "satellite",
+      "region": "福建",
+      "url": "http://live.zohi.tv/video/s10001-fztv-3/index.m3u8",
+      "origin": "华语精选"
+    },
+    {
+      "name": "云南卫视",
+      "kind": "satellite",
+      "region": "云南",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ynwshd",
+      "origin": "华语精选"
+    },
+    {
+      "name": "内蒙古卫视",
+      "kind": "satellite",
+      "region": "内蒙古",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nmgws",
+      "origin": "华语精选"
+    },
+    {
+      "name": "内蒙古卫视",
+      "kind": "satellite",
+      "region": "内蒙古",
+      "url": "http://play1-qk.nmtv.cn/live/1769652018126032.m3u8",
+      "origin": "华语精选"
+    },
+    {
+      "name": "北京卫视",
+      "kind": "satellite",
+      "region": "北京",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=bjwshd",
+      "origin": "华语精选"
+    },
+    {
+      "name": "吉林卫视",
+      "kind": "satellite",
+      "region": "吉林",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jlwshd",
+      "origin": "华语精选"
+    },
+    {
+      "name": "四川卫视",
+      "kind": "satellite",
+      "region": "四川",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=scwshd",
+      "origin": "华语精选"
+    },
+    {
+      "name": "安徽卫视",
+      "kind": "satellite",
+      "region": "安徽",
+      "url": "http://204.12.221.218:8181/3m1080p/ahws.m3u8",
+      "origin": "华语精选"
+    },
+    {
+      "name": "安徽卫视",
+      "kind": "satellite",
+      "region": "安徽",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ahwshd",
+      "origin": "华语精选"
+    },
+    {
+      "name": "山东卫视",
+      "kind": "satellite",
+      "region": "山东",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sdwshd",
+      "origin": "华语精选"
+    },
+    {
+      "name": "山西卫视",
+      "kind": "satellite",
+      "region": "山西",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sxwshd",
+      "origin": "华语精选"
+    },
+    {
+      "name": "广东卫视",
+      "kind": "satellite",
+      "region": "广东",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gdwshd",
+      "origin": "华语精选"
+    },
+    {
+      "name": "广西卫视",
+      "kind": "satellite",
+      "region": "广西",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gxwshd",
+      "origin": "华语精选"
+    },
+    {
+      "name": "新疆卫视",
+      "kind": "satellite",
+      "region": "新疆",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xjws",
+      "origin": "华语精选"
+    },
+    {
+      "name": "江苏卫视",
+      "kind": "satellite",
+      "region": "江苏",
+      "url": "http://204.12.221.218:8181/3m1080p/jsws.m3u8",
+      "origin": "华语精选"
+    },
+    {
+      "name": "江苏卫视",
+      "kind": "satellite",
+      "region": "江苏",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jswshd",
+      "origin": "华语精选"
+    },
+    {
+      "name": "江西卫视",
+      "kind": "satellite",
+      "region": "江西",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jxwshd",
+      "origin": "华语精选"
+    },
+    {
+      "name": "河南卫视",
+      "kind": "satellite",
+      "region": "河南",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hawshd",
+      "origin": "华语精选"
+    },
+    {
+      "name": "浙江卫视",
+      "kind": "satellite",
+      "region": "浙江",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8",
+      "origin": "华语精选"
+    },
+    {
+      "name": "浙江卫视",
+      "kind": "satellite",
+      "region": "浙江",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=zjwshd",
+      "origin": "华语精选"
+    },
+    {
+      "name": "浙江卫视",
+      "kind": "satellite",
+      "region": "浙江",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8",
+      "origin": "华语精选"
+    },
+    {
+      "name": "海南卫视",
+      "kind": "satellite",
+      "region": "海南",
+      "url": "http://120.76.248.139/live/bfgd/4200000473.m3u8",
+      "origin": "华语精选"
+    },
+    {
+      "name": "湖北卫视",
+      "kind": "satellite",
+      "region": "湖北",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hbwshd",
+      "origin": "华语精选"
+    },
+    {
+      "name": "湖南卫视",
+      "kind": "satellite",
+      "region": "湖南",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hnwshd",
+      "origin": "华语精选"
+    },
+    {
+      "name": "湖南卫视",
+      "kind": "satellite",
+      "region": "湖南",
+      "url": "http://74.91.26.218:82/live/hnwshd.m3u8",
+      "origin": "华语精选"
+    },
+    {
+      "name": "甘肃卫视",
+      "kind": "satellite",
+      "region": "甘肃",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gswshd",
+      "origin": "华语精选"
+    },
+    {
+      "name": "贵州卫视",
+      "kind": "satellite",
+      "region": "贵州",
+      "url": "http://204.12.221.218:8181/3m1080p/gzws.m3u8",
+      "origin": "华语精选"
+    },
+    {
+      "name": "贵州卫视",
+      "kind": "satellite",
+      "region": "贵州",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gzwshd",
+      "origin": "华语精选"
+    },
+    {
+      "name": "辽宁卫视",
+      "kind": "satellite",
+      "region": "辽宁",
+      "url": "http://204.12.221.218:8181/3m1080p/lnws.m3u8",
+      "origin": "华语精选"
+    },
+    {
+      "name": "辽宁卫视",
+      "kind": "satellite",
+      "region": "辽宁",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=lnwshd",
+      "origin": "华语精选"
+    },
+    {
+      "name": "重庆卫视",
+      "kind": "satellite",
+      "region": "重庆",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cqwshd",
+      "origin": "华语精选"
+    },
+    {
+      "name": "陕西卫视",
+      "kind": "satellite",
+      "region": "陕西",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=snwshd",
+      "origin": "华语精选"
+    },
+    {
+      "name": "青海卫视",
+      "kind": "satellite",
+      "region": "青海",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=qhws",
+      "origin": "华语精选"
+    },
+    {
+      "name": "黑龙江卫视",
+      "kind": "satellite",
+      "region": "黑龙江",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hljwshd",
+      "origin": "华语精选"
+    }
+  ],
+  "全国频道": [
+    {
+      "name": "CCTV-3",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://gmxw.7766.org:808/hls/91/index.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "CCTV-13",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "CGTN",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "https://0472.org/hls/cgtn.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "CGTN纪录",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "https://0472.org/hls/cgtnd.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "CGTN",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "https://0472.org/hls/cgtn.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "CGTN纪录",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "https://english-livetx.cgtn.com/hls/yypdjlctzb_hd.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "东南卫视",
+      "kind": "satellite",
+      "region": "福建",
+      "url": "http://live.zohi.tv/video/s10001-fztv-3/index.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "内蒙古卫视",
+      "kind": "satellite",
+      "region": "内蒙古",
+      "url": "http://120.76.248.139/live/bfgd/4200000110.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "农林卫视",
+      "kind": "satellite",
+      "region": "陕西",
+      "url": "http://120.76.248.139/live/bfgd/4200000122.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "宁夏卫视",
+      "kind": "satellite",
+      "region": "宁夏",
+      "url": "http://120.76.248.139/live/bfgd/4200000118.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "延边卫视",
+      "kind": "satellite",
+      "region": "吉林",
+      "url": "http://120.76.248.139/live/bfgd/4200000117.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "河北卫视",
+      "kind": "satellite",
+      "region": "河北",
+      "url": "http://120.76.248.139/live/bfgd/4200000108.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "浙江卫视",
+      "kind": "satellite",
+      "region": "浙江",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "海南卫视",
+      "kind": "satellite",
+      "region": "海南",
+      "url": "http://120.76.248.139/live/bfgd/4200000473.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "海峡卫视",
+      "kind": "satellite",
+      "region": "福建",
+      "url": "http://8.138.7.223/tv/hxws.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "深圳卫视",
+      "kind": "satellite",
+      "region": "广东",
+      "url": "http://gmxw.7766.org:808/hls/45/index.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "甘肃卫视",
+      "kind": "satellite",
+      "region": "甘肃",
+      "url": "http://218.13.170.98:9901/tsfile/live/0141_1.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "陕西卫视",
+      "kind": "satellite",
+      "region": "陕西",
+      "url": "http://stream.snrtv.com/sxbc-star-beloG6.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "纪实科教",
+      "kind": "local",
+      "region": "上海",
+      "url": "http://120.76.248.139/live/bfgd/4200000113.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "BRTV纪实科教",
+      "kind": "local",
+      "region": "北京",
+      "url": "http://120.76.248.139/live/bfgd/4200000113.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "九台综合",
+      "kind": "local",
+      "region": "吉林",
+      "url": "http://stream10.jlntv.cn/jiutaitv/sd/live.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "德惠综合",
+      "kind": "local",
+      "region": "吉林",
+      "url": "http://stream11.jlntv.cn/dehuitv/sd/live.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "汪清综合",
+      "kind": "local",
+      "region": "吉林",
+      "url": "http://stream5.jlntv.cn/wq/sd/live.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "辉南新闻综合",
+      "kind": "local",
+      "region": "吉林",
+      "url": "http://stream5.jlntv.cn/hn/sd/live.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "井研综合",
+      "kind": "local",
+      "region": "四川",
+      "url": "http://tvfile.jyrmt.cn/nmip-media/channellive/channel104452/playlist.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "名山综合",
+      "kind": "local",
+      "region": "四川",
+      "url": "https://m3u8channel-bx.yunxya.com/nmip-media/channellive/channel104666/playlist.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "四川科教",
+      "kind": "local",
+      "region": "四川",
+      "url": "http://182.150.115.21:8030/pcgacg/pcgacg_0.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "松潘新闻综合",
+      "kind": "local",
+      "region": "四川",
+      "url": "http://live.spccmc.com:90/live/spxwzh.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "荥经综合",
+      "kind": "local",
+      "region": "四川",
+      "url": "https://m3u8channel-yj.yunxya.com/nmip-media/channellive/channel101140/playlist.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "金川新闻综合",
+      "kind": "local",
+      "region": "四川",
+      "url": "http://139.203.180.9:90/live/zhxw.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "雅安新闻综合",
+      "kind": "local",
+      "region": "四川",
+      "url": "https://play.yunxya.com/channellive/xinwen.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "青川综合",
+      "kind": "local",
+      "region": "四川",
+      "url": "http://qcfile.qcrmt.com/nmip-media/channellive/channel100933/playlist.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "滨海新闻综合",
+      "kind": "local",
+      "region": "天津",
+      "url": "http://traffic.jbh.tjbh.com/live/bhtv10/playlist.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "固镇新闻",
+      "kind": "local",
+      "region": "安徽",
+      "url": "http://www.guzhenm.com:7001/hls/hd-live.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "广德生活",
+      "kind": "local",
+      "region": "安徽",
+      "url": "https://live.gdtv.ah.cn/live/newsTV.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "广西国际",
+      "kind": "local",
+      "region": "广西",
+      "url": "https://hlscdn.liangtv.cn/live/0234c48e0bc24fe1b41b9999a253e581/1075ee38e04f490690f6a36a16e09c79.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "浙江国际",
+      "kind": "local",
+      "region": "浙江",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "浙江经济生活",
+      "kind": "local",
+      "region": "浙江",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel03/1080p.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "万荣综合",
+      "kind": "local",
+      "region": "山西",
+      "url": "http://60.222.246.220:19433/hls1.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "古县综合",
+      "kind": "local",
+      "region": "山西",
+      "url": "https://l2fpdktp.live.sxmty.com/live/hls/e4c3b363cc4549788e2d983f403e07db/d99ce1eb686e41b9afc888110bd95aa7.m3u8?zshanxd",
+      "origin": "全国频道"
+    },
+    {
+      "name": "太谷新闻综合",
+      "kind": "local",
+      "region": "山西",
+      "url": "https://p2.vzan.com/slowlive/596867413819827251/live.m3u8?zbid=1725814272&amp;amp;tpid=1516989100&amp;amp;type=0",
+      "origin": "全国频道"
+    },
+    {
+      "name": "汾西综合",
+      "kind": "local",
+      "region": "山西",
+      "url": "https://qmmqvzoz.live.sxmty.com/live/hls/f24f8a390c084386a564074c9260100c/be3fdf07606145739ab2c4b80fe0136a.m3u8?zshanxd",
+      "origin": "全国频道"
+    },
+    {
+      "name": "长子综合",
+      "kind": "local",
+      "region": "山西",
+      "url": "https://www.wxhcgbds.com:8081/channelTv/WXTV_1.m3u8?zshanxd",
+      "origin": "全国频道"
+    },
+    {
+      "name": "东莞新闻综合",
+      "kind": "local",
+      "region": "广东",
+      "url": "https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "来宾综合",
+      "kind": "local",
+      "region": "广西",
+      "url": "http://zb.gxlbamc.com:1935/live/lbzh.stream/playlist.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "南京教科",
+      "kind": "local",
+      "region": "江苏",
+      "url": "http://nklive.nbs.cn/hls/75b3c462-b831-4de7-a34b-5d3221db2069/index.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "南京新闻综合",
+      "kind": "local",
+      "region": "江苏",
+      "url": "http://nklive.nbs.cn/hls/d511bc9d-a694-4453-b3a2-4fc842cc97a1/index.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "武进新闻",
+      "kind": "local",
+      "region": "江苏",
+      "url": "https://live.wjyanghu.com/live/CH1.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "武进生活",
+      "kind": "local",
+      "region": "江苏",
+      "url": "http://live.wjyanghu.com/live/CH2.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "浙江钱江都市",
+      "kind": "local",
+      "region": "浙江",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "苏州文化生活",
+      "kind": "local",
+      "region": "江苏",
+      "url": "https://live-auth.51kandianshi.com/szgd/csztv3.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "苏州新闻综合",
+      "kind": "local",
+      "region": "江苏",
+      "url": "https://live-auth.51kandianshi.com/szgd/csztv1.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "苏州生活资讯",
+      "kind": "local",
+      "region": "江苏",
+      "url": "https://live-auth.51kandianshi.com/szgd/csztv5.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "苏州社会经济",
+      "kind": "local",
+      "region": "江苏",
+      "url": "https://live-auth.51kandianshi.com/szgd/csztv2.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "镇江二套社会民生",
+      "kind": "local",
+      "region": "江苏",
+      "url": "http://zjtv-wshls.homecdn.com/live/2aa16.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "镇江新闻综合",
+      "kind": "local",
+      "region": "江苏",
+      "url": "http://cm-wshls.homecdn.com/live/2aa50.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "任丘综合",
+      "kind": "local",
+      "region": "河北",
+      "url": "https://jwcdnqx.hebyun.com.cn/live/rqtv1/1500k/tzwj_video.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "兴隆综合",
+      "kind": "local",
+      "region": "河北",
+      "url": "https://jwcdnqx.hebyun.com.cn/live/xlzh/1500k/tzwj_video.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "平泉综合",
+      "kind": "local",
+      "region": "河北",
+      "url": "https://jwcdnqx.hebyun.com.cn/live/pqzh/1500k/tzwj_video.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "昌黎综合",
+      "kind": "local",
+      "region": "河北",
+      "url": "https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "清河经济综艺",
+      "kind": "local",
+      "region": "河北",
+      "url": "https://jwcdnqx.hebyun.com.cn/live/qinghe1/1500k/tzwj_video.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "滦平新闻",
+      "kind": "local",
+      "region": "河北",
+      "url": "http://jwplay.hebyun.com.cn/live/LPTV001/1500k/tzwj_video.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "邢台生活",
+      "kind": "local",
+      "region": "河北",
+      "url": "https://jwcdnqx.hebyun.com.cn/live/xtcsshpd/1500k/tzwj_video.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "邢台综合",
+      "kind": "local",
+      "region": "河北",
+      "url": "https://jwplay.hebyun.com.cn:443/live/xtsrmtzs/1500k/tzwj_video.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "邯郸公共频道",
+      "kind": "local",
+      "region": "河北",
+      "url": "https://jwcdnqx.hebyun.com.cn/live/hdgg/1500k/tzwj_video.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "邯郸新闻",
+      "kind": "local",
+      "region": "河北",
+      "url": "https://jwcdnqx.hebyun.com.cn/live/hdxwzh/1500k/tzwj_video.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "东阳影视生活",
+      "kind": "local",
+      "region": "浙江",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXdongyang1/720p.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "中国蓝新闻",
+      "kind": "local",
+      "region": "浙江",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel009/1080p.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "余杭综合",
+      "kind": "local",
+      "region": "浙江",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "兰溪新闻综合",
+      "kind": "local",
+      "region": "浙江",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXlanxi1/720p.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "嘉兴新闻综合",
+      "kind": "local",
+      "region": "浙江",
+      "url": "http://tvfile.jyrmt.cn:80/nmip-media/channellive/channel104452/playlist.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "嵊泗综合",
+      "kind": "local",
+      "region": "浙江",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXshengsi1/720p.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "庆元综合",
+      "kind": "local",
+      "region": "浙江",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "文成新闻综合",
+      "kind": "local",
+      "region": "浙江",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "新昌新闻综合",
+      "kind": "local",
+      "region": "浙江",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXxinchang1/720p.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "新昌生活",
+      "kind": "local",
+      "region": "浙江",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "松阳综合",
+      "kind": "local",
+      "region": "浙江",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXsongyang1/720p.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "永嘉新闻综合",
+      "kind": "local",
+      "region": "浙江",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXyongjia1/720p.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "洞头综合",
+      "kind": "local",
+      "region": "浙江",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXdongtou1/720p.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "浙江少儿",
+      "kind": "local",
+      "region": "浙江",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8?",
+      "origin": "全国频道"
+    },
+    {
+      "name": "浙江教科",
+      "kind": "local",
+      "region": "浙江",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "浙江教科影视",
+      "kind": "local",
+      "region": "浙江",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "浙江教科影院",
+      "kind": "local",
+      "region": "浙江",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "浙江新闻",
+      "kind": "local",
+      "region": "浙江",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "浙江民生",
+      "kind": "local",
+      "region": "浙江",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8?",
+      "origin": "全国频道"
+    },
+    {
+      "name": "浙江民生休闲",
+      "kind": "local",
+      "region": "浙江",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "浙江经济",
+      "kind": "local",
+      "region": "浙江",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8?",
+      "origin": "全国频道"
+    },
+    {
+      "name": "浙江钱江",
+      "kind": "local",
+      "region": "浙江",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8?",
+      "origin": "全国频道"
+    },
+    {
+      "name": "浙江钱江频道",
+      "kind": "local",
+      "region": "浙江",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel02/1080p.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "海宁新闻综合",
+      "kind": "local",
+      "region": "浙江",
+      "url": "https://p2hs.vzan.com/slowlive/317913155078575177/live.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "缙云新闻综合",
+      "kind": "local",
+      "region": "浙江",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "苍南新闻综合",
+      "kind": "local",
+      "region": "浙江",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXcangnan1/720p.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "萧山新闻综合",
+      "kind": "local",
+      "region": "浙江",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "萧山综合",
+      "kind": "local",
+      "region": "浙江",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "象山新闻综合",
+      "kind": "local",
+      "region": "浙江",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "龙泉新闻综合",
+      "kind": "local",
+      "region": "浙江",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXlongquan1/720p.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "龙游新闻综合",
+      "kind": "local",
+      "region": "浙江",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXlongyou1/720p.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "浙江公共新闻",
+      "kind": "local",
+      "region": "浙江",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel07/1080p.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "荆门新闻综合",
+      "kind": "local",
+      "region": "湖北",
+      "url": "http://stream.jmtv.com.cn/xwzh/sd/live.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "嘉峪关综合",
+      "kind": "local",
+      "region": "甘肃",
+      "url": "http://play.kankanlive.com/live/1720583434627241.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "天祝综合",
+      "kind": "local",
+      "region": "甘肃",
+      "url": "https://play.kankanlive.com/live/1656487214793905.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "张掖新闻综合",
+      "kind": "local",
+      "region": "甘肃",
+      "url": "https://play.kankanlive.com/live/1720583434627241.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "白银综合",
+      "kind": "local",
+      "region": "甘肃",
+      "url": "http://play.kankanlive.com/live/1720408089419110.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "西峰综合",
+      "kind": "local",
+      "region": "甘肃",
+      "url": "https://play.kankanlive.com/live/1683944827526991.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "云霄综合",
+      "kind": "local",
+      "region": "福建",
+      "url": "https://live.zzyxxw.com:2443/live/xwzh.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "福州少儿",
+      "kind": "local",
+      "region": "福建",
+      "url": "http://live.zohi.tv/video/s10001-fztv-4/index.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "福州生活",
+      "kind": "local",
+      "region": "福建",
+      "url": "http://live.zohi.tv:80/video/s10001-fztv-3/index.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "辽宁公共",
+      "kind": "local",
+      "region": "辽宁",
+      "url": "http://120.76.248.139/live/bfgd/4200000481.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "辽宁影视剧",
+      "kind": "local",
+      "region": "辽宁",
+      "url": "http://120.76.248.139/live/bfgd/4200000070.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "辽宁生活",
+      "kind": "local",
+      "region": "辽宁",
+      "url": "http://120.76.248.139/live/bfgd/4200000073.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "辽宁经济",
+      "kind": "local",
+      "region": "辽宁",
+      "url": "http://120.76.248.139/live/bfgd/4200000480.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "璧山综合",
+      "kind": "local",
+      "region": "重庆",
+      "url": "http://222.179.42.129:8181/hls1.m3u8",
+      "origin": "全国频道"
+    },
+    {
+      "name": "七台河新闻综合",
+      "kind": "local",
+      "region": "黑龙江",
+      "url": "http://live.qthnews.org.cn:1935/live/live1/800k/tzwj_video.m3u8",
+      "origin": "全国频道"
+    }
+  ],
+  "公共目录": [
+    {
+      "name": "北京卫视",
+      "kind": "satellite",
+      "region": "北京",
+      "url": "http://go.bkpcp.top/mg/bjws",
+      "origin": "公共目录"
+    },
+    {
+      "name": "北京卫视",
+      "kind": "satellite",
+      "region": "北京",
+      "url": "http://ivi.bupt.edu.cn/hls/btv1.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "CCTV-1",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://69.30.245.50/live/cctv1.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "CCTV-1",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://198.204.240.250:82/live/cctv1.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "CCTV-1",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://74.91.26.218:82/live/cctv1hd.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "CCTV-1",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "https://liveplay-srs.voc.com.cn/hls/tv/134_180adf.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "CCTV-2",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://74.91.26.218:82/live/cctv2hd.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "CCTV-3",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://74.91.26.218:82/live/cctv3hd.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "CCTV-4",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://74.91.26.218:82/live/cctv4hd.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "CCTV-4",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "CCTV-4K",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://198.204.240.250:82/live/cctv4k.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "CCTV-5+",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "https://myip.pdtvhd.com/Sports/streams/CCTV5pul.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "CCTV-6",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://69.30.245.50/live/cctv6.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "CCTV-6",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://198.204.240.250:82/live/cctv6.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "CCTV-6",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "https://live.eac-news.com/CCTV/streams/cctv6.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "CCTV-7",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://74.91.26.218:82/live/cctv7hd.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "CCTV-8",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://74.91.26.218:82/live/cctv8hd.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "CCTV-8K",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://192.151.150.154/live/cctv8k.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "CCTV-9",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "https://xykt-fix.github.io/Y77.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "CCTV-10",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://74.91.26.218:82/live/cctv10hd.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "CCTV-10",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "https://cdn4.skygo.mn/live/disk1/CCTV-10/HLSv3-FTA/CCTV-10.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "CCTV-11",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://74.91.26.218:82/live/cctv11hd.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "CCTV-12",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://74.91.26.218:82/live/cctv12hd.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "CCTV-13",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://go.bkpcp.top/mg/cctv13",
+      "origin": "公共目录"
+    },
+    {
+      "name": "CCTV-13",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://74.91.26.218:82/live/cctv13hd.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "CCTV-14",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://74.91.26.218:82/live/cctv14hd.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "CCTV-15",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://74.91.26.218:82/live/cctv15hd.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "CCTV-16",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://74.91.26.218:82/live/cctv16hd.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "CCTV-17",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://74.91.26.218:82/live/cctv17hd.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "CGTN",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "CGTN",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "https://hlspackager.akamaized.net/live/DB/CGTN_ENGLISH/HLS/CGTN_ENGLISH.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "CGTN",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "https://0472.org/hls/cgtn.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "深圳卫视",
+      "kind": "satellite",
+      "region": "广东",
+      "url": "https://livepull-tcms.sztv.com.cn/live/sz4Kpgm.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "云南卫视",
+      "kind": "satellite",
+      "region": "云南",
+      "url": "https://hwapi.yunshicloud.com/8xughf/e0bx15.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "云南卫视",
+      "kind": "satellite",
+      "region": "云南",
+      "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225664/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "云南卫视",
+      "kind": "satellite",
+      "region": "云南",
+      "url": "http://183.207.248.71/gitv/live1/G_YUNNAN/G_YUNNAN",
+      "origin": "公共目录"
+    },
+    {
+      "name": "云南卫视",
+      "kind": "satellite",
+      "region": "云南",
+      "url": "http://223.110.245.157/ott.js.chinamobile.com/PLTV/3/224/3221225591/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "云南卫视",
+      "kind": "satellite",
+      "region": "云南",
+      "url": "http://223.110.245.159/ott.js.chinamobile.com/PLTV/3/224/3221225838/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "云南卫视",
+      "kind": "satellite",
+      "region": "云南",
+      "url": "http://223.110.245.173/PLTV/4/224/3221225838/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "云南卫视",
+      "kind": "satellite",
+      "region": "云南",
+      "url": "http://183.207.248.71/cntv/live1/yunnanstv/yunnanstv",
+      "origin": "公共目录"
+    },
+    {
+      "name": "兵团卫视",
+      "kind": "satellite",
+      "region": "新疆",
+      "url": "http://112.25.48.68/live/program/live/btws/1300000/mnf.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "内蒙古卫视",
+      "kind": "satellite",
+      "region": "内蒙古",
+      "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225667/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "内蒙古卫视",
+      "kind": "satellite",
+      "region": "内蒙古",
+      "url": "http://117.169.120.140:8080/live/neimenggustv/.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "内蒙古卫视",
+      "kind": "satellite",
+      "region": "内蒙古",
+      "url": "http://183.207.248.71/gitv/live1/G_NEIMENGGU/G_NEIMENGGU",
+      "origin": "公共目录"
+    },
+    {
+      "name": "内蒙古卫视",
+      "kind": "satellite",
+      "region": "内蒙古",
+      "url": "http://223.110.245.173/PLTV/4/224/3221225836/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "北京卫视",
+      "kind": "satellite",
+      "region": "北京",
+      "url": "http://14.152.88.77/liveplay-kk.rtxapp.com/live/program/live/bjwshd/4000000/mnf.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "厦门卫视",
+      "kind": "satellite",
+      "region": "福建",
+      "url": "http://223.110.245.159/ott.js.chinamobile.com/PLTV/3/224/3221226996/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "厦门卫视",
+      "kind": "satellite",
+      "region": "福建",
+      "url": "http://112.25.48.68/live/program/live/xmws/1300000/mnf.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "吉林市新闻综合",
+      "kind": "local",
+      "region": "吉林",
+      "url": "https://stream2.jlntv.cn/jilin1/sd/live.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "四川·四川新闻台",
+      "kind": "local",
+      "region": "四川",
+      "url": "http://scgctvshow.sctv.com/hdlive/sctv4/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "四川·达州公共台",
+      "kind": "local",
+      "region": "四川",
+      "url": "http://m3u8.channellive.dzxw.net/cms/videos/nmip-media/channellive/channel36/playlist.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "四川·达州综合台",
+      "kind": "local",
+      "region": "四川",
+      "url": "http://m3u8.channellive.dzxw.net/cms/videos/nmip-media/channellive/channel35/playlist.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "四川卫视",
+      "kind": "satellite",
+      "region": "四川",
+      "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225733/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "四川卫视",
+      "kind": "satellite",
+      "region": "四川",
+      "url": "http://183.207.248.71/gitv/live1/SCWS/SCWS",
+      "origin": "公共目录"
+    },
+    {
+      "name": "四川卫视",
+      "kind": "satellite",
+      "region": "四川",
+      "url": "http://223.110.245.145/ott.js.chinamobile.com/PLTV/3/224/3221225814/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "四川卫视",
+      "kind": "satellite",
+      "region": "四川",
+      "url": "http://112.25.48.68/live/program/live/scws/1300000/mnf.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "四川卫视",
+      "kind": "satellite",
+      "region": "四川",
+      "url": "http://125.210.152.18:9090/live/SCWSHD_H265.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "天津卫视",
+      "kind": "satellite",
+      "region": "天津",
+      "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225698/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "天津卫视",
+      "kind": "satellite",
+      "region": "天津",
+      "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225739/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "天津卫视",
+      "kind": "satellite",
+      "region": "天津",
+      "url": "http://112.25.48.68/live/program/live/tjwshd/4000000/mnf.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "天津卫视",
+      "kind": "satellite",
+      "region": "天津",
+      "url": "http://117.169.120.140:8080/live/hdtianjinstv/.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "天津卫视",
+      "kind": "satellite",
+      "region": "天津",
+      "url": "http://183.207.248.71/cntv/live1/HD-2500k-1080P-tianjinstv/HD-2500k-1080P-tianjinstv",
+      "origin": "公共目录"
+    },
+    {
+      "name": "天津卫视",
+      "kind": "satellite",
+      "region": "天津",
+      "url": "http://223.110.243.170/PLTV/3/224/3221227212/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "天津卫视",
+      "kind": "satellite",
+      "region": "天津",
+      "url": "http://223.110.245.155/ott.js.chinamobile.com/PLTV/3/224/3221227382/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "天津卫视",
+      "kind": "satellite",
+      "region": "天津",
+      "url": "http://223.110.245.165/ott.js.chinamobile.com/PLTV/3/224/3221227407/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "天津卫视",
+      "kind": "satellite",
+      "region": "天津",
+      "url": "http://223.110.245.170/PLTV/3/224/3221227212/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "天津卫视",
+      "kind": "satellite",
+      "region": "天津",
+      "url": "http://183.207.249.12/PLTV/4/224/3221225808/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "天津卫视",
+      "kind": "satellite",
+      "region": "天津",
+      "url": "http://223.110.245.151/ott.js.chinamobile.com/PLTV/3/224/3221225808/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "宁夏卫视",
+      "kind": "satellite",
+      "region": "宁夏",
+      "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225726/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "宁夏卫视",
+      "kind": "satellite",
+      "region": "宁夏",
+      "url": "http://117.169.120.140:8080/live/ningxiastv/.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "宁夏卫视",
+      "kind": "satellite",
+      "region": "宁夏",
+      "url": "http://183.207.248.11/PLTV/4/224/3221225842/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "宁夏卫视",
+      "kind": "satellite",
+      "region": "宁夏",
+      "url": "http://223.110.245.151/ott.js.chinamobile.com/PLTV/3/224/3221225842/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "宁夏卫视",
+      "kind": "satellite",
+      "region": "宁夏",
+      "url": "http://112.25.48.68/live/program/live/nxws/1300000/mnf.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "宁夏卫视",
+      "kind": "satellite",
+      "region": "宁夏",
+      "url": "http://183.207.248.71/gitv/live1/G_NINGXIA/G_NINGXIA",
+      "origin": "公共目录"
+    },
+    {
+      "name": "安徽·郎溪综合台",
+      "kind": "local",
+      "region": "安徽",
+      "url": "http://117.70.93.210:1935/live/xinwen/playlist.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "安徽·铜陵公共",
+      "kind": "local",
+      "region": "安徽",
+      "url": "http://dstpush1.retalltech.com/app/stream2.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "安徽·铜陵综合",
+      "kind": "local",
+      "region": "安徽",
+      "url": "http://dstpush1.retalltech.com/app/stream1.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "山东卫视",
+      "kind": "satellite",
+      "region": "山东",
+      "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225697/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "山东卫视",
+      "kind": "satellite",
+      "region": "山东",
+      "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225738/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "山东卫视",
+      "kind": "satellite",
+      "region": "山东",
+      "url": "http://117.169.120.140:8080/live/hdshandongstv/.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "山东卫视",
+      "kind": "satellite",
+      "region": "山东",
+      "url": "http://183.207.248.71/cntv/live1/HD-2500k-1080P-shandongstv/HD-2500k-1080P-shandongstv",
+      "origin": "公共目录"
+    },
+    {
+      "name": "山东卫视",
+      "kind": "satellite",
+      "region": "山东",
+      "url": "http://223.110.243.171/PLTV/3/224/3221227258/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "山东卫视",
+      "kind": "satellite",
+      "region": "山东",
+      "url": "http://223.110.245.139/PLTV/4/224/3221227448/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "山东卫视",
+      "kind": "satellite",
+      "region": "山东",
+      "url": "http://223.110.254.207:6610/cntv/live1/HD-2500k-1080P-shandongstv/HD-2500k-1080P-shandongstv/1.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "山东卫视",
+      "kind": "satellite",
+      "region": "山东",
+      "url": "http://125.210.152.18:9090/live/SDWSHD_H265.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "山东卫视",
+      "kind": "satellite",
+      "region": "山东",
+      "url": "http://183.207.248.71/gitv/live1/SDWS/SDWS",
+      "origin": "公共目录"
+    },
+    {
+      "name": "山东卫视",
+      "kind": "satellite",
+      "region": "山东",
+      "url": "http://223.110.245.149/ott.js.chinamobile.com/PLTV/3/224/3221225804/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "山东少儿",
+      "kind": "local",
+      "region": "山东",
+      "url": "http://livealone302.iqilu.com/iqilu/sepd.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "山东新闻",
+      "kind": "local",
+      "region": "山东",
+      "url": "http://livealone302.iqilu.com/iqilu/ggpd.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "山东生活",
+      "kind": "local",
+      "region": "山东",
+      "url": "http://livealone302.iqilu.com/iqilu/shpd.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "广东·韶关公共台",
+      "kind": "local",
+      "region": "广东",
+      "url": "https://www.sgmsw.cn/videos/tv/201805/1308/9P424TC5M000AFO13CXK6GN6BOA889D2/hls/live.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "广东·韶关综合台",
+      "kind": "local",
+      "region": "广东",
+      "url": "https://www.sgmsw.cn/videos/tv/201805/1308/SB05RIYZOU8JR418AUQOF62CAJQ08D0E/hls/live.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "延边卫视",
+      "kind": "satellite",
+      "region": "吉林",
+      "url": "http://223.110.245.139/PLTV/4/224/3221227002/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "延边卫视",
+      "kind": "satellite",
+      "region": "吉林",
+      "url": "http://223.110.245.161/ott.js.chinamobile.com/PLTV/3/224/3221227002/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "新疆卫视",
+      "kind": "satellite",
+      "region": "新疆",
+      "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225725/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "新疆卫视",
+      "kind": "satellite",
+      "region": "新疆",
+      "url": "http://183.207.248.71/cntv/live1/xinjiangstv/xinjiangstv",
+      "origin": "公共目录"
+    },
+    {
+      "name": "新疆卫视",
+      "kind": "satellite",
+      "region": "新疆",
+      "url": "http://183.207.248.71/gitv/live1/G_XINJIANG/G_XINJIANG",
+      "origin": "公共目录"
+    },
+    {
+      "name": "新疆卫视",
+      "kind": "satellite",
+      "region": "新疆",
+      "url": "http://183.207.249.15/PLTV/3/224/3221225523/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "新疆卫视",
+      "kind": "satellite",
+      "region": "新疆",
+      "url": "http://223.110.243.136/PLTV/3/224/3221225523/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "新疆卫视",
+      "kind": "satellite",
+      "region": "新疆",
+      "url": "http://112.25.48.68/live/program/live/xjws/1300000/mnf.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "江苏·连云港公共",
+      "kind": "local",
+      "region": "江苏",
+      "url": "https://live.lyg1.com/ggpd/sd/live.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "江苏·连云港综合",
+      "kind": "local",
+      "region": "江苏",
+      "url": "https://live.lyg1.com/zhpd/sd/live.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "江苏卫视",
+      "kind": "satellite",
+      "region": "江苏",
+      "url": "http://39.134.24.166/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226200/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "江苏卫视",
+      "kind": "satellite",
+      "region": "江苏",
+      "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225702/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "江苏卫视",
+      "kind": "satellite",
+      "region": "江苏",
+      "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225743/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "江苏卫视",
+      "kind": "satellite",
+      "region": "江苏",
+      "url": "http://112.25.48.68/live/program/live/jswshd/4000000/mnf.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "江苏卫视",
+      "kind": "satellite",
+      "region": "江苏",
+      "url": "http://117.169.120.140:8080/live/hdjiangsustv/.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "江苏卫视",
+      "kind": "satellite",
+      "region": "江苏",
+      "url": "http://183.207.248.71/cntv/live1/jiangsustv/jiangsustv",
+      "origin": "公共目录"
+    },
+    {
+      "name": "江苏卫视",
+      "kind": "satellite",
+      "region": "江苏",
+      "url": "http://183.207.249.34/PLTV/4/224/3221227402/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "江苏卫视",
+      "kind": "satellite",
+      "region": "江苏",
+      "url": "http://223.110.245.157/ott.js.chinamobile.com/PLTV/3/224/3221227439/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "江苏卫视",
+      "kind": "satellite",
+      "region": "江苏",
+      "url": "http://223.110.245.170/PLTV/3/224/3221227255/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "江苏卫视",
+      "kind": "satellite",
+      "region": "江苏",
+      "url": "http://183.207.248.71/gitv/live1/JSWS-HD/JSWS-HD",
+      "origin": "公共目录"
+    },
+    {
+      "name": "江苏卫视",
+      "kind": "satellite",
+      "region": "江苏",
+      "url": "http://183.207.248.71/cntv/live1/HD-2500k-1080P-jiangsustv/HD-2500k-1080P-jiangsustv",
+      "origin": "公共目录"
+    },
+    {
+      "name": "江西卫视",
+      "kind": "satellite",
+      "region": "江西",
+      "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225705/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "江西卫视",
+      "kind": "satellite",
+      "region": "江西",
+      "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225746/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "江西卫视",
+      "kind": "satellite",
+      "region": "江西",
+      "url": "http://112.25.48.68/live/program/live/jxwshd/4000000/mnf.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "江西卫视",
+      "kind": "satellite",
+      "region": "江西",
+      "url": "http://183.207.248.71/cntv/live1/jiangxistv/jiangxistv",
+      "origin": "公共目录"
+    },
+    {
+      "name": "江西卫视",
+      "kind": "satellite",
+      "region": "江西",
+      "url": "http://183.207.249.11/PLTV/3/224/3221225536/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "江西卫视",
+      "kind": "satellite",
+      "region": "江西",
+      "url": "http://223.110.245.170/PLTV/3/224/3221225536/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "江西卫视",
+      "kind": "satellite",
+      "region": "江西",
+      "url": "http://223.110.254.199:6610/cntv/live1/jiangxistv/jiangxistv/1.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "江西卫视",
+      "kind": "satellite",
+      "region": "江西",
+      "url": "http://117.169.120.140:8080/live/jiangxistv/.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "江西卫视",
+      "kind": "satellite",
+      "region": "江西",
+      "url": "http://183.207.248.71/gitv/live1/JXWS/JXWS",
+      "origin": "公共目录"
+    },
+    {
+      "name": "江西卫视",
+      "kind": "satellite",
+      "region": "江西",
+      "url": "http://183.207.249.15/PLTV/4/224/3221225798/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "江西卫视",
+      "kind": "satellite",
+      "region": "江西",
+      "url": "http://125.210.152.18:9090/live/JXWSHD_H265.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "浙江·绍兴综合",
+      "kind": "local",
+      "region": "浙江",
+      "url": "http://live.shaoxing.com.cn/video/s10001-sxtv1/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "浙江公共",
+      "kind": "local",
+      "region": "浙江",
+      "url": "https://ct-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "浙江公共",
+      "kind": "local",
+      "region": "浙江",
+      "url": "https://qiniup-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "浙江卫视",
+      "kind": "satellite",
+      "region": "浙江",
+      "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225703/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "浙江卫视",
+      "kind": "satellite",
+      "region": "浙江",
+      "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225744/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "浙江卫视",
+      "kind": "satellite",
+      "region": "浙江",
+      "url": "http://112.25.48.68/live/program/live/zjwshd/4000000/mnf.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "浙江卫视",
+      "kind": "satellite",
+      "region": "浙江",
+      "url": "http://183.207.248.71/cntv/live1/HD-2500k-1080P-zhejiangstv/HD-2500k-1080P-zhejiangstv",
+      "origin": "公共目录"
+    },
+    {
+      "name": "浙江卫视",
+      "kind": "satellite",
+      "region": "浙江",
+      "url": "http://183.207.248.71/cntv/live1/zhejiangstv/zhejiangstv",
+      "origin": "公共目录"
+    },
+    {
+      "name": "浙江卫视",
+      "kind": "satellite",
+      "region": "浙江",
+      "url": "http://183.207.249.34/PLTV/4/224/3221227393/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "浙江卫视",
+      "kind": "satellite",
+      "region": "浙江",
+      "url": "http://223.110.243.173/PLTV/3/224/3221227215/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "浙江卫视",
+      "kind": "satellite",
+      "region": "浙江",
+      "url": "http://223.110.245.143/ott.js.chinamobile.com/PLTV/3/224/3221227483/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "浙江卫视",
+      "kind": "satellite",
+      "region": "浙江",
+      "url": "http://223.110.245.159/ott.js.chinamobile.com/PLTV/3/224/3221227393/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "浙江卫视",
+      "kind": "satellite",
+      "region": "浙江",
+      "url": "http://223.110.254.210:6610/cntv/live1/zhejiangstv/zhejiangstv/1.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "浙江卫视",
+      "kind": "satellite",
+      "region": "浙江",
+      "url": "http://183.207.248.71/gitv/live1/G_ZHEJIANG/G_ZHEJIANG",
+      "origin": "公共目录"
+    },
+    {
+      "name": "浙江国际",
+      "kind": "local",
+      "region": "浙江",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "浙江教科",
+      "kind": "local",
+      "region": "浙江",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "浙江新闻",
+      "kind": "local",
+      "region": "浙江",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "浙江民生",
+      "kind": "local",
+      "region": "浙江",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "浙江经济",
+      "kind": "local",
+      "region": "浙江",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "浙江钱江",
+      "kind": "local",
+      "region": "浙江",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "深圳卫视",
+      "kind": "satellite",
+      "region": "广东",
+      "url": "http://39.134.24.166/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226205/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "深圳卫视",
+      "kind": "satellite",
+      "region": "广东",
+      "url": "http://39.134.39.39/PLTV/88888888/224/3221226199/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "深圳卫视",
+      "kind": "satellite",
+      "region": "广东",
+      "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225700/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "深圳卫视",
+      "kind": "satellite",
+      "region": "广东",
+      "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225741/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "深圳卫视",
+      "kind": "satellite",
+      "region": "广东",
+      "url": "http://39.135.138.59:18890/PLTV/88888910/224/3221225741/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "深圳卫视",
+      "kind": "satellite",
+      "region": "广东",
+      "url": "http://112.25.48.68/live/program/live/szwshd/4000000/mnf.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "深圳卫视",
+      "kind": "satellite",
+      "region": "广东",
+      "url": "http://117.169.120.140:8080/live/hdshenzhenstv/.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "深圳卫视",
+      "kind": "satellite",
+      "region": "广东",
+      "url": "http://183.207.249.37/PLTV/4/224/3221227307/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "深圳卫视",
+      "kind": "satellite",
+      "region": "广东",
+      "url": "http://223.110.243.171/PLTV/3/224/3221227217/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "深圳卫视",
+      "kind": "satellite",
+      "region": "广东",
+      "url": "http://223.110.245.139/PLTV/4/224/3221227307/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "深圳卫视",
+      "kind": "satellite",
+      "region": "广东",
+      "url": "http://183.207.248.71/cntv/live1/HD-2500k-1080P-shenzhenstv/HD-2500k-1080P-shenzhenstv",
+      "origin": "公共目录"
+    },
+    {
+      "name": "甘肃公共",
+      "kind": "local",
+      "region": "甘肃",
+      "url": "https://hls.gstv.com.cn/49048r/3t5xyc.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "西藏卫视",
+      "kind": "satellite",
+      "region": "西藏",
+      "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225723/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "西藏卫视",
+      "kind": "satellite",
+      "region": "西藏",
+      "url": "http://117.169.120.140:8080/live/xizangstv/.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "西藏卫视",
+      "kind": "satellite",
+      "region": "西藏",
+      "url": "http://183.207.249.16/PLTV/3/224/3221225523/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "贵州卫视",
+      "kind": "satellite",
+      "region": "贵州",
+      "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225728/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "贵州卫视",
+      "kind": "satellite",
+      "region": "贵州",
+      "url": "http://183.207.248.71/gitv/live1/G_GUIZHOU/G_GUIZHOU",
+      "origin": "公共目录"
+    },
+    {
+      "name": "贵州卫视",
+      "kind": "satellite",
+      "region": "贵州",
+      "url": "http://223.110.245.149/ott.js.chinamobile.com/PLTV/3/224/3221225787/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "贵州卫视",
+      "kind": "satellite",
+      "region": "贵州",
+      "url": "http://125.210.152.18:9090/live/GZWSHD_H265.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "辽宁卫视",
+      "kind": "satellite",
+      "region": "辽宁",
+      "url": "http://39.134.39.37/PLTV/88888888/224/3221226209/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "辽宁卫视",
+      "kind": "satellite",
+      "region": "辽宁",
+      "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225735/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "辽宁卫视",
+      "kind": "satellite",
+      "region": "辽宁",
+      "url": "http://39.135.138.59:18890/PLTV/88888910/224/3221225696/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "辽宁卫视",
+      "kind": "satellite",
+      "region": "辽宁",
+      "url": "http://112.25.48.68/live/program/live/lnwshd/4000000/mnf.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "辽宁卫视",
+      "kind": "satellite",
+      "region": "辽宁",
+      "url": "http://223.110.245.145/ott.js.chinamobile.com/PLTV/3/224/3221227410/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "辽宁卫视",
+      "kind": "satellite",
+      "region": "辽宁",
+      "url": "http://125.210.152.18:9090/live/LNWSHD_H265.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "辽宁卫视",
+      "kind": "satellite",
+      "region": "辽宁",
+      "url": "http://183.207.248.71/cntv/live1/liaoningstv/liaoningstv",
+      "origin": "公共目录"
+    },
+    {
+      "name": "辽宁卫视",
+      "kind": "satellite",
+      "region": "辽宁",
+      "url": "http://183.207.249.12/PLTV/4/224/3221225802/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "辽宁卫视",
+      "kind": "satellite",
+      "region": "辽宁",
+      "url": "http://183.207.249.71/PLTV/3/224/3221225566/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "陕西卫视",
+      "kind": "satellite",
+      "region": "陕西",
+      "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225729/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "陕西卫视",
+      "kind": "satellite",
+      "region": "陕西",
+      "url": "http://223.110.245.139/PLTV/4/224/3221227022/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "陕西卫视",
+      "kind": "satellite",
+      "region": "陕西",
+      "url": "http://112.25.48.68/live/program/live/sxws/1300000/mnf.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "青海卫视",
+      "kind": "satellite",
+      "region": "青海",
+      "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225727/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "青海卫视",
+      "kind": "satellite",
+      "region": "青海",
+      "url": "http://112.25.48.68/live/program/live/qhws/1300000/mnf.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "CCTV-4",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "https://cdnbarinas.tvzamora.com/cctv/index.m3u8",
+      "origin": "公共目录"
+    },
+    {
+      "name": "CGTN",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "https://cdn-6.nxplay.com.br/CGTN/index.m3u8",
+      "origin": "公共目录"
+    }
+  ],
+  "运营商备选": [
+    {
+      "name": "CCTV-1",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226559/index.m3u8",
+      "origin": "运营商备选"
+    },
+    {
+      "name": "CCTV-2",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225588/index.m3u8",
+      "origin": "运营商备选"
+    },
+    {
+      "name": "CCTV-3",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226021/index.m3u8",
+      "origin": "运营商备选"
+    },
+    {
+      "name": "CCTV-4",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226428/index.m3u8",
+      "origin": "运营商备选"
+    },
+    {
+      "name": "CCTV-5",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226019/index.m3u8",
+      "origin": "运营商备选"
+    },
+    {
+      "name": "CCTV-5+",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225603/index.m3u8",
+      "origin": "运营商备选"
+    },
+    {
+      "name": "CCTV-6",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226010/index.m3u8",
+      "origin": "运营商备选"
+    },
+    {
+      "name": "CCTV-7",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225733/index.m3u8",
+      "origin": "运营商备选"
+    },
+    {
+      "name": "CCTV-8",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226008/index.m3u8",
+      "origin": "运营商备选"
+    },
+    {
+      "name": "CCTV-9",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225734/index.m3u8",
+      "origin": "运营商备选"
+    },
+    {
+      "name": "CCTV-10",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226473/index.m3u8",
+      "origin": "运营商备选"
+    },
+    {
+      "name": "CCTV-11",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226565/index.m3u8",
+      "origin": "运营商备选"
+    },
+    {
+      "name": "CCTV-12",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226568/index.m3u8",
+      "origin": "运营商备选"
+    },
+    {
+      "name": "CCTV-13",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226571/index.m3u8",
+      "origin": "运营商备选"
+    },
+    {
+      "name": "CCTV-14",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226591/index.m3u8",
+      "origin": "运营商备选"
+    },
+    {
+      "name": "CCTV-15",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226476/index.m3u8",
+      "origin": "运营商备选"
+    },
+    {
+      "name": "CCTV-16",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226100/index.m3u8",
+      "origin": "运营商备选"
+    },
+    {
+      "name": "CCTV-17",
+      "kind": "cctv",
+      "region": "全国",
+      "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225765/index.m3u8",
+      "origin": "运营商备选"
+    },
+    {
+      "name": "安徽卫视",
+      "kind": "satellite",
+      "region": "安徽",
+      "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226391/index.m3u8",
+      "origin": "运营商备选"
+    },
+    {
+      "name": "兵团卫视",
+      "kind": "satellite",
+      "region": "新疆",
+      "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226439/index.m3u8",
+      "origin": "运营商备选"
+    },
+    {
+      "name": "北京卫视",
+      "kind": "satellite",
+      "region": "北京",
+      "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226450/index.m3u8",
+      "origin": "运营商备选"
+    },
+    {
+      "name": "重庆卫视",
+      "kind": "satellite",
+      "region": "重庆",
+      "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226409/index.m3u8",
+      "origin": "运营商备选"
+    },
+    {
+      "name": "东方卫视",
+      "kind": "satellite",
+      "region": "上海",
+      "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226345/index.m3u8",
+      "origin": "运营商备选"
+    },
+    {
+      "name": "东南卫视",
+      "kind": "satellite",
+      "region": "福建",
+      "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226341/index.m3u8",
+      "origin": "运营商备选"
+    },
+    {
+      "name": "甘肃卫视",
+      "kind": "satellite",
+      "region": "甘肃",
+      "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225633/index.m3u8",
+      "origin": "运营商备选"
+    },
+    {
+      "name": "广东卫视",
+      "kind": "satellite",
+      "region": "广东",
+      "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226248/index.m3u8",
+      "origin": "运营商备选"
+    },
+    {
+      "name": "广西卫视",
+      "kind": "satellite",
+      "region": "广西",
+      "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226549/index.m3u8",
+      "origin": "运营商备选"
+    },
+    {
+      "name": "贵州卫视",
+      "kind": "satellite",
+      "region": "贵州",
+      "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226474/index.m3u8",
+      "origin": "运营商备选"
+    },
+    {
+      "name": "河北卫视",
+      "kind": "satellite",
+      "region": "河北",
+      "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226406/index.m3u8",
+      "origin": "运营商备选"
+    },
+    {
+      "name": "黑龙江卫视",
+      "kind": "satellite",
+      "region": "黑龙江",
+      "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226327/index.m3u8",
+      "origin": "运营商备选"
+    },
+    {
+      "name": "河南卫视",
+      "kind": "satellite",
+      "region": "河南",
+      "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226480/index.m3u8",
+      "origin": "运营商备选"
+    },
+    {
+      "name": "湖北卫视",
+      "kind": "satellite",
+      "region": "湖北",
+      "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226477/index.m3u8",
+      "origin": "运营商备选"
+    },
+    {
+      "name": "湖南卫视",
+      "kind": "satellite",
+      "region": "湖南",
+      "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226307/index.m3u8",
+      "origin": "运营商备选"
+    },
+    {
+      "name": "江苏卫视",
+      "kind": "satellite",
+      "region": "江苏",
+      "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226310/index.m3u8",
+      "origin": "运营商备选"
+    },
+    {
+      "name": "江西卫视",
+      "kind": "satellite",
+      "region": "江西",
+      "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226344/index.m3u8",
+      "origin": "运营商备选"
+    },
+    {
+      "name": "吉林卫视",
+      "kind": "satellite",
+      "region": "吉林",
+      "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226397/index.m3u8",
+      "origin": "运营商备选"
+    },
+    {
+      "name": "辽宁卫视",
+      "kind": "satellite",
+      "region": "辽宁",
+      "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226546/index.m3u8",
+      "origin": "运营商备选"
+    },
+    {
+      "name": "内蒙古卫视",
+      "kind": "satellite",
+      "region": "内蒙古",
+      "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225634/index.m3u8",
+      "origin": "运营商备选"
+    },
+    {
+      "name": "宁夏卫视",
+      "kind": "satellite",
+      "region": "宁夏",
+      "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225632/index.m3u8",
+      "origin": "运营商备选"
+    },
+    {
+      "name": "青海卫视",
+      "kind": "satellite",
+      "region": "青海",
+      "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225628/index.m3u8",
+      "origin": "运营商备选"
+    },
+    {
+      "name": "山东卫视",
+      "kind": "satellite",
+      "region": "山东",
+      "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226456/index.m3u8",
+      "origin": "运营商备选"
+    },
+    {
+      "name": "山西卫视",
+      "kind": "satellite",
+      "region": "山西",
+      "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225624/index.m3u8",
+      "origin": "运营商备选"
+    },
+    {
+      "name": "陕西卫视",
+      "kind": "satellite",
+      "region": "陕西",
+      "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225625/index.m3u8",
+      "origin": "运营商备选"
+    },
+    {
+      "name": "深圳卫视",
+      "kind": "satellite",
+      "region": "广东",
+      "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226313/index.m3u8",
+      "origin": "运营商备选"
+    },
+    {
+      "name": "四川卫视",
+      "kind": "satellite",
+      "region": "四川",
+      "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226338/index.m3u8",
+      "origin": "运营商备选"
+    },
+    {
+      "name": "天津卫视",
+      "kind": "satellite",
+      "region": "天津",
+      "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226459/index.m3u8",
+      "origin": "运营商备选"
+    },
+    {
+      "name": "海南卫视",
+      "kind": "satellite",
+      "region": "海南",
+      "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226465/index.m3u8",
+      "origin": "运营商备选"
+    },
+    {
+      "name": "厦门卫视",
+      "kind": "satellite",
+      "region": "福建",
+      "url": "http://ott.mobaibox.com/PLTV/3/224/3221226996/index.m3u8",
+      "origin": "运营商备选"
+    },
+    {
+      "name": "新疆卫视",
+      "kind": "satellite",
+      "region": "新疆",
+      "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225635/index.m3u8",
+      "origin": "运营商备选"
+    },
+    {
+      "name": "西藏卫视",
+      "kind": "satellite",
+      "region": "西藏",
+      "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225638/index.m3u8",
+      "origin": "运营商备选"
+    },
+    {
+      "name": "延边卫视",
+      "kind": "satellite",
+      "region": "吉林",
+      "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226516/index.m3u8",
+      "origin": "运营商备选"
+    },
+    {
+      "name": "云南卫视",
+      "kind": "satellite",
+      "region": "云南",
+      "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226444/index.m3u8",
+      "origin": "运营商备选"
+    },
+    {
+      "name": "浙江卫视",
+      "kind": "satellite",
+      "region": "浙江",
+      "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226339/index.m3u8",
+      "origin": "运营商备选"
+    }
+  ]
+}

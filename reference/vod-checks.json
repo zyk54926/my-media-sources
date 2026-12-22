@@ -1,0 +1,57 @@
+{
+  "https://api.juliang.live/api/provide/vod/": {
+    "classification": "列表响应",
+    "rows": 20,
+    "at": "2026-12-22T08:45:41+00:00"
+  },
+  "https://mujiziyuan00.com/api.php/provide/vod": {
+    "classification": "未确认",
+    "rows": 0,
+    "at": "2026-12-22T08:45:41+00:00"
+  },
+  "https://cdn.dzzyapi.com/api.php/provide/vod/": {
+    "classification": "未确认",
+    "rows": 0,
+    "at": "2026-12-22T08:45:41+00:00"
+  },
+  "https://jyzyapi.com/api.php/provide/vod": {
+    "classification": "列表响应",
+    "rows": 20,
+    "at": "2026-12-22T08:45:41+00:00"
+  },
+  "https://api.juliang.live/api/provide/vod": {
+    "classification": "列表响应",
+    "rows": 20,
+    "at": "2026-12-22T08:45:41+00:00"
+  },
+  "https://bf.xoxowin86cisyap.com/api.php/provide/vod": {
+    "classification": "未确认",
+    "rows": 0,
+    "at": "2026-12-22T08:45:41+00:00"
+  },
+  "https://yonghu.ffzyapi8.com/api.php/provide/vod/from/ffm3u8/at/json": {
+    "classification": "列表响应",
+    "rows": 20,
+    "at": "2026-12-22T08:45:41+00:00"
+  },
+  "https://www.iqiyizyapi.com/api.php/provide/vod/": {
+    "classification": "列表响应",
+    "rows": 20,
+    "at": "2026-12-22T08:45:41+00:00"
+  },
+  "https://hong.hgyx.vip/api.php/provide/vod": {
+    "classification": "列表响应",
+    "rows": 20,
+    "at": "2026-12-22T08:45:41+00:00"
+  },
+  "https://api.apibdzy.com/api.php/provide/vod": {
+    "classification": "未确认",
+    "rows": 0,
+    "at": "2026-12-22T08:45:41+00:00"
+  },
+  "https://api.yyzy-tv.vip/inc/apijson.php": {
+    "classification": "列表响应",
+    "rows": 20,
+    "at": "2026-12-22T08:45:41+00:00"
+  }
+}
