@@ -1,20 +1,12 @@
 {
   "urls": [
     {
-      "url": "http://xhztv.top/DC.txt",
-      "name": "🚀1-小盒子多仓（推荐）"
-    },
-    {
       "url": "http://www.饭太硬.cc/tv",
       "name": "🚀1-饭太硬推荐"
     },
     {
-      "url": "http://74.120.175.78/JK/XYQTVBox/dj.json",
-      "name": "🚀短剧大全"
-    },
-    {
-      "name": "短剧📚在线",
-      "url": "http://74.120.175.78/JK/XYQTVBox/dj.json"
+      "name": "综合精选",
+      "url": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/dist/ecosystems/fongmi/video-recommended.json"
     },
     {
       "name": "VIP📚在线",
