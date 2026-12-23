@@ -1,32 +1,16 @@
 {
   "urls": [
     {
-      "name": "🚀1-饭太硬推荐",
-      "url": "http://www.饭太硬.cc/tv"
+      "name": "综合精选",
+      "url": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/dist/ecosystems/fongmi/video-recommended.json"
     },
     {
-      "name": "🚀短剧大全",
-      "url": "http://74.120.175.78/JK/XYQTVBox/dj.json"
+      "name": "高清分组 A",
+      "url": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/dist/ecosystems/fongmi/video-1080p.json"
     },
     {
-      "name": "短剧📚在线",
-      "url": "http://74.120.175.78/JK/XYQTVBox/dj.json"
-    },
-    {
-      "name": "VIP📚在线",
-      "url": "https://jiekou.netlify.app/svip.json"
-    },
-    {
-      "name": "📛挺好分享",
-      "url": "https://ztha.top/TVBox/thdjk.json"
-    },
-    {
-      "name": "🍳挺好丨讴歌线路",
-      "url": "http://tv.nxog.top/m"
-    },
-    {
-      "name": "🐯小虎斑线路",
-      "url": "http://hb.小虎斑.site:25252/仅供测试"
+      "name": "高清分组 B",
+      "url": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/dist/ecosystems/fongmi/video-720p.json"
     }
   ]
 }
