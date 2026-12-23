@@ -1,7 +1,0 @@
-__pycache__/
-*.pyc
-.runtime.json
-.state/
-.build/
-.env
-dist/
