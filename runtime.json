@@ -8,10 +8,10 @@
   "http://107.150.60.122/live/ahwshd.m3u8",
   "http://107.150.60.122/live/bjwshd.m3u8",
   "http://107.150.60.122/live/cctv12hd.m3u8",
-  "http://107.150.60.122/live/cctv2hd.m3u8",
   "http://107.150.60.122/live/cctv3hd.m3u8",
   "http://107.150.60.122/live/cctv4hd.m3u8",
   "http://107.150.60.122/live/cctv5hd.m3u8",
+  "http://107.150.60.122/live/cctv7hd.m3u8",
   "http://107.150.60.122/live/cqwshd.m3u8",
   "http://107.150.60.122/live/dfwshd.m3u8",
   "http://107.150.60.122/live/dnwshd.m3u8",
@@ -21,7 +21,7 @@
   "http://107.150.60.122/live/snwshd.m3u8",
   "http://107.150.60.122/live/sxwshd.m3u8",
   "http://112.25.48.68/live/program/live/btws/1300000/mnf.m3u8",
-  "http://112.25.48.68/live/program/live/jswshd/4000000/mnf.m3u8",
+  "http://112.25.48.68/live/program/live/jxwshd/4000000/mnf.m3u8",
   "http://112.25.48.68/live/program/live/qhws/1300000/mnf.m3u8",
   "http://112.25.48.68/live/program/live/xmws/1300000/mnf.m3u8",
   "http://117.169.120.140:8080/live/ningxiastv/.m3u8",
@@ -47,19 +47,17 @@
   "http://183.207.248.71/cntv/live1/xinjiangstv/xinjiangstv",
   "http://183.207.248.71/gitv/live1/G_GUIZHOU/G_GUIZHOU",
   "http://183.207.248.71/gitv/live1/G_XINJIANG/G_XINJIANG",
-  "http://183.207.248.71/gitv/live1/G_ZHEJIANG/G_ZHEJIANG",
   "http://183.207.248.71/gitv/live1/SCWS/SCWS",
-  "http://183.207.249.12/PLTV/4/224/3221225802/index.m3u8",
-  "http://183.207.249.12/PLTV/4/224/3221225808/index.m3u8",
+  "http://183.207.249.16/PLTV/3/224/3221225523/index.m3u8",
   "http://192.151.150.154/live/cctv2hd.m3u8",
   "http://192.151.150.154/live/cctv8k.m3u8",
   "http://192.151.150.154/live/cctv9hd.m3u8",
   "http://198.204.228.26/live/ahwshd.m3u8",
   "http://198.204.228.26/live/cctv11hd.m3u8",
-  "http://198.204.228.26/live/cctv14hd.m3u8",
   "http://198.204.228.26/live/cctv15hd.m3u8",
   "http://198.204.228.26/live/cctv6hd.m3u8",
   "http://198.204.228.26/live/sdwshd.m3u8",
+  "http://198.204.240.250:82/live/cctv1.m3u8",
   "http://198.204.240.250:82/live/cctv4k.m3u8",
   "http://198.204.240.250:82/live/cctv6.m3u8",
   "http://204.12.221.218:8181/3m1080p/ahws.m3u8",
@@ -76,6 +74,9 @@
   "http://223.110.245.161/ott.js.chinamobile.com/PLTV/3/224/3221227002/index.m3u8",
   "http://39.134.115.163:8080/PLTV/88888910/224/3221225664/index.m3u8",
   "http://39.134.115.163:8080/PLTV/88888910/224/3221225697/index.m3u8",
+  "http://39.134.115.163:8080/PLTV/88888910/224/3221225698/index.m3u8",
+  "http://39.134.115.163:8080/PLTV/88888910/224/3221225702/index.m3u8",
+  "http://39.134.115.163:8080/PLTV/88888910/224/3221225703/index.m3u8",
   "http://39.134.115.163:8080/PLTV/88888910/224/3221225705/index.m3u8",
   "http://39.134.115.163:8080/PLTV/88888910/224/3221225723/index.m3u8",
   "http://39.134.115.163:8080/PLTV/88888910/224/3221225725/index.m3u8",
@@ -87,11 +88,14 @@
   "http://39.134.115.163:8080/PLTV/88888910/224/3221225735/index.m3u8",
   "http://39.134.115.163:8080/PLTV/88888910/224/3221225738/index.m3u8",
   "http://39.134.115.163:8080/PLTV/88888910/224/3221225739/index.m3u8",
+  "http://39.134.115.163:8080/PLTV/88888910/224/3221225746/index.m3u8",
   "http://39.134.24.166/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226200/index.m3u8",
   "http://39.134.24.166/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226205/index.m3u8",
+  "http://39.134.39.37/PLTV/88888888/224/3221226209/index.m3u8",
   "http://39.134.39.39/PLTV/88888888/224/3221226199/index.m3u8",
   "http://39.135.138.59:18890/PLTV/88888910/224/3221225696/index.m3u8",
   "http://60.222.246.220:19433/hls1.m3u8",
+  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv14hd",
   "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv15hd",
   "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv17hd",
   "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv9hd",
@@ -107,7 +111,6 @@
   "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hnwshd",
   "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jlwshd",
   "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jswshd",
-  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jxwshd",
   "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nmgws",
   "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=qhws",
   "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=scwshd",
@@ -120,15 +123,16 @@
   "http://69.30.245.50/live/cctv3.m3u8",
   "http://69.30.245.50/live/cctv6.m3u8",
   "http://69.30.245.50/live/cctv7.m3u8",
+  "http://69.30.245.50/live/cctv8.m3u8",
   "http://74.91.26.218:82/live/cctv11hd.m3u8",
   "http://74.91.26.218:82/live/cctv12hd.m3u8",
   "http://74.91.26.218:82/live/cctv13hd.m3u8",
   "http://74.91.26.218:82/live/cctv14hd.m3u8",
   "http://74.91.26.218:82/live/cctv16hd.m3u8",
   "http://74.91.26.218:82/live/cctv17hd.m3u8",
+  "http://74.91.26.218:82/live/cctv2hd.m3u8",
   "http://74.91.26.218:82/live/cctv3hd.m3u8",
   "http://74.91.26.218:82/live/cctv7hd.m3u8",
-  "http://74.91.26.218:82/live/cctv8hd.m3u8",
   "http://74.91.26.218:82/live/hnwshd.m3u8",
   "http://8.138.7.223/tv/hxws.m3u8",
   "http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8",
@@ -183,14 +187,11 @@
   "http://ott.mobaibox.com/PLTV/3/224/3221226996/index.m3u8",
   "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225603/index.m3u8",
   "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225633/index.m3u8",
-  "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225638/index.m3u8",
-  "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225733/index.m3u8",
   "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225765/index.m3u8",
   "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226019/index.m3u8",
   "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226100/index.m3u8",
   "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226248/index.m3u8",
   "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226327/index.m3u8",
-  "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226344/index.m3u8",
   "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226397/index.m3u8",
   "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226406/index.m3u8",
   "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226409/index.m3u8",
@@ -199,7 +200,6 @@
   "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226477/index.m3u8",
   "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226480/index.m3u8",
   "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226549/index.m3u8",
-  "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226559/index.m3u8",
   "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226568/index.m3u8",
   "http://play.kankanlive.com/live/1720408089419110.m3u8",
   "http://play.kankanlive.com/live/1720583434627241.m3u8",
@@ -284,7 +284,7 @@
   "https://xykt-fix.github.io/Y77.m3u8"
  ],
  "cache": {},
- "checked": "2026-12-23T01:42:05+00:00",
+ "checked": "2026-12-23T01:50:21+00:00",
  "digests": {
   "全国频道": "d30eadcb39b5b3776393c8cb10ae78241fadb459d9b1f07efcd4c9882227b622",
   "公共目录": "710f0d51f53c4f40fb1bdea8f7e533c16142656147d94f2706eaf6e2ae442d85",
@@ -485,7 +485,7 @@
     "url": "http://120.76.248.139/live/bfgd/4200000113.m3u8"
    },
    {
-    "at": "2026-12-22T08:45:41+00:00",
+    "at": "2026-12-23T01:50:21+00:00",
     "codec": "h264,1920,1080",
     "kind": "local",
     "name": "BRTV纪实科教",
@@ -495,7 +495,7 @@
     "url": "http://120.76.248.139/live/bfgd/4200000113.m3u8"
    },
    {
-    "at": "2026-12-22T08:45:41+00:00",
+    "at": "2026-12-23T01:50:21+00:00",
     "codec": "",
     "kind": "local",
     "name": "九台综合",
@@ -635,7 +635,7 @@
     "url": "http://www.guzhenm.com:7001/hls/hd-live.m3u8"
    },
    {
-    "at": "2026-12-22T08:45:41+00:00",
+    "at": "2026-12-23T01:50:21+00:00",
     "codec": "h264,1920,1080",
     "kind": "local",
     "name": "广德生活",
@@ -645,7 +645,7 @@
     "url": "https://live.gdtv.ah.cn/live/newsTV.m3u8"
    },
    {
-    "at": "2026-12-22T09:12:00+00:00",
+    "at": "2026-12-23T01:50:21+00:00",
     "codec": "h264,1920,1080",
     "kind": "local",
     "name": "广西国际",
@@ -735,13 +735,13 @@
     "url": "http://nklive.nbs.cn/hls/75b3c462-b831-4de7-a34b-5d3221db2069/index.m3u8"
    },
    {
-    "at": "2026-12-22T08:45:41+00:00",
+    "at": "2026-12-23T01:50:21+00:00",
     "codec": "",
     "kind": "local",
     "name": "南京新闻综合",
     "origin": "全国频道",
     "region": "江苏",
-    "result": "未确认",
+    "result": "hls",
     "url": "http://nklive.nbs.cn/hls/d511bc9d-a694-4453-b3a2-4fc842cc97a1/index.m3u8"
    },
    {
@@ -755,7 +755,7 @@
     "url": "https://live.wjyanghu.com/live/CH1.m3u8"
    },
    {
-    "at": "2026-12-22T09:12:00+00:00",
+    "at": "2026-12-23T01:50:21+00:00",
     "codec": "",
     "kind": "local",
     "name": "武进生活",
@@ -772,7 +772,7 @@
     "url": "https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8"
    },
    {
-    "at": "2026-12-22T08:45:41+00:00",
+    "at": "2026-12-23T01:50:21+00:00",
     "codec": "h264,1280,720",
     "kind": "local",
     "name": "苏州文化生活",
@@ -792,7 +792,7 @@
     "url": "https://live-auth.51kandianshi.com/szgd/csztv1.m3u8"
    },
    {
-    "at": "2026-12-22T08:45:41+00:00",
+    "at": "2026-12-23T01:50:21+00:00",
     "codec": "h264,1280,720",
     "kind": "local",
     "name": "苏州生活资讯",
@@ -802,7 +802,7 @@
     "url": "https://live-auth.51kandianshi.com/szgd/csztv5.m3u8"
    },
    {
-    "at": "2026-12-22T08:45:41+00:00",
+    "at": "2026-12-23T01:50:21+00:00",
     "codec": "h264,1920,1080",
     "kind": "local",
     "name": "苏州社会经济",
@@ -812,7 +812,7 @@
     "url": "https://live-auth.51kandianshi.com/szgd/csztv2.m3u8"
    },
    {
-    "at": "2026-12-22T08:45:41+00:00",
+    "at": "2026-12-23T01:50:21+00:00",
     "codec": "h264,1920,1080",
     "kind": "local",
     "name": "镇江二套社会民生",
@@ -822,13 +822,13 @@
     "url": "http://zjtv-wshls.homecdn.com/live/2aa16.m3u8"
    },
    {
-    "at": "2026-12-22T08:45:41+00:00",
+    "at": "2026-12-23T01:50:21+00:00",
     "codec": "",
     "kind": "local",
     "name": "镇江新闻综合",
     "origin": "全国频道",
     "region": "江苏",
-    "result": "未确认",
+    "result": "hls",
     "url": "http://cm-wshls.homecdn.com/live/2aa50.m3u8"
    },
    {
@@ -862,7 +862,7 @@
     "url": "https://jwcdnqx.hebyun.com.cn/live/xlzh/1500k/tzwj_video.m3u8"
    },
    {
-    "at": "2026-12-22T08:45:41+00:00",
+    "at": "2026-12-23T01:50:21+00:00",
     "codec": "",
     "kind": "local",
     "name": "平泉综合",
@@ -1022,13 +1022,13 @@
     "url": "http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8"
    },
    {
-    "at": "2026-12-22T08:45:41+00:00",
+    "at": "2026-12-23T01:50:21+00:00",
     "codec": "",
     "kind": "local",
     "name": "文成新闻综合",
     "origin": "全国频道",
     "region": "浙江",
-    "result": "未确认",
+    "result": "hls",
     "url": "http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8"
    },
    {
@@ -1173,13 +1173,13 @@
     "url": "http://ali-m-l.cztv.com/channels/lantian/channel02/1080p.m3u8"
    },
    {
-    "at": "2026-12-22T08:45:41+00:00",
+    "at": "2026-12-23T01:50:21+00:00",
     "codec": "",
     "kind": "local",
     "name": "海宁新闻综合",
     "origin": "全国频道",
     "region": "浙江",
-    "result": "未确认",
+    "result": "hls",
     "url": "https://p2hs.vzan.com/slowlive/317913155078575177/live.m3u8"
    },
    {
@@ -1303,7 +1303,7 @@
     "url": "https://play.kankanlive.com/live/1656487214793905.m3u8"
    },
    {
-    "at": "2026-12-22T09:12:00+00:00",
+    "at": "2026-12-23T01:50:21+00:00",
     "codec": "h264,1920,1080",
     "kind": "local",
     "name": "张掖新闻综合",
@@ -1383,7 +1383,7 @@
     "url": "http://120.76.248.139/live/bfgd/4200000070.m3u8"
    },
    {
-    "at": "2026-12-22T08:45:41+00:00",
+    "at": "2026-12-23T01:50:21+00:00",
     "codec": "",
     "kind": "local",
     "name": "辽宁生活",
@@ -1455,10 +1455,13 @@
     "url": "http://69.30.245.50/live/cctv1.m3u8"
    },
    {
+    "at": "2026-12-22T09:29:58+00:00",
+    "codec": "",
     "kind": "cctv",
     "name": "CCTV-1",
     "origin": "公共目录",
     "region": "全国",
+    "result": "非 HLS 清单",
     "url": "http://198.204.240.250:82/live/cctv1.m3u8"
    },
    {
@@ -1482,20 +1485,23 @@
     "url": "https://liveplay-srs.voc.com.cn/hls/tv/134_180adf.m3u8"
    },
    {
+    "at": "2026-12-22T09:29:58+00:00",
+    "codec": "",
     "kind": "cctv",
     "name": "CCTV-2",
     "origin": "公共目录",
     "region": "全国",
+    "result": "内容或地址异常",
     "url": "http://74.91.26.218:82/live/cctv2hd.m3u8"
    },
    {
-    "at": "2026-12-22T08:45:41+00:00",
+    "at": "2026-12-23T01:50:21+00:00",
     "codec": "",
     "kind": "cctv",
     "name": "CCTV-3",
     "origin": "公共目录",
     "region": "全国",
-    "result": "未确认",
+    "result": "内容或地址异常",
     "url": "http://74.91.26.218:82/live/cctv3hd.m3u8"
    },
    {
@@ -1506,7 +1512,7 @@
     "url": "http://74.91.26.218:82/live/cctv4hd.m3u8"
    },
    {
-    "at": "2026-12-22T08:45:41+00:00",
+    "at": "2026-12-23T01:50:21+00:00",
     "codec": "",
     "kind": "cctv",
     "name": "CCTV-4",
@@ -1583,13 +1589,13 @@
     "url": "http://74.91.26.218:82/live/cctv8hd.m3u8"
    },
    {
-    "at": "2026-12-22T08:45:41+00:00",
+    "at": "2026-12-23T01:50:21+00:00",
     "codec": "",
     "kind": "cctv",
     "name": "CCTV-8K",
     "origin": "公共目录",
     "region": "全国",
-    "result": "未确认",
+    "result": "hls",
     "url": "http://192.151.150.154/live/cctv8k.m3u8"
    },
    {
@@ -1613,7 +1619,7 @@
     "url": "http://74.91.26.218:82/live/cctv10hd.m3u8"
    },
    {
-    "at": "2026-12-22T09:12:00+00:00",
+    "at": "2026-12-23T01:50:21+00:00",
     "codec": "",
     "kind": "cctv",
     "name": "CCTV-10",
@@ -1643,13 +1649,13 @@
     "url": "http://74.91.26.218:82/live/cctv12hd.m3u8"
    },
    {
-    "at": "2026-12-22T08:45:41+00:00",
+    "at": "2026-12-23T01:50:21+00:00",
     "codec": "",
     "kind": "cctv",
     "name": "CCTV-13",
     "origin": "公共目录",
     "region": "全国",
-    "result": "未确认",
+    "result": "内容或地址异常",
     "url": "http://go.bkpcp.top/mg/cctv13"
    },
    {
@@ -1683,13 +1689,13 @@
     "url": "http://74.91.26.218:82/live/cctv15hd.m3u8"
    },
    {
-    "at": "2026-12-22T08:45:41+00:00",
+    "at": "2026-12-23T01:50:21+00:00",
     "codec": "",
     "kind": "cctv",
     "name": "CCTV-16",
     "origin": "公共目录",
     "region": "全国",
-    "result": "未确认",
+    "result": "非 HLS 清单",
     "url": "http://74.91.26.218:82/live/cctv16hd.m3u8"
    },
    {
@@ -1869,7 +1875,7 @@
     "url": "http://112.25.48.68/live/program/live/xmws/1300000/mnf.m3u8"
    },
    {
-    "at": "2026-12-22T08:45:41+00:00",
+    "at": "2026-12-23T01:50:21+00:00",
     "codec": "h264,720,576",
     "kind": "local",
     "name": "吉林市新闻综合",
@@ -1889,13 +1895,13 @@
     "url": "http://scgctvshow.sctv.com/hdlive/sctv4/index.m3u8"
    },
    {
-    "at": "2026-12-22T08:45:41+00:00",
+    "at": "2026-12-23T01:50:21+00:00",
     "codec": "",
     "kind": "local",
     "name": "四川·达州公共台",
     "origin": "公共目录",
     "region": "四川",
-    "result": "未确认",
+    "result": "gaierror",
     "url": "http://m3u8.channellive.dzxw.net/cms/videos/nmip-media/channellive/channel36/playlist.m3u8"
    },
    {
@@ -1953,23 +1959,23 @@
     "url": "http://125.210.152.18:9090/live/SCWSHD_H265.m3u8"
    },
    {
-    "at": "2026-12-22T08:45:41+00:00",
+    "at": "2026-12-23T01:15:43+00:00",
     "codec": "",
     "kind": "satellite",
     "name": "天津卫视",
     "origin": "公共目录",
     "region": "天津",
-    "result": "未确认",
+    "result": "TimeoutError",
     "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225698/index.m3u8"
    },
    {
-    "at": "2026-12-22T08:45:41+00:00",
+    "at": "2026-12-23T01:50:21+00:00",
     "codec": "",
     "kind": "satellite",
     "name": "天津卫视",
     "origin": "公共目录",
     "region": "天津",
-    "result": "未确认",
+    "result": "TimeoutError",
     "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225739/index.m3u8"
    },
    {
@@ -2103,7 +2109,7 @@
     "url": "http://117.70.93.210:1935/live/xinwen/playlist.m3u8"
    },
    {
-    "at": "2026-12-22T09:12:00+00:00",
+    "at": "2026-12-23T01:50:21+00:00",
     "codec": "",
     "kind": "local",
     "name": "安徽·铜陵公共",
@@ -2133,13 +2139,13 @@
     "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225697/index.m3u8"
    },
    {
-    "at": "2026-12-22T08:45:41+00:00",
+    "at": "2026-12-23T01:50:21+00:00",
     "codec": "",
     "kind": "satellite",
     "name": "山东卫视",
     "origin": "公共目录",
     "region": "山东",
-    "result": "未确认",
+    "result": "TimeoutError",
     "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225738/index.m3u8"
    },
    {
@@ -2349,20 +2355,23 @@
     "url": "https://live.lyg1.com/zhpd/sd/live.m3u8"
    },
    {
-    "at": "2026-12-22T08:45:41+00:00",
+    "at": "2026-12-23T01:50:21+00:00",
     "codec": "",
     "kind": "satellite",
     "name": "江苏卫视",
     "origin": "公共目录",
     "region": "江苏",
-    "result": "未确认",
+    "result": "TimeoutError",
     "url": "http://39.134.24.166/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226200/index.m3u8"
    },
    {
+    "at": "2026-12-22T09:12:00+00:00",
+    "codec": "",
     "kind": "satellite",
     "name": "江苏卫视",
     "origin": "公共目录",
     "region": "江苏",
+    "result": "TimeoutError",
     "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225702/index.m3u8"
    },
    {
@@ -2445,20 +2454,23 @@
     "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225705/index.m3u8"
    },
    {
-    "kind": "satellite",
-    "name": "江西卫视",
-    "origin": "公共目录",
-    "region": "江西",
-    "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225746/index.m3u8"
-   },
-   {
-    "at": "2026-12-22T08:45:41+00:00",
+    "at": "2026-12-22T10:59:23+00:00",
     "codec": "",
     "kind": "satellite",
     "name": "江西卫视",
     "origin": "公共目录",
     "region": "江西",
-    "result": "未确认",
+    "result": "TimeoutError",
+    "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225746/index.m3u8"
+   },
+   {
+    "at": "2026-12-23T01:42:05+00:00",
+    "codec": "",
+    "kind": "satellite",
+    "name": "江西卫视",
+    "origin": "公共目录",
+    "region": "江西",
+    "result": "TimeoutError",
     "url": "http://112.25.48.68/live/program/live/jxwshd/4000000/mnf.m3u8"
    },
    {
@@ -2534,13 +2546,13 @@
     "url": "http://live.shaoxing.com.cn/video/s10001-sxtv1/index.m3u8"
    },
    {
-    "at": "2026-12-22T08:45:41+00:00",
+    "at": "2026-12-23T01:50:21+00:00",
     "codec": "",
     "kind": "local",
     "name": "浙江公共",
     "origin": "公共目录",
     "region": "浙江",
-    "result": "未确认",
+    "result": "gaierror",
     "url": "https://ct-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8"
    },
    {
@@ -2554,10 +2566,13 @@
     "url": "https://qiniup-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8"
    },
    {
+    "at": "2026-12-22T09:12:00+00:00",
+    "codec": "",
     "kind": "satellite",
     "name": "浙江卫视",
     "origin": "公共目录",
     "region": "浙江",
+    "result": "TimeoutError",
     "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225703/index.m3u8"
    },
    {
@@ -2822,10 +2837,13 @@
     "url": "http://117.169.120.140:8080/live/xizangstv/.m3u8"
    },
    {
+    "at": "2026-12-22T10:59:23+00:00",
+    "codec": "",
     "kind": "satellite",
     "name": "西藏卫视",
     "origin": "公共目录",
     "region": "西藏",
+    "result": "TimeoutError",
     "url": "http://183.207.249.16/PLTV/3/224/3221225523/index.m3u8"
    },
    {
@@ -2869,30 +2887,33 @@
     "url": "http://125.210.152.18:9090/live/GZWSHD_H265.m3u8"
    },
    {
+    "at": "2026-12-22T10:59:23+00:00",
+    "codec": "",
     "kind": "satellite",
     "name": "辽宁卫视",
     "origin": "公共目录",
     "region": "辽宁",
+    "result": "TimeoutError",
     "url": "http://39.134.39.37/PLTV/88888888/224/3221226209/index.m3u8"
    },
    {
-    "at": "2026-12-22T08:45:41+00:00",
+    "at": "2026-12-23T01:50:21+00:00",
     "codec": "",
     "kind": "satellite",
     "name": "辽宁卫视",
     "origin": "公共目录",
     "region": "辽宁",
-    "result": "未确认",
+    "result": "TimeoutError",
     "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225735/index.m3u8"
    },
    {
-    "at": "2026-12-22T08:45:41+00:00",
+    "at": "2026-12-23T01:50:21+00:00",
     "codec": "",
     "kind": "satellite",
     "name": "辽宁卫视",
     "origin": "公共目录",
     "region": "辽宁",
-    "result": "未确认",
+    "result": "端口不在检测范围",
     "url": "http://39.135.138.59:18890/PLTV/88888910/224/3221225696/index.m3u8"
    },
    {
@@ -2947,7 +2968,7 @@
     "url": "http://183.207.249.71/PLTV/3/224/3221225566/index.m3u8"
    },
    {
-    "at": "2026-12-22T09:12:00+00:00",
+    "at": "2026-12-23T01:50:21+00:00",
     "codec": "",
     "kind": "satellite",
     "name": "陕西卫视",
@@ -3067,7 +3088,7 @@
     "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv3hd"
    },
    {
-    "at": "2026-12-22T08:45:41+00:00",
+    "at": "2026-12-23T01:50:21+00:00",
     "codec": "",
     "kind": "cctv",
     "name": "CCTV-3",
@@ -3169,10 +3190,13 @@
     "url": "http://69.30.245.50/live/cctv7.m3u8"
    },
    {
+    "at": "2026-12-23T00:55:41+00:00",
+    "codec": "",
     "kind": "cctv",
     "name": "CCTV-7",
     "origin": "华语精选",
     "region": "全国",
+    "result": "端口不在检测范围",
     "url": "http://107.150.60.122/live/cctv7hd.m3u8"
    },
    {
@@ -3203,10 +3227,13 @@
     "url": "http://173.208.212.130:8181/720p/cctv8.m3u8"
    },
    {
+    "at": "2026-12-23T01:50:21+00:00",
+    "codec": "",
     "kind": "cctv",
     "name": "CCTV-8",
     "origin": "华语精选",
     "region": "全国",
+    "result": "hls",
     "url": "http://69.30.245.50/live/cctv8.m3u8"
    },
    {
@@ -3244,13 +3271,13 @@
     "url": "http://192.151.150.154/live/cctv9hd.m3u8"
    },
    {
-    "at": "2026-12-22T08:45:41+00:00",
+    "at": "2026-12-23T01:50:21+00:00",
     "codec": "",
     "kind": "cctv",
     "name": "CCTV-9",
     "origin": "华语精选",
     "region": "全国",
-    "result": "未确认",
+    "result": "hls",
     "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv9hd"
    },
    {
@@ -3264,7 +3291,7 @@
     "url": "http://74.91.26.218:82/live/cctv9hd.m3u8"
    },
    {
-    "at": "2026-12-22T08:45:41+00:00",
+    "at": "2026-12-23T01:50:21+00:00",
     "codec": "",
     "kind": "cctv",
     "name": "CCTV-10",
@@ -3376,10 +3403,13 @@
     "url": "http://204.12.221.218:8181/3m1080p/cctv14.m3u8"
    },
    {
+    "at": "2026-12-23T01:50:21+00:00",
+    "codec": "",
     "kind": "cctv",
     "name": "CCTV-14",
     "origin": "华语精选",
     "region": "全国",
+    "result": "hls",
     "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv14hd"
    },
    {
@@ -3543,13 +3573,13 @@
     "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dfwshd"
    },
    {
-    "at": "2026-12-22T08:45:41+00:00",
+    "at": "2026-12-23T01:50:21+00:00",
     "codec": "",
     "kind": "satellite",
     "name": "云南卫视",
     "origin": "华语精选",
     "region": "云南",
-    "result": "未确认",
+    "result": "hls",
     "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ynwshd"
    },
    {
@@ -3570,13 +3600,13 @@
     "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nmgws"
    },
    {
-    "at": "2026-12-22T08:45:41+00:00",
+    "at": "2026-12-23T01:50:21+00:00",
     "codec": "",
     "kind": "satellite",
     "name": "内蒙古卫视",
     "origin": "华语精选",
     "region": "内蒙古",
-    "result": "未确认",
+    "result": "hls",
     "url": "http://play1-qk.nmtv.cn/live/1769652018126032.m3u8"
    },
    {
@@ -3786,13 +3816,13 @@
     "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jxwshd"
    },
    {
-    "at": "2026-12-22T08:45:41+00:00",
+    "at": "2026-12-23T01:50:21+00:00",
     "codec": "",
     "kind": "satellite",
     "name": "河南卫视",
     "origin": "华语精选",
     "region": "河南",
-    "result": "未确认",
+    "result": "端口不在检测范围",
     "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hawshd"
    },
    {
@@ -3955,13 +3985,13 @@
     "url": "http://107.150.60.122/live/snwshd.m3u8"
    },
    {
-    "at": "2026-12-22T08:45:41+00:00",
+    "at": "2026-12-23T01:50:21+00:00",
     "codec": "",
     "kind": "satellite",
     "name": "陕西卫视",
     "origin": "华语精选",
     "region": "陕西",
-    "result": "未确认",
+    "result": "hls",
     "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=snwshd"
    },
    {
@@ -3982,13 +4012,13 @@
     "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=qhws"
    },
    {
-    "at": "2026-12-22T08:45:41+00:00",
+    "at": "2026-12-23T01:50:21+00:00",
     "codec": "",
     "kind": "satellite",
     "name": "黑龙江卫视",
     "origin": "华语精选",
     "region": "黑龙江",
-    "result": "未确认",
+    "result": "端口不在检测范围",
     "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hljwshd"
    }
   ],
@@ -4174,13 +4204,13 @@
     "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226450/index.m3u8"
    },
    {
-    "at": "2026-12-22T08:45:41+00:00",
+    "at": "2026-12-23T01:50:21+00:00",
     "codec": "",
     "kind": "satellite",
     "name": "重庆卫视",
     "origin": "运营商备选",
     "region": "重庆",
-    "result": "未确认",
+    "result": "TimeoutError",
     "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226409/index.m3u8"
    },
    {
@@ -4458,37 +4488,39 @@
  },
  "health": {
   "00154188a07844e777c4d9454a56fff7593b334558d07a4a444a3fe6008de940": {
-   "at": "2026-12-22T09:12:00+00:00",
-   "fail": 1,
-   "ms": null,
-   "ok": 0,
-   "result": "端口不在检测范围"
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 0,
+   "ms": 351,
+   "ok": 1,
+   "result": "hls"
   },
   "00da7159ecd93ea1fee4941968072a2033f6fd037ade8ea296bdde431276813c": {
-   "at": "2026-12-22T09:12:00+00:00",
+   "at": "2026-12-23T01:50:21+00:00",
    "fail": 0,
-   "ms": 1835,
-   "ok": 1,
+   "isolated": false,
+   "ms": 1453,
+   "ok": 2,
    "result": "hls"
   },
   "00dccc5da0f6ec54261afc8d16b8c502ad4c2737ff14749f5267c73e0a05497f": {
-   "at": "2026-12-22T09:12:00+00:00",
+   "at": "2026-12-23T01:50:21+00:00",
    "codec": "h264,1920,1080",
    "fail": 0,
-   "ms": 1157,
-   "ok": 1,
+   "isolated": false,
+   "ms": 634,
+   "ok": 2,
    "result": "hls"
   },
   "02d12d278408966419fbaa040b480ea951e84c995aaec5ab17aa0627150361b6": {
-   "at": "2026-12-22T09:12:00+00:00",
-   "fail": 1,
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 2,
    "ms": null,
    "ok": 0,
    "result": "内容或地址异常"
   },
   "03998edf801a34d9db30978b3aa42f057ed5ecdc7a80a3743bd25b36666e1c41": {
-   "at": "2026-12-22T09:12:00+00:00",
-   "fail": 1,
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 2,
    "ms": null,
    "ok": 0,
    "result": "内容或地址异常"
@@ -4502,47 +4534,49 @@
    "result": "hls"
   },
   "04136e17e250ce3f9d9a8c5a4e0ef47b1c814ad03bf10fed591aa0a3d86844e8": {
-   "at": "2026-12-22T09:12:00+00:00",
-   "fail": 1,
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 2,
    "ms": null,
    "ok": 0,
    "result": "TimeoutError"
   },
   "04421ab13d65acf5f800af9289f2f2e7b0d2a194f906d11c3a3f6a8c963e97c0": {
-   "at": "2026-12-22T09:12:00+00:00",
+   "at": "2026-12-23T01:50:21+00:00",
    "codec": "h264,1920,1080",
    "fail": 0,
-   "ms": 1490,
-   "ok": 1,
+   "isolated": false,
+   "ms": 1527,
+   "ok": 2,
    "result": "hls"
   },
   "0495fdbfeb15ea4aeb7e3a0722028ddd9c20968e381dc843cb9ec251e72ac461": {
-   "at": "2026-12-22T09:12:00+00:00",
+   "at": "2026-12-23T01:50:21+00:00",
    "fail": 0,
-   "ms": 1383,
-   "ok": 1,
+   "isolated": false,
+   "ms": 914,
+   "ok": 2,
    "result": "hls"
   },
   "05045d0ca0421b6f4f7a00dba25975625a8505473a3085d8329dcbcbcf3a96fc": {
-   "at": "2026-12-22T09:12:00+00:00",
-   "fail": 1,
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 2,
    "ms": null,
    "ok": 0,
    "result": "TimeoutError"
   },
   "0536dadd6d1885fe0365929da6e39d47ce09e840db6ef1beeef3d5f5f9b917bb": {
-   "at": "2026-12-23T01:42:05+00:00",
-   "fail": 1,
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 2,
    "ms": null,
    "ok": 0,
    "result": "gaierror"
   },
   "07967d4d5c6ea62b03c2abc9592e39181ca99f14595858e08a13a4fd8d61f9a6": {
-   "at": "2026-12-22T09:12:00+00:00",
-   "fail": 1,
-   "ms": null,
-   "ok": 0,
-   "result": "端口不在检测范围"
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 0,
+   "ms": 350,
+   "ok": 1,
+   "result": "hls"
   },
   "0796a646dc1a04631f82a83655abe174d15c456883ce8328129d231ea3363a29": {
    "at": "2026-12-22T09:12:00+00:00",
@@ -4552,11 +4586,11 @@
    "result": "hls"
   },
   "08a4f2e6e7beb3963e0d42968eb4eb524ebb736db7962f8068c520a286f0aed8": {
-   "at": "2026-12-23T01:42:05+00:00",
+   "at": "2026-12-23T01:50:21+00:00",
    "fail": 0,
    "isolated": false,
-   "ms": 108,
-   "ok": 6,
+   "ms": 106,
+   "ok": 7,
    "result": "config"
   },
   "08ffab0d4268240208961ab417b1cf70b1cdc5d69763c5bc4c2ae91a9fd9c2e6": {
@@ -4637,8 +4671,8 @@
    "result": "hls"
   },
   "0e02e701fd835cf374cfe6c5d00f036ce738675314bc309278aae8ecd309c2c6": {
-   "at": "2026-12-23T01:42:05+00:00",
-   "fail": 1,
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 2,
    "ms": null,
    "ok": 0,
    "result": "外部依赖或敏感字段，需复核"
@@ -4948,8 +4982,8 @@
    "result": "TimeoutError"
   },
   "26bbcf12790ade79167984095296c535838d0d478ee5ab3881392d381819719a": {
-   "at": "2026-12-23T01:42:05+00:00",
-   "fail": 1,
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 2,
    "ms": null,
    "ok": 0,
    "result": "gaierror"
@@ -5046,11 +5080,11 @@
    "result": "hls"
   },
   "2d1e3fd9e412f3add01102d05adcc50bc4d76d5eb3fd2aa78663acb921d826b4": {
-   "at": "2026-12-23T01:42:05+00:00",
+   "at": "2026-12-23T01:50:21+00:00",
    "fail": 0,
    "isolated": false,
-   "ms": 109,
-   "ok": 6,
+   "ms": 114,
+   "ok": 7,
    "result": "config"
   },
   "2d4e15e51997f88d51bd77f4208d5922bf41411e3638d53be01901dd1c545326": {
@@ -5061,8 +5095,8 @@
    "result": "TimeoutError"
   },
   "2dd3aa0b6cd5576d0991a82704dfc5417b522392f8461f62dfe615a330e629e2": {
-   "at": "2026-12-23T01:42:05+00:00",
-   "fail": 1,
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 2,
    "ms": null,
    "ok": 0,
    "result": "HTTP 404"
@@ -5231,8 +5265,8 @@
    "result": "TimeoutError"
   },
   "381c0e76a4af96a09c899e219e58a544fe41aff99e8a1d3ebd3e25d3d444ab64": {
-   "at": "2026-12-23T01:42:05+00:00",
-   "fail": 1,
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 2,
    "ms": null,
    "ok": 0,
    "result": "内容或地址异常"
@@ -5282,8 +5316,8 @@
    "result": "hls"
   },
   "3b9190a80c14a2a9f357eea91dedaa71f08d4cae99aef1d248ce955046016eab": {
-   "at": "2026-12-23T01:42:05+00:00",
-   "fail": 1,
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 2,
    "ms": null,
    "ok": 0,
    "result": "ConnectionRefusedError"
@@ -5755,8 +5789,8 @@
    "result": "TimeoutError"
   },
   "62fc5fe37e722722dd1f56259c8c001bb10f1068270b2960145758c825379994": {
-   "at": "2026-12-23T01:42:05+00:00",
-   "fail": 1,
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 2,
    "ms": null,
    "ok": 0,
    "result": "gaierror"
@@ -5797,8 +5831,8 @@
    "result": "TimeoutError"
   },
   "66962c74ee814b9f97c0ffd841f951bee207bedba838715a1545a07505900296": {
-   "at": "2026-12-23T01:42:05+00:00",
-   "fail": 1,
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 2,
    "ms": null,
    "ok": 0,
    "result": "外部依赖或敏感字段，需复核"
@@ -5874,8 +5908,8 @@
    "result": "端口不在检测范围"
   },
   "6b1debbb94789e05892702efa851975d9b148ee62c67c102e0c8d21cf3177101": {
-   "at": "2026-12-23T01:42:05+00:00",
-   "fail": 1,
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 2,
    "ms": null,
    "ok": 0,
    "result": "ConnectionResetError"
@@ -6048,8 +6082,8 @@
    "result": "hls"
   },
   "7632f3b6bb65b35931a01b30def2e43416d9116bc193a58f52c5db521c5b6f85": {
-   "at": "2026-12-23T01:42:05+00:00",
-   "fail": 1,
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 2,
    "ms": null,
    "ok": 0,
    "result": "HTTP 403"
@@ -6147,15 +6181,15 @@
    "result": "hls"
   },
   "7dc850eaaa114f842b6431afa5f4b6a4fe3a9fe1c76c76204a6c1cd03fb142a0": {
-   "at": "2026-12-23T01:42:05+00:00",
-   "fail": 1,
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 2,
    "ms": null,
    "ok": 0,
    "result": "内容或地址异常"
   },
   "7e9b1b2c55312e0f24332cf0e4cbf3832705bae225bf24af33ec96e3200a4142": {
-   "at": "2026-12-23T01:42:05+00:00",
-   "fail": 1,
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 2,
    "ms": null,
    "ok": 0,
    "result": "HTTP 401"
@@ -6218,8 +6252,8 @@
    "result": "hls"
   },
   "80999a3dbfc740d18b3306b33c48427f5f4c5b22b7f5dd71dc158420cfd58f8f": {
-   "at": "2026-12-23T01:42:05+00:00",
-   "fail": 4,
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 5,
    "ms": null,
    "ok": 0,
    "result": "内容或地址异常"
@@ -6295,8 +6329,8 @@
    "result": "端口不在检测范围"
   },
   "87015924348e6128f67959356c9730d563b4cc3da3cc06fd47e5a4b63aab6ccb": {
-   "at": "2026-12-23T01:42:05+00:00",
-   "fail": 1,
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 2,
    "ms": null,
    "ok": 0,
    "result": "外部依赖或敏感字段，需复核"
@@ -6352,8 +6386,8 @@
    "result": "内容或地址异常"
   },
   "8e0ccd6f31bcc376070a32a6b434de35e84cdff61007086a7cdaeadbe4cb8d17": {
-   "at": "2026-12-23T01:42:05+00:00",
-   "fail": 1,
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 2,
    "ms": null,
    "ok": 0,
    "result": "ConnectionRefusedError"
@@ -6444,8 +6478,8 @@
    "result": "TimeoutError"
   },
   "94359b2036aeed69dbfad1a51b9d7ee8a2f4f87d902e25e6716127de98a29acd": {
-   "at": "2026-12-23T01:42:05+00:00",
-   "fail": 1,
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 2,
    "ms": null,
    "ok": 0,
    "result": "内容或地址异常"
@@ -6582,8 +6616,8 @@
    "result": "TimeoutError"
   },
   "9fecbeb6a3ae975df3d407d4d0d28bc1fe064dda625021a96bd9cb2a5d08ef68": {
-   "at": "2026-12-23T01:42:05+00:00",
-   "fail": 1,
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 2,
    "ms": null,
    "ok": 0,
    "result": "HTTP 404"
@@ -6610,8 +6644,8 @@
    "result": "内容或地址异常"
   },
   "a1319132fed631f08e64cc4117e1ae95212319b3b958561497635ef48d399bed": {
-   "at": "2026-12-23T01:42:05+00:00",
-   "fail": 1,
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 2,
    "ms": null,
    "ok": 0,
    "result": "gaierror"
@@ -6775,8 +6809,8 @@
    "result": "TimeoutError"
   },
   "aac667b5a2d784082eb7f1426d652ef316000dc96c208f5c09c1d920d5fa1622": {
-   "at": "2026-12-23T01:42:05+00:00",
-   "fail": 1,
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 2,
    "ms": null,
    "ok": 0,
    "result": "HTTP 403"
@@ -6804,8 +6838,8 @@
    "result": "TimeoutError"
   },
   "ac99f646e2a56144c9de0bafde5068906d6b664eafefc5405e9693efba3780a2": {
-   "at": "2026-12-23T01:42:05+00:00",
-   "fail": 1,
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 2,
    "ms": null,
    "ok": 0,
    "result": "HTTP 404"
@@ -6903,8 +6937,8 @@
    "result": "hls"
   },
   "b46a397ac180f484767c1fc0f7f3db49ee314361fd2552ceb0c9733ced9e7b49": {
-   "at": "2026-12-23T01:42:05+00:00",
-   "fail": 1,
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 2,
    "ms": null,
    "ok": 0,
    "result": "gaierror"
@@ -6931,8 +6965,8 @@
    "result": "TimeoutError"
   },
   "b5a0b0e5e36e4680acdf66ed2913fec5742693b1f9970ab47ef9dd481dae461d": {
-   "at": "2026-12-23T01:42:05+00:00",
-   "fail": 1,
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 2,
    "ms": null,
    "ok": 0,
    "result": "端口不在检测范围"
@@ -6973,25 +7007,25 @@
    "result": "内容或地址异常"
   },
   "b914f19a1946c7f3dea67a773a13259093ac80ba82641918a7c2bb98356d7830": {
-   "at": "2026-12-23T01:42:05+00:00",
-   "fail": 1,
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 2,
    "ms": null,
    "ok": 0,
    "result": "端口不在检测范围"
   },
   "b96eb48b2ad5badc91366e717a583b8b484d378c21c6a5c9ad3c931a10f7d119": {
-   "at": "2026-12-23T01:42:05+00:00",
-   "fail": 1,
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 2,
    "ms": null,
    "ok": 0,
    "result": "HTTP 404"
   },
   "ba1ac43aa9ec121f62cf5eb6884ded1de87be388a6a7a4fb95e199766d1b42f4": {
-   "at": "2026-12-23T01:42:05+00:00",
+   "at": "2026-12-23T01:50:21+00:00",
    "fail": 0,
    "isolated": false,
-   "ms": 135,
-   "ok": 6,
+   "ms": 130,
+   "ok": 7,
    "result": "config"
   },
   "ba387377878a715c68617ead01fdd5a35e7c246fdd255aebf727df40613cf25c": {
@@ -7044,8 +7078,8 @@
    "result": "hls"
   },
   "be3a90dabcac3616b16f26a2ab3eb017f1386c98b5de0cbbaed592d399fe4b45": {
-   "at": "2026-12-23T01:42:05+00:00",
-   "fail": 2,
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 3,
    "ms": null,
    "ok": 0,
    "result": "TimeoutError"
@@ -7269,8 +7303,8 @@
    "result": "hls"
   },
   "ce03efd0602bc5747b5ee643f51d890ad293f589d477491be40b37585ac8083a": {
-   "at": "2026-12-23T01:42:05+00:00",
-   "fail": 1,
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 2,
    "ms": null,
    "ok": 0,
    "result": "HTTP 401"
@@ -7438,8 +7472,11 @@
    "result": "hls"
   },
   "da072d26094b315129eb3383fc1f381a0734a84f6051c95c406165cbea761669": {
-   "at": "2026-12-22T08:45:41+00:00",
+   "at": "2026-12-23T01:50:21+00:00",
    "codec": "h264,1920,1080",
+   "fail": 0,
+   "ms": 1816,
+   "ok": 1,
    "result": "hls"
   },
   "da339c96e6218be400f56a691c19311eedda33585c5ee275a226d459a5264562": {
@@ -7450,28 +7487,46 @@
    "result": "端口不在检测范围"
   },
   "da88c9f419e7045bf374d6cdf4a41c02186f2f203af755de3aa6acd664e4735a": {
-   "at": "2026-12-22T08:45:41+00:00",
-   "result": "未确认"
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 0,
+   "ms": 239,
+   "ok": 1,
+   "result": "hls"
   },
   "daa77571eca2725965a3d12c0b663e9131a4c37e8e70538ce4ddd9245bdb83b6": {
-   "at": "2026-12-22T08:45:41+00:00",
-   "result": "未确认"
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "TimeoutError"
   },
   "db9d378006d1ec62963790d67d1b0d209518341fcee44a63a012216664fe9036": {
-   "at": "2026-12-22T08:45:41+00:00",
-   "result": "未确认"
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "TimeoutError"
   },
   "dc20a2b029f2ca0ec69d4fde80813e18de5c6a66453fb72038a576cabf0bddea": {
-   "at": "2026-12-22T08:45:41+00:00",
-   "result": "未确认"
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "TimeoutError"
   },
   "dc44cc8b047d05b3a6da6fefadbde088434815a21dc602f5635dc722d77d9037": {
-   "at": "2026-12-22T08:45:41+00:00",
-   "result": "未确认"
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "端口不在检测范围"
   },
   "dd307c2f318371354c0639220d557403899694f4ab8d09f1bffebd75a386f3e8": {
-   "at": "2026-12-22T08:45:41+00:00",
-   "result": "未确认"
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 0,
+   "ms": 354,
+   "ok": 1,
+   "result": "hls"
   },
   "dd359dbf1afdb1602f6f770c37adde1e046c0af8e4c538b963a2687d438d3097": {
    "at": "2026-12-23T00:55:41+00:00",
@@ -7495,12 +7550,18 @@
    "result": "hls"
   },
   "de2652d14aa23621f9ff62a4c33d68e82ac70b32457bba9c60cdd84eeb8c15dc": {
-   "at": "2026-12-22T08:45:41+00:00",
-   "result": "未确认"
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "TimeoutError"
   },
   "de3615fc9f8703ef1661127e2c959c12b3b9ba3105feaf6312126f227f577219": {
-   "at": "2026-12-22T08:45:41+00:00",
-   "result": "未确认"
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 0,
+   "ms": 1411,
+   "ok": 1,
+   "result": "hls"
   },
   "df09b2b589af3d2e396993eaed538ce908b8bea173e1fa7badb1fe966071dc93": {
    "at": "2026-12-23T00:55:41+00:00",
@@ -7517,27 +7578,39 @@
    "result": "hls"
   },
   "df6d3f29dca192fa083855cd93ff3689b17e243535793b03c8216d3f59a23826": {
-   "at": "2026-12-22T08:45:41+00:00",
-   "result": "未确认"
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "TimeoutError"
   },
   "e12e2f419004ffd63b97c6cd99a4877c0b9eb44b4744589eaac539ee1545471b": {
-   "at": "2026-12-22T08:45:41+00:00",
-   "result": "未确认"
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "TimeoutError"
   },
   "e18c24968346180f51c951d070c89a852ce37ca498f6b04fff139a1fc2ee84d7": {
-   "at": "2026-12-23T01:42:05+00:00",
-   "fail": 1,
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 2,
    "ms": null,
    "ok": 0,
    "result": "HTTP 423"
   },
   "e445a35bb2eefe17a3faf336b5c1b14d19969208f175369f17f423ee7ed03ab3": {
-   "at": "2026-12-22T08:45:41+00:00",
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 0,
+   "ms": 1289,
+   "ok": 1,
    "result": "hls"
   },
   "e4561245d637c450fd287ee33f95070a9fa19fb0242202b4aeb2862f870334a6": {
-   "at": "2026-12-22T08:45:41+00:00",
+   "at": "2026-12-23T01:50:21+00:00",
    "codec": "h264,1280,720",
+   "fail": 0,
+   "ms": 1178,
+   "ok": 1,
    "result": "hls"
   },
   "e51378cc82e1983f0c6b201a830cd281ca36d4ea722241eb9b63c568ac98ae3f": {
@@ -7548,63 +7621,96 @@
    "result": "hls"
   },
   "e5ebea3e1252aff724cb996a9f000784062c2e79ec427b4312f77cdcad259468": {
-   "at": "2026-12-23T01:42:05+00:00",
-   "fail": 1,
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 2,
    "ms": null,
    "ok": 0,
    "result": "HTTP 423"
   },
   "e742d7987cddce1a57f56044d2f5bfc03d322dfdbb622ebc254191b7f7a527df": {
-   "at": "2026-12-22T08:45:41+00:00",
-   "result": "未确认"
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "端口不在检测范围"
   },
   "e78ab0b887581da061f00e7d045903048ef848ab719c31b04714605c781d9cb0": {
-   "at": "2026-12-22T08:45:41+00:00",
-   "result": "hls"
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "内容或地址异常"
   },
   "e7b8161d7400ab8e93229bdbeb88cc1dd97aeea8b5da62e234c7a850c73e5d17": {
-   "at": "2026-12-23T01:42:05+00:00",
-   "fail": 1,
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 2,
    "ms": null,
    "ok": 0,
    "result": "HTTP 403"
   },
   "e82d580df6e99fa501602adbd821f79d98bdfbaad513e7fa244538f4a0e718ba": {
-   "at": "2026-12-22T08:45:41+00:00",
-   "result": "未确认"
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "TimeoutError"
   },
   "e87b96838b46004581f02d82ca0acebbc3282a76a224f6c148ab344e3585691e": {
-   "at": "2026-12-22T08:45:41+00:00",
-   "result": "未确认"
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "TimeoutError"
   },
   "e8cf74e2dc39fe3409806e7037a84032ee3a9c25ded13779d35f63c367920c5e": {
-   "at": "2026-12-22T08:45:41+00:00",
-   "result": "未确认"
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "TimeoutError"
   },
   "e911447d17eb0fabdb6aceb3eea2068d9b8fc71b7e869a56860f85a88537f1d9": {
-   "at": "2026-12-22T08:45:41+00:00",
-   "result": "未确认"
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "TimeoutError"
   },
   "e91b55b1cd948b2d6c20124723b2e0ac2c41bfeb36a6678b36c330f7a9d81d6f": {
-   "at": "2026-12-22T08:45:41+00:00",
-   "result": "未确认"
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "TimeoutError"
   },
   "e97d38e87b73fcfb66c26ea00b3b6204a789e0505be82f45fe797002a75c69ba": {
-   "at": "2026-12-22T08:45:41+00:00",
-   "result": "未确认"
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "TimeoutError"
   },
   "e9f21267e5fbde89a3938a3338e3f48198e936c4071d7c80a48547bf6bb8916f": {
-   "at": "2026-12-22T08:45:41+00:00",
+   "at": "2026-12-23T01:50:21+00:00",
    "codec": "h264,1920,1080",
+   "fail": 0,
+   "ms": 380,
+   "ok": 1,
    "result": "hls"
   },
   "ea337f65cd88583e4499ae155d214185d080e0f2dc0df7550427efde90f3c6b0": {
-   "at": "2026-12-22T08:45:41+00:00",
-   "result": "未确认"
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "端口不在检测范围"
   },
   "ece14fc9fef2815949d147b6c5a0f11591df75dfd43403e21b66e118d74c6ecc": {
-   "at": "2026-12-22T08:45:41+00:00",
-   "result": "未确认"
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 0,
+   "ms": 233,
+   "ok": 1,
+   "result": "hls"
   },
   "ed76033d7f823dd2becfd469a311ad31cce93115536d289bd7950a44da115e9b": {
    "at": "2026-12-23T00:55:41+00:00",
@@ -7614,25 +7720,40 @@
    "result": "hls"
   },
   "ed8eb06a00e70e716149b5fc79215139bb136e9fb8790d750f6dcf95d0aa76ac": {
-   "at": "2026-12-22T08:45:41+00:00",
-   "result": "未确认"
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "HTTP 500"
   },
   "ee63924865eb9edb6a39de258dd886cc1d2134a1162379a746938cd5e2e22747": {
-   "at": "2026-12-22T08:45:41+00:00",
+   "at": "2026-12-23T01:50:21+00:00",
    "codec": "h264,1920,1080",
+   "fail": 0,
+   "ms": 810,
+   "ok": 1,
    "result": "hls"
   },
   "ef0cb121d486e988d27223af2e967bfd5f2589a33ea57f9856316833d558457c": {
-   "at": "2026-12-22T08:45:41+00:00",
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 0,
+   "ms": 238,
+   "ok": 1,
    "result": "hls"
   },
   "ef3cf830cae0805f6fca6c1cc35fcb3ddef8baa72051c146985a50b1c938cf36": {
-   "at": "2026-12-22T08:45:41+00:00",
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 0,
+   "ms": 1265,
+   "ok": 1,
    "result": "hls"
   },
   "ef5b876638364a451129ffe26902a8f8c1dac5e9c7fb0a3b48b8a3b0066333a6": {
-   "at": "2026-12-22T08:45:41+00:00",
+   "at": "2026-12-23T01:50:21+00:00",
    "codec": "h264,1920,1080",
+   "fail": 0,
+   "ms": 499,
+   "ok": 1,
    "result": "hls"
   },
   "efde3d3274a69668e98d675b7791e112df9e744c69ff9614a88102c07b38094c": {
@@ -7643,28 +7764,40 @@
    "result": "端口不在检测范围"
   },
   "f03b4db21d16f320fc9c71438a7c901a6b8c613c039867f96c37dd22b9897cb8": {
-   "at": "2026-12-22T08:45:41+00:00",
+   "at": "2026-12-23T01:50:21+00:00",
    "codec": "h264,720,576",
+   "fail": 0,
+   "ms": 2245,
+   "ok": 1,
    "result": "hls"
   },
   "f073aad0869bf055c179614b5a066b526f27f21f11c2959f6d9af8abb567cff0": {
-   "at": "2026-12-23T01:42:05+00:00",
-   "fail": 1,
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 2,
    "ms": null,
    "ok": 0,
    "result": "内容或地址异常"
   },
   "f198c590fa3503e7e055dd61c536dcc424a4766c0ffa44e016505d572ec45a78": {
-   "at": "2026-12-22T08:45:41+00:00",
-   "result": "未确认"
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 0,
+   "ms": 356,
+   "ok": 1,
+   "result": "hls"
   },
   "f341fb26e3870d8ce0c25300660c76c04f0aab6bd162ba94098be6dc41597cb2": {
-   "at": "2026-12-22T08:45:41+00:00",
-   "result": "未确认"
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "TimeoutError"
   },
   "f404c3914c70b08993c402468a115ad051157da9426697359fb05255982de330": {
-   "at": "2026-12-22T08:45:41+00:00",
-   "result": "未确认"
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 0,
+   "ms": 1677,
+   "ok": 1,
+   "result": "hls"
   },
   "f447f8af6714c49756baf9b9d9a6e1d56808eaaae990f7610ab75e42e45c10dd": {
    "at": "2026-12-23T00:55:41+00:00",
@@ -7674,11 +7807,17 @@
    "result": "hls"
   },
   "f48b601bcc533eb4bbdc1bcfadf40190f364a7c06211e0d13915c301bc3e8154": {
-   "at": "2026-12-22T08:45:41+00:00",
-   "result": "未确认"
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "端口不在检测范围"
   },
   "f589aad62b578f27d7f3d3a0352cf6b9318b4171ea426af69d6035d0f4736bce": {
-   "at": "2026-12-22T08:45:41+00:00",
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 0,
+   "ms": 375,
+   "ok": 1,
    "result": "hls"
   },
   "f5acffea557743fd3a8a60a922e153ed6a1166108bf47095e7bf5219cdf4b365": {
@@ -7689,24 +7828,36 @@
    "result": "hls"
   },
   "f6b2d1751ad8068ea259b7e86e509552a45480b1a7ca17e7e547d9e3b48e3cc3": {
-   "at": "2026-12-22T08:45:41+00:00",
-   "result": "未确认"
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "TimeoutError"
   },
   "f702b92133ece7d0c7de6d2485b6afe5ca9ea5b30593cf47bc550eb0595c3bef": {
-   "at": "2026-12-22T08:45:41+00:00",
-   "result": "未确认"
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "gaierror"
   },
   "f7471851d65ef359f2f7c09dc35ea011354acde99ad2bc5c70bf06a8d4930a34": {
-   "at": "2026-12-22T08:45:41+00:00",
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 0,
+   "ms": 233,
+   "ok": 1,
    "result": "hls"
   },
   "f7544fccf78d123ae4063776153e363c8496b451f806180719713f914cfb23a6": {
-   "at": "2026-12-22T08:45:41+00:00",
-   "result": "未确认"
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "内容或地址异常"
   },
   "f75afae74281ea84d62bdf4f7790f98b824ab680fafe1f127e9da80d046af422": {
-   "at": "2026-12-23T01:42:05+00:00",
-   "fail": 1,
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 2,
    "ms": null,
    "ok": 0,
    "result": "内容或地址异常"
@@ -7726,24 +7877,39 @@
    "result": "HTTP 403"
   },
   "f83c190f8bc52f947ee70d18538e7f19b9055c27c65a1a799a06d3e4faa676bd": {
-   "at": "2026-12-22T08:45:41+00:00",
-   "result": "未确认"
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "内容或地址异常"
   },
   "f86100906cac5b54b09afd561f3318e7abe954b51e36f9c706fdbd467feb3f11": {
-   "at": "2026-12-22T08:45:41+00:00",
-   "result": "未确认"
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 0,
+   "ms": 354,
+   "ok": 1,
+   "result": "hls"
   },
   "f8d75f496b9bc2ea8ad9ddb4d148343131046704f2e4834256b718608cb120cd": {
-   "at": "2026-12-22T08:45:41+00:00",
-   "result": "未确认"
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "内容或地址异常"
   },
   "f930735f4c8f0f0f66172a1671891e13ef0faedcb7c10141330a65e6ff037852": {
-   "at": "2026-12-22T08:45:41+00:00",
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 0,
+   "ms": 653,
+   "ok": 1,
    "result": "hls"
   },
   "f9735e6210f825cf242c42e1a4a77beabc30397482457040091e6c6ab773478b": {
-   "at": "2026-12-22T08:45:41+00:00",
-   "result": "未确认"
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 0,
+   "ms": 636,
+   "ok": 1,
+   "result": "hls"
   },
   "f99d60d603369305294e13ca7ef58052ed771a933c7ae19800b5dc108eb91758": {
    "at": "2026-12-22T10:59:23+00:00",
@@ -7753,52 +7919,82 @@
    "result": "非单仓或空仓"
   },
   "f9a3da70b56c6e611f0e62ae687952fff0651cf3714d65e3663f08230d5d3407": {
-   "at": "2026-12-22T08:45:41+00:00",
-   "result": "未确认"
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "内容或地址异常"
   },
   "f9aa8ed26de7ee7bdd6bbe53a3c68ae9d114d68a049a6923f60313f26f5feddf": {
-   "at": "2026-12-22T08:45:41+00:00",
-   "result": "未确认"
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "端口不在检测范围"
   },
   "fa100a1d4208990f7a817501b259d1ac143682ed8f8b35bd92c5e6dcac10745c": {
-   "at": "2026-12-22T08:45:41+00:00",
-   "result": "未确认"
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "gaierror"
   },
   "fa102a4f0b51d2d53bc40cc7aff9ae683f18ee7b4b9e82dba73642145a24ae1c": {
-   "at": "2026-12-22T08:45:41+00:00",
-   "result": "未确认"
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 0,
+   "ms": 1879,
+   "ok": 1,
+   "result": "hls"
   },
   "fc960b6562477539828baa8214b0c5c6bdd27b75091ba77b888c4b3efedf4d3b": {
-   "at": "2026-12-22T08:45:41+00:00",
-   "result": "未确认"
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "非 HLS 清单"
   },
   "fd470a793c9c3b9df16dfbb371d392c38f017a3716fc68bd569c181d08bff13b": {
-   "at": "2026-12-22T08:45:41+00:00",
-   "result": "未确认"
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 0,
+   "ms": 361,
+   "ok": 1,
+   "result": "hls"
   },
   "fd47b9a2ce545a4aae3a66ec877281ca774d0572ebc541040462802d2f32d848": {
-   "at": "2026-12-22T08:45:41+00:00",
-   "result": "未确认"
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "TimeoutError"
   },
   "fdefa874f4e13399181909a64e41527f9d7c0e81e9cc5faec306d58c29361402": {
-   "at": "2026-12-23T01:42:05+00:00",
-   "fail": 1,
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 2,
    "ms": null,
    "ok": 0,
    "result": "外部依赖或敏感字段，需复核"
   },
   "fe3250bdb4bea4e1c0f744b01ce70599d91d863e4eb4fff927e3d58be25ab898": {
-   "at": "2026-12-22T08:45:41+00:00",
+   "at": "2026-12-23T01:50:21+00:00",
    "codec": "h264,1280,720",
+   "fail": 0,
+   "ms": 856,
+   "ok": 1,
    "result": "hls"
   },
   "fe3b4c60419c30c02da71873adee82f745a92773dc13d7e5114faa1abcab99b4": {
-   "at": "2026-12-22T08:45:41+00:00",
-   "result": "未确认"
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 0,
+   "ms": 3734,
+   "ok": 1,
+   "result": "hls"
   },
   "ff5b34e7ee864504b986a559d758936f2f53f78906d4c65cf43208ac8b434d0c": {
-   "at": "2026-12-22T08:45:41+00:00",
-   "result": "未确认"
+   "at": "2026-12-23T01:50:21+00:00",
+   "fail": 1,
+   "ms": null,
+   "ok": 0,
+   "result": "TimeoutError"
   }
  }
 }

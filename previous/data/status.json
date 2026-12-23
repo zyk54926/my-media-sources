@@ -1,7 +1,7 @@
 {
   "base": "https://zyk54926.github.io/my-media-sources/",
-  "built": "2026-12-23T01:15:43+00:00",
-  "updated": "2026-12-23T01:15:43+00:00",
+  "built": "2026-12-23T01:42:05+00:00",
+  "updated": "2026-12-23T01:42:05+00:00",
   "counts": {
     "tv": 274,
     "channels": 168,
@@ -31,14 +31,14 @@
       "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226559/index.m3u8"
     },
     {
+      "at": "2026-12-22T10:59:23+00:00",
+      "codec": "",
       "kind": "cctv",
       "name": "CCTV-1",
       "origin": "公共目录",
       "region": "全国",
-      "url": "http://69.30.245.50/live/cctv1.m3u8",
       "result": "非 HLS 清单",
-      "codec": "",
-      "at": "2026-12-22T10:59:23+00:00"
+      "url": "http://69.30.245.50/live/cctv1.m3u8"
     },
     {
       "at": "2026-12-23T01:15:43+00:00",
@@ -141,16 +141,6 @@
       "url": "http://198.204.240.250:82/live/cctv4k.m3u8"
     },
     {
-      "at": "2026-12-22T08:45:41+00:00",
-      "codec": "",
-      "kind": "cctv",
-      "name": "CCTV-5",
-      "origin": "运营商备选",
-      "region": "全国",
-      "result": "未确认",
-      "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226019/index.m3u8"
-    },
-    {
       "at": "2026-12-23T00:55:41+00:00",
       "codec": "",
       "kind": "cctv",
@@ -161,13 +151,23 @@
       "url": "http://107.150.60.122/live/cctv5hd.m3u8"
     },
     {
-      "at": "2026-12-22T08:45:41+00:00",
+      "at": "2026-12-23T01:42:05+00:00",
+      "codec": "",
+      "kind": "cctv",
+      "name": "CCTV-5",
+      "origin": "运营商备选",
+      "region": "全国",
+      "result": "TimeoutError",
+      "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226019/index.m3u8"
+    },
+    {
+      "at": "2026-12-23T01:42:05+00:00",
       "codec": "",
       "kind": "cctv",
       "name": "CCTV-5+",
       "origin": "公共目录",
       "region": "全国",
-      "result": "未确认",
+      "result": "HTTP 502",
       "url": "https://myip.pdtvhd.com/Sports/streams/CCTV5pul.m3u8"
     },
     {
@@ -179,6 +179,16 @@
       "region": "全国",
       "result": "TimeoutError",
       "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225603/index.m3u8"
+    },
+    {
+      "at": "2026-12-23T01:42:05+00:00",
+      "codec": "",
+      "kind": "cctv",
+      "name": "CCTV-6",
+      "origin": "公共目录",
+      "region": "全国",
+      "result": "hls",
+      "url": "http://69.30.245.50/live/cctv6.m3u8"
     },
     {
       "at": "2026-12-22T09:12:00+00:00",
@@ -201,16 +211,6 @@
       "url": "http://198.204.228.26/live/cctv6hd.m3u8"
     },
     {
-      "at": "2026-12-22T08:45:41+00:00",
-      "codec": "",
-      "kind": "cctv",
-      "name": "CCTV-6",
-      "origin": "公共目录",
-      "region": "全国",
-      "result": "hls",
-      "url": "http://69.30.245.50/live/cctv6.m3u8"
-    },
-    {
       "at": "2026-12-22T09:12:00+00:00",
       "codec": "",
       "kind": "cctv",
@@ -225,20 +225,20 @@
       "codec": "",
       "kind": "cctv",
       "name": "CCTV-7",
-      "origin": "华语精选",
-      "region": "全国",
-      "result": "未确认",
-      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv7hd"
-    },
-    {
-      "at": "2026-12-22T08:45:41+00:00",
-      "codec": "",
-      "kind": "cctv",
-      "name": "CCTV-7",
       "origin": "运营商备选",
       "region": "全国",
       "result": "未确认",
       "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225733/index.m3u8"
+    },
+    {
+      "kind": "cctv",
+      "name": "CCTV-7",
+      "origin": "公共目录",
+      "region": "全国",
+      "url": "http://74.91.26.218:82/live/cctv7hd.m3u8",
+      "result": "内容或地址异常",
+      "codec": "",
+      "at": "2026-12-22T10:59:23+00:00"
     },
     {
       "at": "2026-12-23T01:15:43+00:00",
@@ -291,7 +291,7 @@
       "url": "https://xykt-fix.github.io/Y77.m3u8"
     },
     {
-      "at": "2026-12-22T08:45:41+00:00",
+      "at": "2026-12-23T01:42:05+00:00",
       "codec": "",
       "kind": "cctv",
       "name": "CCTV-9",
@@ -301,14 +301,14 @@
       "url": "http://192.151.150.154/live/cctv9hd.m3u8"
     },
     {
+      "at": "2026-12-22T08:45:41+00:00",
+      "codec": "",
       "kind": "cctv",
       "name": "CCTV-9",
       "origin": "华语精选",
       "region": "全国",
-      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv9hd",
       "result": "未确认",
-      "codec": "",
-      "at": "2026-12-22T08:45:41+00:00"
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv9hd"
     },
     {
       "at": "2026-12-22T09:12:00+00:00",
@@ -321,6 +321,16 @@
       "url": "https://cdn4.skygo.mn/live/disk1/CCTV-10/HLSv3-FTA/CCTV-10.m3u8"
     },
     {
+      "kind": "cctv",
+      "name": "CCTV-10",
+      "origin": "华语精选",
+      "region": "全国",
+      "url": "http://204.12.221.218:8181/3m1080p/cctv10.m3u8",
+      "result": "hls",
+      "codec": "",
+      "at": "2026-12-23T01:42:05+00:00"
+    },
+    {
       "at": "2026-12-22T08:45:41+00:00",
       "codec": "",
       "kind": "cctv",
@@ -329,16 +339,6 @@
       "region": "全国",
       "result": "hls",
       "url": "http://69.30.245.50/live/cctv10.m3u8"
-    },
-    {
-      "at": "2026-12-22T08:45:41+00:00",
-      "codec": "",
-      "kind": "cctv",
-      "name": "CCTV-10",
-      "origin": "公共目录",
-      "region": "全国",
-      "result": "未确认",
-      "url": "http://74.91.26.218:82/live/cctv10hd.m3u8"
     },
     {
       "at": "2026-12-23T00:55:41+00:00",
@@ -351,13 +351,13 @@
       "url": "http://204.12.221.218:8181/3m1080p/cctv11.m3u8"
     },
     {
-      "at": "2026-12-22T08:45:41+00:00",
+      "at": "2026-12-23T01:42:05+00:00",
       "codec": "",
       "kind": "cctv",
       "name": "CCTV-11",
       "origin": "公共目录",
       "region": "全国",
-      "result": "未确认",
+      "result": "内容或地址异常",
       "url": "http://74.91.26.218:82/live/cctv11hd.m3u8"
     },
     {
@@ -441,13 +441,13 @@
       "url": "http://204.12.221.218:8181/3m1080p/cctv14.m3u8"
     },
     {
-      "at": "2026-12-22T08:45:41+00:00",
+      "at": "2026-12-23T01:42:05+00:00",
       "codec": "",
       "kind": "cctv",
       "name": "CCTV-14",
       "origin": "公共目录",
       "region": "全国",
-      "result": "未确认",
+      "result": "内容或地址异常",
       "url": "http://74.91.26.218:82/live/cctv14hd.m3u8"
     },
     {
@@ -471,14 +471,14 @@
       "url": "http://204.12.221.218:8181/3m1080p/cctv15.m3u8"
     },
     {
+      "at": "2026-12-23T01:15:43+00:00",
+      "codec": "",
       "kind": "cctv",
       "name": "CCTV-15",
       "origin": "华语精选",
       "region": "全国",
-      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv15hd",
       "result": "hls",
-      "codec": "",
-      "at": "2026-12-23T01:15:43+00:00"
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv15hd"
     },
     {
       "at": "2026-12-23T00:55:41+00:00",
@@ -511,13 +511,13 @@
       "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226100/index.m3u8"
     },
     {
-      "at": "2026-12-22T08:45:41+00:00",
+      "at": "2026-12-23T01:42:05+00:00",
       "codec": "",
       "kind": "cctv",
       "name": "CCTV-17",
       "origin": "华语精选",
       "region": "全国",
-      "result": "未确认",
+      "result": "hls",
       "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv17hd"
     },
     {
@@ -541,7 +541,7 @@
       "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225765/index.m3u8"
     },
     {
-      "at": "2026-12-22T08:45:41+00:00",
+      "at": "2026-12-23T01:42:05+00:00",
       "codec": "h264,1280,720",
       "kind": "cctv",
       "name": "CGTN",
@@ -561,14 +561,14 @@
       "url": "https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8"
     },
     {
+      "at": "2026-12-23T01:15:43+00:00",
+      "codec": "",
       "kind": "cctv",
       "name": "CGTN",
       "origin": "华语精选",
       "region": "全国",
-      "url": "https://english-livebkali.cgtn.com/live/encgtn_0.m3u8",
       "result": "hls",
-      "codec": "",
-      "at": "2026-12-23T01:15:43+00:00"
+      "url": "https://english-livebkali.cgtn.com/live/encgtn_0.m3u8"
     },
     {
       "at": "2026-12-22T09:29:58+00:00",
@@ -641,14 +641,14 @@
       "url": "http://bp-resource-dfl.bestv.cn/155/3/video.m3u8"
     },
     {
+      "at": "2026-12-23T00:55:41+00:00",
+      "codec": "",
       "kind": "satellite",
       "name": "东方卫视",
       "origin": "华语精选",
       "region": "上海",
-      "url": "http://107.150.60.122/live/dfwshd.m3u8",
       "result": "端口不在检测范围",
-      "codec": "",
-      "at": "2026-12-23T00:55:41+00:00"
+      "url": "http://107.150.60.122/live/dfwshd.m3u8"
     },
     {
       "at": "2026-12-23T00:55:41+00:00",
@@ -665,39 +665,39 @@
       "codec": "",
       "kind": "satellite",
       "name": "云南卫视",
-      "origin": "公共目录",
+      "origin": "华语精选",
       "region": "云南",
       "result": "未确认",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ynwshd"
+    },
+    {
+      "at": "2026-12-23T01:15:43+00:00",
+      "codec": "",
+      "kind": "satellite",
+      "name": "云南卫视",
+      "origin": "公共目录",
+      "region": "云南",
+      "result": "TimeoutError",
+      "url": "https://hwapi.yunshicloud.com/8xughf/e0bx15.m3u8"
+    },
+    {
+      "at": "2026-12-23T01:42:05+00:00",
+      "codec": "",
+      "kind": "satellite",
+      "name": "云南卫视",
+      "origin": "公共目录",
+      "region": "云南",
+      "result": "TimeoutError",
       "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225664/index.m3u8"
     },
     {
-      "at": "2026-12-22T08:45:41+00:00",
-      "codec": "",
-      "kind": "satellite",
-      "name": "云南卫视",
-      "origin": "公共目录",
-      "region": "云南",
-      "result": "未确认",
-      "url": "http://183.207.248.71/gitv/live1/G_YUNNAN/G_YUNNAN"
-    },
-    {
-      "kind": "satellite",
-      "name": "云南卫视",
-      "origin": "华语精选",
-      "region": "云南",
-      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ynwshd",
-      "result": "未确认",
-      "codec": "",
-      "at": "2026-12-22T08:45:41+00:00"
-    },
-    {
-      "at": "2026-12-22T08:45:41+00:00",
+      "at": "2026-12-23T01:42:05+00:00",
       "codec": "",
       "kind": "satellite",
       "name": "兵团卫视",
       "origin": "公共目录",
       "region": "新疆",
-      "result": "未确认",
+      "result": "TimeoutError",
       "url": "http://112.25.48.68/live/program/live/btws/1300000/mnf.m3u8"
     },
     {
@@ -731,14 +731,14 @@
       "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nmgws"
     },
     {
-      "at": "2026-12-22T08:45:41+00:00",
-      "codec": "",
       "kind": "satellite",
       "name": "内蒙古卫视",
-      "origin": "公共目录",
+      "origin": "华语精选",
       "region": "内蒙古",
+      "url": "http://play1-qk.nmtv.cn/live/1769652018126032.m3u8",
       "result": "未确认",
-      "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225667/index.m3u8"
+      "codec": "",
+      "at": "2026-12-22T08:45:41+00:00"
     },
     {
       "at": "2026-12-22T09:29:58+00:00",
@@ -761,34 +761,24 @@
       "url": "http://107.150.60.122/live/bjwshd.m3u8"
     },
     {
-      "at": "2026-12-22T08:45:41+00:00",
+      "kind": "satellite",
+      "name": "北京卫视",
+      "origin": "公共目录",
+      "region": "北京",
+      "url": "http://go.bkpcp.top/mg/bjws",
+      "result": "内容或地址异常",
+      "codec": "",
+      "at": "2026-12-22T10:59:23+00:00"
+    },
+    {
+      "at": "2026-12-23T01:42:05+00:00",
       "codec": "",
       "kind": "satellite",
       "name": "北京卫视",
       "origin": "公共目录",
       "region": "北京",
-      "result": "未确认",
+      "result": "TimeoutError",
       "url": "http://ivi.bupt.edu.cn/hls/btv1.m3u8"
-    },
-    {
-      "at": "2026-12-22T08:45:41+00:00",
-      "codec": "",
-      "kind": "satellite",
-      "name": "北京卫视",
-      "origin": "公共目录",
-      "region": "北京",
-      "result": "未确认",
-      "url": "http://14.152.88.77/liveplay-kk.rtxapp.com/live/program/live/bjwshd/4000000/mnf.m3u8"
-    },
-    {
-      "at": "2026-12-22T08:45:41+00:00",
-      "codec": "",
-      "kind": "satellite",
-      "name": "厦门卫视",
-      "origin": "公共目录",
-      "region": "福建",
-      "result": "未确认",
-      "url": "http://112.25.48.68/live/program/live/xmws/1300000/mnf.m3u8"
     },
     {
       "at": "2026-12-22T09:29:58+00:00",
@@ -799,6 +789,16 @@
       "region": "福建",
       "result": "TimeoutError",
       "url": "http://223.110.245.159/ott.js.chinamobile.com/PLTV/3/224/3221226996/index.m3u8"
+    },
+    {
+      "at": "2026-12-23T01:42:05+00:00",
+      "codec": "",
+      "kind": "satellite",
+      "name": "厦门卫视",
+      "origin": "公共目录",
+      "region": "福建",
+      "result": "TimeoutError",
+      "url": "http://112.25.48.68/live/program/live/xmws/1300000/mnf.m3u8"
     },
     {
       "at": "2026-12-22T09:12:00+00:00",
@@ -841,24 +841,24 @@
       "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=scwshd"
     },
     {
-      "at": "2026-12-22T08:45:41+00:00",
+      "at": "2026-12-22T10:59:23+00:00",
       "codec": "",
       "kind": "satellite",
       "name": "四川卫视",
       "origin": "公共目录",
       "region": "四川",
-      "result": "未确认",
-      "url": "http://183.207.248.71/gitv/live1/SCWS/SCWS"
+      "result": "TimeoutError",
+      "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225733/index.m3u8"
     },
     {
+      "at": "2026-12-23T01:42:05+00:00",
+      "codec": "",
       "kind": "satellite",
       "name": "四川卫视",
       "origin": "公共目录",
       "region": "四川",
-      "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225733/index.m3u8",
       "result": "TimeoutError",
-      "codec": "",
-      "at": "2026-12-22T10:59:23+00:00"
+      "url": "http://183.207.248.71/gitv/live1/SCWS/SCWS"
     },
     {
       "at": "2026-12-23T00:55:41+00:00",
@@ -885,7 +885,7 @@
       "name": "天津卫视",
       "origin": "公共目录",
       "region": "天津",
-      "url": "http://112.25.48.68/live/program/live/tjwshd/4000000/mnf.m3u8",
+      "url": "http://183.207.249.12/PLTV/4/224/3221225808/index.m3u8",
       "result": "未确认",
       "codec": "",
       "at": "2026-12-22T08:45:41+00:00"
@@ -901,14 +901,14 @@
       "url": "http://120.76.248.139/live/bfgd/4200000118.m3u8"
     },
     {
+      "at": "2026-12-22T09:12:00+00:00",
+      "codec": "",
       "kind": "satellite",
       "name": "宁夏卫视",
       "origin": "公共目录",
       "region": "宁夏",
-      "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225726/index.m3u8",
       "result": "TimeoutError",
-      "codec": "",
-      "at": "2026-12-22T09:12:00+00:00"
+      "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225726/index.m3u8"
     },
     {
       "at": "2026-12-23T01:15:43+00:00",
@@ -975,10 +975,10 @@
       "name": "山东卫视",
       "origin": "公共目录",
       "region": "山东",
-      "url": "http://183.207.248.71/gitv/live1/SDWS/SDWS",
-      "result": "未确认",
+      "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225697/index.m3u8",
+      "result": "TimeoutError",
       "codec": "",
-      "at": "2026-12-22T08:45:41+00:00"
+      "at": "2026-12-23T00:55:41+00:00"
     },
     {
       "at": "2026-12-23T00:55:41+00:00",
@@ -1001,14 +1001,14 @@
       "url": "http://119.39.9.8:9901/tsfile/live/0118_1.m3u8"
     },
     {
+      "at": "2026-12-22T09:12:00+00:00",
+      "codec": "",
       "kind": "satellite",
       "name": "山西卫视",
       "origin": "华语精选",
       "region": "山西",
-      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sxwshd",
       "result": "端口不在检测范围",
-      "codec": "",
-      "at": "2026-12-22T09:12:00+00:00"
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sxwshd"
     },
     {
       "at": "2026-12-22T09:12:00+00:00",
@@ -1041,13 +1041,13 @@
       "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226248/index.m3u8"
     },
     {
-      "at": "2026-12-22T08:45:41+00:00",
+      "at": "2026-12-23T01:42:05+00:00",
       "codec": "",
       "kind": "satellite",
       "name": "广西卫视",
       "origin": "华语精选",
       "region": "广西",
-      "result": "未确认",
+      "result": "hls",
       "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gxwshd"
     },
     {
@@ -1091,16 +1091,6 @@
       "url": "http://223.110.245.161/ott.js.chinamobile.com/PLTV/3/224/3221227002/index.m3u8"
     },
     {
-      "at": "2026-12-22T08:45:41+00:00",
-      "codec": "",
-      "kind": "satellite",
-      "name": "新疆卫视",
-      "origin": "运营商备选",
-      "region": "新疆",
-      "result": "未确认",
-      "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225635/index.m3u8"
-    },
-    {
       "at": "2026-12-23T01:15:43+00:00",
       "codec": "",
       "kind": "satellite",
@@ -1111,14 +1101,24 @@
       "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225725/index.m3u8"
     },
     {
+      "at": "2026-12-22T10:59:23+00:00",
+      "codec": "",
       "kind": "satellite",
       "name": "新疆卫视",
       "origin": "公共目录",
       "region": "新疆",
-      "url": "http://183.207.248.71/cntv/live1/xinjiangstv/xinjiangstv",
+      "result": "TimeoutError",
+      "url": "http://183.207.248.71/cntv/live1/xinjiangstv/xinjiangstv"
+    },
+    {
+      "kind": "satellite",
+      "name": "新疆卫视",
+      "origin": "公共目录",
+      "region": "新疆",
+      "url": "http://183.207.248.71/gitv/live1/G_XINJIANG/G_XINJIANG",
       "result": "TimeoutError",
       "codec": "",
-      "at": "2026-12-22T10:59:23+00:00"
+      "at": "2026-12-22T09:29:58+00:00"
     },
     {
       "at": "2026-12-22T09:29:58+00:00",
@@ -1141,44 +1141,44 @@
       "url": "http://39.134.24.166/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226200/index.m3u8"
     },
     {
-      "at": "2026-12-22T08:45:41+00:00",
-      "codec": "",
       "kind": "satellite",
       "name": "江苏卫视",
       "origin": "公共目录",
       "region": "江苏",
-      "result": "未确认",
-      "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225743/index.m3u8"
-    },
-    {
-      "at": "2026-12-22T08:45:41+00:00",
-      "codec": "",
-      "kind": "satellite",
-      "name": "江西卫视",
-      "origin": "公共目录",
-      "region": "江西",
-      "result": "未确认",
-      "url": "http://112.25.48.68/live/program/live/jxwshd/4000000/mnf.m3u8"
-    },
-    {
-      "at": "2026-12-22T08:45:41+00:00",
-      "codec": "",
-      "kind": "satellite",
-      "name": "江西卫视",
-      "origin": "公共目录",
-      "region": "江西",
-      "result": "未确认",
-      "url": "http://183.207.248.71/cntv/live1/jiangxistv/jiangxistv"
-    },
-    {
-      "kind": "satellite",
-      "name": "江西卫视",
-      "origin": "公共目录",
-      "region": "江西",
-      "url": "http://223.110.245.170/PLTV/3/224/3221225536/index.m3u8",
+      "url": "http://112.25.48.68/live/program/live/jswshd/4000000/mnf.m3u8",
       "result": "未确认",
       "codec": "",
       "at": "2026-12-22T08:45:41+00:00"
+    },
+    {
+      "kind": "satellite",
+      "name": "江西卫视",
+      "origin": "华语精选",
+      "region": "江西",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jxwshd",
+      "result": "未确认",
+      "codec": "",
+      "at": "2026-12-22T08:45:41+00:00"
+    },
+    {
+      "kind": "satellite",
+      "name": "江西卫视",
+      "origin": "运营商备选",
+      "region": "江西",
+      "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226344/index.m3u8",
+      "result": "未确认",
+      "codec": "",
+      "at": "2026-12-22T08:45:41+00:00"
+    },
+    {
+      "at": "2026-12-23T01:15:43+00:00",
+      "codec": "",
+      "kind": "satellite",
+      "name": "江西卫视",
+      "origin": "公共目录",
+      "region": "江西",
+      "result": "TimeoutError",
+      "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225705/index.m3u8"
     },
     {
       "at": "2026-12-22T10:59:23+00:00",
@@ -1241,14 +1241,14 @@
       "url": "https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8"
     },
     {
-      "at": "2026-12-22T08:45:41+00:00",
-      "codec": "",
       "kind": "satellite",
       "name": "浙江卫视",
       "origin": "公共目录",
       "region": "浙江",
+      "url": "http://183.207.248.71/gitv/live1/G_ZHEJIANG/G_ZHEJIANG",
       "result": "未确认",
-      "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225744/index.m3u8"
+      "codec": "",
+      "at": "2026-12-22T08:45:41+00:00"
     },
     {
       "at": "2026-12-22T09:29:58+00:00",
@@ -1281,34 +1281,34 @@
       "url": "http://8.138.7.223/tv/hxws.m3u8"
     },
     {
-      "at": "2026-12-22T08:45:41+00:00",
-      "codec": "",
       "kind": "satellite",
       "name": "深圳卫视",
       "origin": "公共目录",
       "region": "广东",
-      "result": "未确认",
-      "url": "http://39.135.138.59:18890/PLTV/88888910/224/3221225741/index.m3u8"
+      "url": "https://livepull-tcms.sztv.com.cn/live/sz4Kpgm.m3u8",
+      "result": "HTTP 403",
+      "codec": "",
+      "at": "2026-12-22T09:29:58+00:00"
     },
     {
       "kind": "satellite",
       "name": "深圳卫视",
       "origin": "公共目录",
       "region": "广东",
-      "url": "http://183.207.249.37/PLTV/4/224/3221227307/index.m3u8",
-      "result": "未确认",
+      "url": "http://39.134.24.166/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226205/index.m3u8",
+      "result": "TimeoutError",
       "codec": "",
-      "at": "2026-12-22T08:45:41+00:00"
+      "at": "2026-12-22T09:12:00+00:00"
     },
     {
+      "at": "2026-12-23T01:15:43+00:00",
+      "codec": "",
       "kind": "satellite",
       "name": "深圳卫视",
       "origin": "公共目录",
       "region": "广东",
-      "url": "http://223.110.243.171/PLTV/3/224/3221227217/index.m3u8",
-      "result": "未确认",
-      "codec": "",
-      "at": "2026-12-22T08:45:41+00:00"
+      "result": "TimeoutError",
+      "url": "http://39.134.39.39/PLTV/88888888/224/3221226199/index.m3u8"
     },
     {
       "at": "2026-12-22T10:59:23+00:00",
@@ -1431,34 +1431,34 @@
       "url": "http://117.169.120.140:8080/live/xizangstv/.m3u8"
     },
     {
-      "at": "2026-12-22T08:45:41+00:00",
+      "kind": "satellite",
+      "name": "贵州卫视",
+      "origin": "公共目录",
+      "region": "贵州",
+      "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225728/index.m3u8",
+      "result": "TimeoutError",
+      "codec": "",
+      "at": "2026-12-22T09:29:58+00:00"
+    },
+    {
+      "at": "2026-12-23T01:42:05+00:00",
       "codec": "",
       "kind": "satellite",
       "name": "贵州卫视",
       "origin": "公共目录",
       "region": "贵州",
-      "result": "未确认",
+      "result": "TimeoutError",
       "url": "http://183.207.248.71/gitv/live1/G_GUIZHOU/G_GUIZHOU"
     },
     {
-      "at": "2026-12-22T08:45:41+00:00",
-      "codec": "",
       "kind": "satellite",
       "name": "贵州卫视",
       "origin": "公共目录",
       "region": "贵州",
-      "result": "未确认",
-      "url": "http://125.210.152.18:9090/live/GZWSHD_H265.m3u8"
-    },
-    {
-      "at": "2026-12-22T08:45:41+00:00",
+      "url": "http://223.110.245.149/ott.js.chinamobile.com/PLTV/3/224/3221225787/index.m3u8",
+      "result": "TimeoutError",
       "codec": "",
-      "kind": "satellite",
-      "name": "贵州卫视",
-      "origin": "华语精选",
-      "region": "贵州",
-      "result": "未确认",
-      "url": "http://204.12.221.218:8181/3m1080p/gzws.m3u8"
+      "at": "2026-12-22T10:59:23+00:00"
     },
     {
       "at": "2026-12-22T08:45:41+00:00",
@@ -1485,10 +1485,20 @@
       "name": "辽宁卫视",
       "origin": "公共目录",
       "region": "辽宁",
-      "url": "http://183.207.248.71/cntv/live1/liaoningstv/liaoningstv",
+      "url": "http://183.207.249.12/PLTV/4/224/3221225802/index.m3u8",
       "result": "未确认",
       "codec": "",
       "at": "2026-12-22T08:45:41+00:00"
+    },
+    {
+      "at": "2026-12-23T01:42:05+00:00",
+      "codec": "",
+      "kind": "satellite",
+      "name": "重庆卫视",
+      "origin": "华语精选",
+      "region": "重庆",
+      "result": "hls",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cqwshd"
     },
     {
       "at": "2026-12-23T00:55:41+00:00",
@@ -1499,16 +1509,6 @@
       "region": "重庆",
       "result": "hls",
       "url": "http://107.150.60.122/live/cqwshd.m3u8"
-    },
-    {
-      "at": "2026-12-22T08:45:41+00:00",
-      "codec": "",
-      "kind": "satellite",
-      "name": "重庆卫视",
-      "origin": "华语精选",
-      "region": "重庆",
-      "result": "未确认",
-      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cqwshd"
     },
     {
       "at": "2026-12-22T08:45:41+00:00",
@@ -1531,24 +1531,24 @@
       "url": "http://107.150.60.122/live/snwshd.m3u8"
     },
     {
+      "at": "2026-12-22T08:45:41+00:00",
+      "codec": "",
       "kind": "satellite",
       "name": "陕西卫视",
       "origin": "华语精选",
       "region": "陕西",
-      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=snwshd",
       "result": "未确认",
-      "codec": "",
-      "at": "2026-12-22T08:45:41+00:00"
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=snwshd"
     },
     {
+      "at": "2026-12-22T09:12:00+00:00",
+      "codec": "",
       "kind": "satellite",
       "name": "陕西卫视",
       "origin": "公共目录",
       "region": "陕西",
-      "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225729/index.m3u8",
       "result": "TimeoutError",
-      "codec": "",
-      "at": "2026-12-22T09:12:00+00:00"
+      "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225729/index.m3u8"
     },
     {
       "at": "2026-12-22T10:59:23+00:00",
@@ -1561,16 +1561,6 @@
       "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=qhws"
     },
     {
-      "at": "2026-12-22T08:45:41+00:00",
-      "codec": "",
-      "kind": "satellite",
-      "name": "青海卫视",
-      "origin": "运营商备选",
-      "region": "青海",
-      "result": "未确认",
-      "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225628/index.m3u8"
-    },
-    {
       "at": "2026-12-22T09:29:58+00:00",
       "codec": "",
       "kind": "satellite",
@@ -1579,6 +1569,16 @@
       "region": "青海",
       "result": "TimeoutError",
       "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225727/index.m3u8"
+    },
+    {
+      "kind": "satellite",
+      "name": "青海卫视",
+      "origin": "公共目录",
+      "region": "青海",
+      "url": "http://112.25.48.68/live/program/live/qhws/1300000/mnf.m3u8",
+      "result": "TimeoutError",
+      "codec": "",
+      "at": "2026-12-22T09:29:58+00:00"
     },
     {
       "at": "2026-12-22T08:45:41+00:00",
@@ -1611,13 +1611,13 @@
       "url": "http://120.76.248.139/live/bfgd/4200000113.m3u8"
     },
     {
-      "at": "2026-12-22T08:45:41+00:00",
+      "at": "2026-12-23T01:42:05+00:00",
       "codec": "",
       "kind": "local",
       "name": "七台河新闻综合",
       "origin": "全国频道",
       "region": "黑龙江",
-      "result": "未确认",
+      "result": "hls",
       "url": "http://live.qthnews.org.cn:1935/live/live1/800k/tzwj_video.m3u8"
     },
     {
@@ -1641,23 +1641,23 @@
       "url": "https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8"
     },
     {
-      "at": "2026-12-22T08:45:41+00:00",
+      "at": "2026-12-23T01:42:05+00:00",
       "codec": "",
       "kind": "local",
       "name": "东阳影视生活",
       "origin": "全国频道",
       "region": "浙江",
-      "result": "未确认",
+      "result": "hls",
       "url": "http://l.cztvcloud.com/channels/lantian/SXdongyang1/720p.m3u8"
     },
     {
-      "at": "2026-12-22T08:45:41+00:00",
+      "at": "2026-12-23T01:42:05+00:00",
       "codec": "",
       "kind": "local",
       "name": "中国蓝新闻",
       "origin": "全国频道",
       "region": "浙江",
-      "result": "未确认",
+      "result": "hls",
       "url": "http://ali-m-l.cztv.com/channels/lantian/channel009/1080p.m3u8"
     },
     {
@@ -1871,13 +1871,13 @@
       "url": "https://p2.vzan.com/slowlive/596867413819827251/live.m3u8?zbid=1725814272&amp;amp;tpid=1516989100&amp;amp;type=0"
     },
     {
-      "at": "2026-12-22T08:45:41+00:00",
+      "at": "2026-12-23T01:42:05+00:00",
       "codec": "",
       "kind": "local",
       "name": "安徽·郎溪综合台",
       "origin": "公共目录",
       "region": "安徽",
-      "result": "未确认",
+      "result": "TimeoutError",
       "url": "http://117.70.93.210:1935/live/xinwen/playlist.m3u8"
     },
     {
@@ -2011,7 +2011,7 @@
       "url": "https://play.kankanlive.com/live/1720583434627241.m3u8"
     },
     {
-      "at": "2026-12-22T08:45:41+00:00",
+      "at": "2026-12-23T01:42:05+00:00",
       "codec": "h264,720,576",
       "kind": "local",
       "name": "德惠综合",
@@ -2061,13 +2061,13 @@
       "url": "https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8"
     },
     {
-      "at": "2026-12-22T08:45:41+00:00",
+      "at": "2026-12-23T01:42:05+00:00",
       "codec": "",
       "kind": "local",
       "name": "来宾综合",
       "origin": "全国频道",
       "region": "广西",
-      "result": "未确认",
+      "result": "hls",
       "url": "http://zb.gxlbamc.com:1935/live/lbzh.stream/playlist.m3u8"
     },
     {
@@ -2151,7 +2151,7 @@
       "url": "https://live.lyg1.com/zhpd/sd/live.m3u8"
     },
     {
-      "at": "2026-12-22T08:45:41+00:00",
+      "at": "2026-12-23T01:42:05+00:00",
       "codec": "h264,320,240",
       "kind": "local",
       "name": "汪清综合",
@@ -2211,7 +2211,7 @@
       "url": "http://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8"
     },
     {
-      "at": "2026-12-22T08:45:41+00:00",
+      "at": "2026-12-23T01:42:05+00:00",
       "codec": "h264,1920,1080",
       "kind": "local",
       "name": "浙江国际",
@@ -2381,7 +2381,7 @@
       "url": "https://jwcdnqx.hebyun.com.cn/live/qinghe1/1500k/tzwj_video.m3u8"
     },
     {
-      "at": "2026-12-22T08:45:41+00:00",
+      "at": "2026-12-23T01:42:05+00:00",
       "codec": "hevc,1920,1080",
       "kind": "local",
       "name": "滦平新闻",
@@ -2401,7 +2401,7 @@
       "url": "http://traffic.jbh.tjbh.com/live/bhtv10/playlist.m3u8"
     },
     {
-      "at": "2026-12-22T08:45:41+00:00",
+      "at": "2026-12-23T01:42:05+00:00",
       "codec": "",
       "kind": "local",
       "name": "璧山综合",
@@ -2551,7 +2551,7 @@
       "url": "http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8"
     },
     {
-      "at": "2026-12-22T08:45:41+00:00",
+      "at": "2026-12-23T01:42:05+00:00",
       "codec": "h264,1280,720",
       "kind": "local",
       "name": "西峰综合",
@@ -2561,13 +2561,13 @@
       "url": "https://play.kankanlive.com/live/1683944827526991.m3u8"
     },
     {
-      "at": "2026-12-22T08:45:41+00:00",
+      "at": "2026-12-23T01:42:05+00:00",
       "codec": "",
       "kind": "local",
       "name": "象山新闻综合",
       "origin": "全国频道",
       "region": "浙江",
-      "result": "未确认",
+      "result": "hls",
       "url": "http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8"
     },
     {
@@ -2721,23 +2721,23 @@
       "url": "http://qcfile.qcrmt.com/nmip-media/channellive/channel100933/playlist.m3u8"
     },
     {
-      "at": "2026-12-22T08:45:41+00:00",
+      "at": "2026-12-23T01:42:05+00:00",
       "codec": "",
       "kind": "local",
       "name": "龙泉新闻综合",
       "origin": "全国频道",
       "region": "浙江",
-      "result": "未确认",
+      "result": "hls",
       "url": "http://l.cztvcloud.com/channels/lantian/SXlongquan1/720p.m3u8"
     },
     {
-      "at": "2026-12-22T08:45:41+00:00",
+      "at": "2026-12-23T01:42:05+00:00",
       "codec": "",
       "kind": "local",
       "name": "龙游新闻综合",
       "origin": "全国频道",
       "region": "浙江",
-      "result": "未确认",
+      "result": "hls",
       "url": "https://l.cztvcloud.com/channels/lantian/SXlongyou1/720p.m3u8"
     },
     {
@@ -2757,7 +2757,7 @@
       "url": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/dist/ecosystems/fongmi/video-recommended.json",
       "origin": "hebijunge / FongMi",
       "result": "config",
-      "at": "2026-12-23T01:15:43+00:00",
+      "at": "2026-12-23T01:42:05+00:00",
       "fail": 0,
       "included": true,
       "isolated": false,
@@ -2768,7 +2768,7 @@
       "url": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/dist/ecosystems/fongmi/video-1080p.json",
       "origin": "hebijunge / FongMi",
       "result": "config",
-      "at": "2026-12-23T01:15:43+00:00",
+      "at": "2026-12-23T01:42:05+00:00",
       "fail": 0,
       "included": true,
       "isolated": false,
@@ -2779,7 +2779,7 @@
       "url": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/dist/ecosystems/fongmi/video-720p.json",
       "origin": "hebijunge / FongMi",
       "result": "config",
-      "at": "2026-12-23T01:15:43+00:00",
+      "at": "2026-12-23T01:42:05+00:00",
       "fail": 0,
       "included": true,
       "isolated": false,
@@ -2790,8 +2790,8 @@
       "url": "http://www.饭太硬.cc/tv",
       "origin": "hebijunge / FongMi",
       "result": "内容或地址异常",
-      "at": "2026-12-23T01:15:43+00:00",
-      "fail": 3,
+      "at": "2026-12-23T01:42:05+00:00",
+      "fail": 4,
       "included": false,
       "isolated": false,
       "disabled": false
@@ -2801,7 +2801,337 @@
       "url": "http://74.120.175.78/JK/XYQTVBox/dj.json",
       "origin": "hebijunge / FongMi",
       "result": "TimeoutError",
-      "at": "2026-12-23T01:15:43+00:00",
+      "at": "2026-12-23T01:42:05+00:00",
+      "fail": 2,
+      "included": false,
+      "isolated": false,
+      "disabled": false
+    },
+    {
+      "name": "VIP📚在线",
+      "url": "https://jiekou.netlify.app/svip.json",
+      "origin": "hebijunge / FongMi",
+      "result": "内容或地址异常",
+      "at": "2026-12-23T01:42:05+00:00",
+      "fail": 1,
+      "included": false,
+      "isolated": false,
+      "disabled": false
+    },
+    {
+      "name": "📛挺好分享",
+      "url": "https://ztha.top/TVBox/thdjk.json",
+      "origin": "hebijunge / FongMi",
+      "result": "外部依赖或敏感字段，需复核",
+      "at": "2026-12-23T01:42:05+00:00",
+      "fail": 1,
+      "included": false,
+      "isolated": false,
+      "disabled": false
+    },
+    {
+      "name": "🍳挺好丨讴歌线路",
+      "url": "http://tv.nxog.top/m",
+      "origin": "hebijunge / FongMi",
+      "result": "HTTP 403",
+      "at": "2026-12-23T01:42:05+00:00",
+      "fail": 1,
+      "included": false,
+      "isolated": false,
+      "disabled": false
+    },
+    {
+      "name": "🐯小虎斑线路",
+      "url": "http://hb.小虎斑.site:25252/仅供测试",
+      "origin": "hebijunge / FongMi",
+      "result": "端口不在检测范围",
+      "at": "2026-12-23T01:42:05+00:00",
+      "fail": 1,
+      "included": false,
+      "isolated": false,
+      "disabled": false
+    },
+    {
+      "name": "🚀One线路",
+      "url": "https://ghproxy.cn/https://raw.githubusercontent.com/leevi0709/one/main/jsm.json",
+      "origin": "hebijunge / FongMi",
+      "result": "内容或地址异常",
+      "at": "2026-12-23T01:42:05+00:00",
+      "fail": 1,
+      "included": false,
+      "isolated": false,
+      "disabled": false
+    },
+    {
+      "name": "🚀南风线路",
+      "url": "https://github.moeyy.xyz/https://raw.githubusercontent.com/yoursmile66/TVBox/main/XC.json",
+      "origin": "hebijunge / FongMi",
+      "result": "gaierror",
+      "at": "2026-12-23T01:42:05+00:00",
+      "fail": 1,
+      "included": false,
+      "isolated": false,
+      "disabled": false
+    },
+    {
+      "name": "🚀刘伟线路",
+      "url": "https://git.acwing.com/lw0704/66/-/raw/master/jjzx.json",
+      "origin": "hebijunge / FongMi",
+      "result": "HTTP 403",
+      "at": "2026-12-23T01:42:05+00:00",
+      "fail": 1,
+      "included": false,
+      "isolated": false,
+      "disabled": false
+    },
+    {
+      "name": "🚀剪影线路",
+      "url": "https://git.acwing.com/lkq0379/zjys/-/raw/main/zjys.json",
+      "origin": "hebijunge / FongMi",
+      "result": "HTTP 403",
+      "at": "2026-12-23T01:42:05+00:00",
+      "fail": 1,
+      "included": false,
+      "isolated": false,
+      "disabled": false
+    },
+    {
+      "name": "🚀讴歌线路",
+      "url": "http://tv.nxog.top/m/111.php?ou=公众号欧歌",
+      "origin": "hebijunge / FongMi",
+      "result": "外部依赖或敏感字段，需复核",
+      "at": "2026-12-23T01:42:05+00:00",
+      "fail": 1,
+      "included": false,
+      "isolated": false,
+      "disabled": false
+    },
+    {
+      "name": "🚀小虎斑线",
+      "url": "https://hb.xyyh.online/tvbox",
+      "origin": "hebijunge / FongMi",
+      "result": "gaierror",
+      "at": "2026-12-23T01:42:05+00:00",
+      "fail": 1,
+      "included": false,
+      "isolated": false,
+      "disabled": false
+    },
+    {
+      "name": "🚀小米线路",
+      "url": "http://www.mpanso.com/小米/DEMO.json",
+      "origin": "hebijunge / FongMi",
+      "result": "HTTP 404",
+      "at": "2026-12-23T01:42:05+00:00",
+      "fail": 1,
+      "included": false,
+      "isolated": false,
+      "disabled": false
+    },
+    {
+      "name": "🚀王二小线",
+      "url": "http://tvbox.王二小放牛娃.top",
+      "origin": "hebijunge / FongMi",
+      "result": "内容或地址异常",
+      "at": "2026-12-23T01:42:05+00:00",
+      "fail": 1,
+      "included": false,
+      "isolated": false,
+      "disabled": false
+    },
+    {
+      "name": "🚀潇洒专线",
+      "url": "https://9877.kstore.space/AnotherD/api.json",
+      "origin": "hebijunge / FongMi",
+      "result": "HTTP 404",
+      "at": "2026-12-23T01:42:05+00:00",
+      "fail": 1,
+      "included": false,
+      "isolated": false,
+      "disabled": false
+    },
+    {
+      "name": "🚀摸鱼线路",
+      "url": "http://我不是.摸鱼儿.com",
+      "origin": "hebijunge / FongMi",
+      "result": "内容或地址异常",
+      "at": "2026-12-23T01:42:05+00:00",
+      "fail": 1,
+      "included": false,
+      "isolated": false,
+      "disabled": false
+    },
+    {
+      "name": "🚀环宇轩线",
+      "url": "https://6492.kstore.space/xnf/xnf.json",
+      "origin": "hebijunge / FongMi",
+      "result": "HTTP 401",
+      "at": "2026-12-23T01:42:05+00:00",
+      "fail": 1,
+      "included": false,
+      "isolated": false,
+      "disabled": false
+    },
+    {
+      "name": "🚀小苹果线",
+      "url": "https://bitbucket.org/xduo/duoapi/raw/master/xpg.json",
+      "origin": "hebijunge / FongMi",
+      "result": "HTTP 404",
+      "at": "2026-12-23T01:42:05+00:00",
+      "fail": 1,
+      "included": false,
+      "isolated": false,
+      "disabled": false
+    },
+    {
+      "name": "🚀驸马线路",
+      "url": "http://fmys.top/fmys.json",
+      "origin": "hebijunge / FongMi",
+      "result": "HTTP 404",
+      "at": "2026-12-23T01:42:05+00:00",
+      "fail": 1,
+      "included": false,
+      "isolated": false,
+      "disabled": false
+    },
+    {
+      "name": "🚀拾光线路",
+      "url": "https://4708.kstore.space/svip/svip.json",
+      "origin": "hebijunge / FongMi",
+      "result": "HTTP 401",
+      "at": "2026-12-23T01:42:05+00:00",
+      "fail": 1,
+      "included": false,
+      "isolated": false,
+      "disabled": false
+    },
+    {
+      "name": "🚀宝盒线路",
+      "url": "http://mzjk.top/禁止贩卖",
+      "origin": "hebijunge / FongMi",
+      "result": "gaierror",
+      "at": "2026-12-23T01:42:05+00:00",
+      "fail": 1,
+      "included": false,
+      "isolated": false,
+      "disabled": false
+    },
+    {
+      "name": "🚀小马线路",
+      "url": "https://szyyds.cn/tv/x.json",
+      "origin": "hebijunge / FongMi",
+      "result": "外部依赖或敏感字段，需复核",
+      "at": "2026-12-23T01:42:05+00:00",
+      "fail": 1,
+      "included": false,
+      "isolated": false,
+      "disabled": false
+    },
+    {
+      "name": "🚀俊佬在线",
+      "url": "http://home.jundie.top:81/top98.json",
+      "origin": "hebijunge / FongMi",
+      "result": "端口不在检测范围",
+      "at": "2026-12-23T01:42:05+00:00",
+      "fail": 1,
+      "included": false,
+      "isolated": false,
+      "disabled": false
+    },
+    {
+      "name": "🚀分享者线",
+      "url": "http://hucongrong.web3v.work/风水/fxz/fxz.json",
+      "origin": "hebijunge / FongMi",
+      "result": "内容或地址异常",
+      "at": "2026-12-23T01:42:05+00:00",
+      "fail": 1,
+      "included": false,
+      "isolated": false,
+      "disabled": false
+    },
+    {
+      "name": "🚀老刘线路",
+      "url": "https://github.moeyy.xyz/https://raw.githubusercontent.com/liu673cn/box/main/m.json",
+      "origin": "hebijunge / FongMi",
+      "result": "gaierror",
+      "at": "2026-12-23T01:42:05+00:00",
+      "fail": 1,
+      "included": false,
+      "isolated": false,
+      "disabled": false
+    },
+    {
+      "name": "🚀传说线路",
+      "url": "https://chuanshuo.77blog.cn/tv.json",
+      "origin": "hebijunge / FongMi",
+      "result": "ConnectionResetError",
+      "at": "2026-12-23T01:42:05+00:00",
+      "fail": 1,
+      "included": false,
+      "isolated": false,
+      "disabled": false
+    },
+    {
+      "name": "🚀蓝天线路",
+      "url": "https://gitee.com/lukei7/lib/raw/Luck/%E8%87%AA%E5%BB%BA.json",
+      "origin": "hebijunge / FongMi",
+      "result": "HTTP 423",
+      "at": "2026-12-23T01:42:05+00:00",
+      "fail": 1,
+      "included": false,
+      "isolated": false,
+      "disabled": false
+    },
+    {
+      "name": "🚀高天流云",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
+      "origin": "hebijunge / FongMi",
+      "result": "外部依赖或敏感字段，需复核",
+      "at": "2026-12-23T01:42:05+00:00",
+      "fail": 1,
+      "included": false,
+      "isolated": false,
+      "disabled": false
+    },
+    {
+      "name": "🚀毒盒线路",
+      "url": "https://xn--8owq8u.com/tv/",
+      "origin": "hebijunge / FongMi",
+      "result": "gaierror",
+      "at": "2026-12-23T01:42:05+00:00",
+      "fail": 1,
+      "included": false,
+      "isolated": false,
+      "disabled": false
+    },
+    {
+      "name": "📛公众号丨挺好分享",
+      "url": "https://zthaa.top/th/api.json",
+      "origin": "hebijunge / FongMi",
+      "result": "ConnectionRefusedError",
+      "at": "2026-12-23T01:42:05+00:00",
+      "fail": 1,
+      "included": false,
+      "isolated": false,
+      "disabled": false
+    },
+    {
+      "name": "🌠公众号丨挺好专享",
+      "url": "https://zthaa.top/thzx/th.json",
+      "origin": "hebijunge / FongMi",
+      "result": "ConnectionRefusedError",
+      "at": "2026-12-23T01:42:05+00:00",
+      "fail": 1,
+      "included": false,
+      "isolated": false,
+      "disabled": false
+    },
+    {
+      "name": "🚀青龙影线",
+      "url": "https://gitee.com/yiwu369/6758/raw/master/%E9%9D%92%E9%BE%99/1.json",
+      "origin": "hebijunge / FongMi",
+      "result": "HTTP 423",
+      "at": "2026-12-23T01:42:05+00:00",
       "fail": 1,
       "included": false,
       "isolated": false,
@@ -2812,22 +3142,21 @@
     "tv 批量异常保护已启用，暂停本轮自动隔离",
     "video 批量异常保护已启用，暂停本轮自动隔离"
   ],
-  "checked": "2026-12-23T01:15:43+00:00",
-  "added": 18,
-  "removed": 18,
+  "checked": "2026-12-23T01:42:05+00:00",
+  "added": 20,
+  "removed": 20,
   "changed": [
     "live.m3u",
     "tv/cctv.m3u",
     "tv/checked.m3u",
-    "tv/sampled.m3u",
     "tv/satellite.m3u"
   ],
   "hashes": {
-    "live.m3u": "2d97e6ae7df61271b3f8592cb8a997dbb3ea46eea211edd7869487aec3444958",
-    "tv/cctv.m3u": "2ad7be2696ad01a95806510a6fabf358410a788b405e246bec52fb360cd04f76",
-    "tv/satellite.m3u": "d1a14c2d9ffe60658ddb8d4829cf07c29291adcd8952b42a8e4997de2589e9cc",
+    "live.m3u": "e129644d4e242f8f99de730be55515b313e9f63c9887999f7bb14d972112b577",
+    "tv/cctv.m3u": "db987d4bc8d58fe73c7e0f1b1246795b0bab3526aa76c5259e8c7657be66abfb",
+    "tv/satellite.m3u": "5d09d571abd1bd8302612ba96b4d8ccdf09a5632d7e5b49e95bacfd8a12c877f",
     "tv/local.m3u": "9c2aa32312b78d775e36e60bde5175ccc78c15bc762f956cb7f296447f8e6ad5",
-    "tv/checked.m3u": "dc67e4aa2b1c245f13c64c130c29ed3f96864ecfae39e820907a303eff114154",
+    "tv/checked.m3u": "85c80a0cc5c2c1080f0cf96f3caea68f4c6b7e0cf85c679b5fe2d54f942fb163",
     "tv/sampled.m3u": "3a00fe10997d98975eb0ac2694bcddedca0793d7cae630123ce9784280699bdb",
     "videos.json": "c1e78ec79a04c62a83189e731fee3a43cbfe8fdf6559ec9f25accf4a6acfce22",
     "bookSource.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
