@@ -1,49 +1,32 @@
 {
   "added": [
-    "http://112.25.48.68/live/program/live/jxwshd/4000000/mnf.m3u8",
-    "http://112.25.48.68/live/program/live/nxws/1300000/mnf.m3u8",
-    "http://112.25.48.68/live/program/live/sxws/1300000/mnf.m3u8",
-    "http://117.169.120.140:8080/live/neimenggustv/.m3u8",
-    "http://125.210.152.18:9090/live/GZWSHD_H265.m3u8",
-    "http://183.207.248.71/cntv/live1/HD-2500k-1080P-shandongstv/HD-2500k-1080P-shandongstv",
-    "http://183.207.248.71/gitv/live1/G_GUIZHOU/G_GUIZHOU",
-    "http://183.207.248.71/gitv/live1/G_YUNNAN/G_YUNNAN",
-    "http://183.207.249.15/PLTV/3/224/3221225523/index.m3u8",
-    "http://223.110.245.145/ott.js.chinamobile.com/PLTV/3/224/3221225814/index.m3u8",
-    "http://223.110.245.149/ott.js.chinamobile.com/PLTV/3/224/3221225787/index.m3u8",
-    "http://39.134.115.163:8080/PLTV/88888910/224/3221225667/index.m3u8",
-    "http://39.134.115.163:8080/PLTV/88888910/224/3221225700/index.m3u8",
-    "http://39.134.115.163:8080/PLTV/88888910/224/3221225743/index.m3u8",
-    "http://39.134.115.163:8080/PLTV/88888910/224/3221225744/index.m3u8",
-    "http://74.91.26.218:82/live/cctv10hd.m3u8",
-    "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225628/index.m3u8",
-    "https://hlspackager.akamaized.net/live/DB/CGTN_ENGLISH/HLS/CGTN_ENGLISH.m3u8"
-  ],
-  "removed": [
-    "http://112.25.48.68/live/program/live/qhws/1300000/mnf.m3u8",
-    "http://117.169.120.140:8080/live/hdshandongstv/.m3u8",
-    "http://183.207.248.11/PLTV/4/224/3221225842/index.m3u8",
-    "http://183.207.248.71/gitv/live1/G_XINJIANG/G_XINJIANG",
-    "http://204.12.221.218:8181/3m1080p/cctv10.m3u8",
+    "http://183.207.248.71/cntv/live1/jiangxistv/jiangxistv",
     "http://204.12.221.218:8181/3m1080p/gzws.m3u8",
-    "http://204.12.221.218:8181/3m1080p/jsws.m3u8",
-    "http://39.134.115.163:8080/PLTV/88888910/224/3221225728/index.m3u8",
-    "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gzwshd",
-    "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jxwshd",
+    "http://39.135.138.59:18890/PLTV/88888910/224/3221225696/index.m3u8",
     "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nmgws",
     "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=scwshd",
-    "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=snwshd",
-    "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ynwshd",
-    "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=zjwshd",
-    "http://play1-qk.nmtv.cn/live/1769652018126032.m3u8",
-    "https://cdn-6.nxplay.com.br/CGTN/index.m3u8",
-    "https://livepull-tcms.sztv.com.cn/live/sz4Kpgm.m3u8"
+    "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225635/index.m3u8",
+    "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225638/index.m3u8",
+    "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225733/index.m3u8",
+    "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226450/index.m3u8",
+    "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226559/index.m3u8"
+  ],
+  "removed": [
+    "http://117.169.120.140:8080/live/neimenggustv/.m3u8",
+    "http://183.207.248.71/cntv/live1/xinjiangstv/xinjiangstv",
+    "http://183.207.249.16/PLTV/3/224/3221225523/index.m3u8",
+    "http://223.110.245.149/ott.js.chinamobile.com/PLTV/3/224/3221225787/index.m3u8",
+    "http://39.134.115.163:8080/PLTV/88888910/224/3221225733/index.m3u8",
+    "http://39.134.115.163:8080/PLTV/88888910/224/3221225746/index.m3u8",
+    "http://39.134.39.37/PLTV/88888888/224/3221226209/index.m3u8",
+    "http://69.30.245.50/live/cctv1.m3u8",
+    "http://74.91.26.218:82/live/cctv7hd.m3u8",
+    "http://go.bkpcp.top/mg/bjws"
   ],
   "changedFiles": [
     "live.m3u",
     "tv/cctv.m3u",
     "tv/checked.m3u",
-    "tv/sampled.m3u",
     "tv/satellite.m3u"
   ]
 }
